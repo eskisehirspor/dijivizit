@@ -49,3 +49,34 @@ outline, numbered notes), FAQ, Spec table, Steps, Numbers, Contact, Order.
 - Every card has a backup QR on the back (confirmed by Görkem, 2026-10-26).
   Posts _qr-yedegi_ and _teknik_ say so in copy; the card renders stay as they
   are and are not changed to show the QR.
+
+---
+
+# Series 2 (posts 30–76) — art direction "Noir"
+
+Chosen by Görkem on 2026-11-30: dark editorial luxury, no AI people photos,
+product first, more considered typography. Replaces the ad set (a01–a57) for
+every post not yet published.
+
+- **Images**: `render/noir.py` (Blender) — product in the lower half, a soft
+  halo on a dark back wall so black cards separate from the ground, and a
+  camera-invisible reflector so gold reads gold and silver reads silver. One
+  real photo (black card in hand) is used, graded down. App screens are the
+  real screenshots in `public/landing/ui`, never invented ones.
+- **Type**: Cormorant Garamond display (line two italic, champagne `#C9AB7F`),
+  Inter Tight for body and tracked-caps labels.
+- **Ground**: ink `#0B0A09`, paper `#EFE9DF`, mute `#A59D92`, hairlines at 16 %.
+- **Frame**: 72 px margins; top bar (mark + DIJIVIZIT, eyebrow) and bottom bar
+  (dijivizit.com, finish · price, N° xx / 76) on hairline rules, identical on
+  every post so the grid reads as one issue.
+- **Layouts**: cover (headline top, or left for tap shots, or bottom), detail
+  (macro + spec rows), statement (type only), numeral (outlined 72 / 14 / 0),
+  screen (real UI in a device with numbered notes), index (all finishes and
+  prices), photo.
+- **Stories**: the same page at 1080×1920; the post sits in the middle band,
+  chrome moves to the safe edges.
+
+Build: `python3 render/noir.py --out R --samples 64`, then
+`node marketing/instagram/noir.mjs R OUT`, then copy `OUT/posts/*.png` and
+`OUT/stories/*.png` to `public/ig/{posts,stories}/<id>.jpg`. Plan per post:
+`marketing/instagram/noir/posts.json`.
