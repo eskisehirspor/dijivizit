@@ -172,7 +172,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Dijital profil NFC kartla birlikte ücretsiz mi?",
-        a: "NFC kart satın aldığınızda dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar metal kaplamalarda 4.000 TL, ahşap kaplamalarda 2.500 TL'dir (KDV dahil, kargo ücretsiz).",
+        a: "NFC kart satın aldığınızda dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
       },
       {
         q: "Ücretsiz QR kodumu sonradan dijital kartvizite çevirebilir miyim?",
@@ -568,7 +568,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Malzeme ve fiyat",
         paragraphs: [
-          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Metal kartlar 4.000 TL, ahşap ve PVC kartlar 2.500 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Mat siyah PVC kart 799 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
         ],
         link: { href: "/akilli-kartvizit", label: "Akıllı kartvizit modellerine bakın" },
       },
@@ -739,7 +739,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Örnek hesap: 3 yılda toplam maliyet",
         paragraphs: [
-          "Mat siyah PVC kartla başlayan biri için: kart 2.500 TL, ilk yıl profil dahil; ikinci ve üçüncü yıl 2 × 718,80 = 1.437,60 TL. Üç yılın toplamı 3.937,60 TL olur, yani yılda ortalama yaklaşık 1.312 TL.",
+          "Mat siyah PVC kartla başlayan biri için: kart 799 TL, ilk yıl profil dahil; ikinci ve üçüncü yıl 2 × 718,80 = 1.437,60 TL. Üç yılın toplamı 2.236,60 TL olur, yani yılda ortalama yaklaşık 746 TL.",
           "Kartsız dijital kartvizitte aynı üç yıl 3 × 718,80 = 2.156,40 TL tutar. Fiziksel kart istemiyorsanız daha düşük maliyetli seçenek budur; yüz yüze tanışmalarınız çoksa kart, karşı tarafın sizi saniyeler içinde kaydetmesini sağlar.",
         ],
       },
@@ -773,7 +773,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Kart fiyatına profil dahil mi?",
-        a: "Evet, ilk yıl için. PVC ve ahşap kartlar 2.500 TL, metal kartlar 4.000 TL'dir; ilk yıl dijital profil ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+        a: "Evet, ilk yıl için. PVC kart 799 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; ilk yıl dijital profil ücretsizdir, sonrasında aylık 59,90 TL'dir.",
       },
       {
         q: "Abonelik istemiyorum, tek seferlik dijital kartvizit var mı?",
@@ -1070,7 +1070,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "Kâğıt kartvizit fiyatı adet, kâğıt, baskı yönü ve selefon gibi ek işlemlere göre değişir; 1000 adetlik standart baskı Kasım 2026'da baktığımız Türk matbaa sayfalarında birkaç yüz TL ile 1.000 TL arasında. NFC kartvizit ise tek kart olarak satılır: Dijivizit'te 2.500 TL ya da 4.000 TL, KDV ve kargo dahil.",
+          "Kâğıt kartvizit fiyatı adet, kâğıt, baskı yönü ve selefon gibi ek işlemlere göre değişir; 1000 adetlik standart baskı Kasım 2026'da baktığımız Türk matbaa sayfalarında birkaç yüz TL ile 1.000 TL arasında. NFC kartvizit ise tek kart olarak satılır: Dijivizit'te 799 TL ile 2.799 TL arasında, KDV ve kargo dahil.",
         ],
         link: { href: "/dijital-kartvizit-fiyatlari", label: "Dijital kartvizit fiyatları" },
       },
@@ -1103,9 +1103,9 @@ export const NEW_GUIDES: Guide[] = [
           "NFC kartvizit tek kart olarak alınır; aynı kart yıllarca kullanılır ve bilgileriniz değişince yeniden basılmaz. Dijivizit fiyatlarına KDV dahildir, kargo ücretsizdir ve dijital profil ilk yıl ücretsizdir.",
         ],
         list: [
-          "Mat siyah PVC: 2.500 TL",
-          "Koyu ahşap / açık ahşap: 2.500 TL",
-          "Siyah, gümüş, gold metal: 4.000 TL",
+          "Mat siyah PVC: 799 TL",
+          "Koyu ahşap / açık ahşap: 1.399 TL",
+          "Siyah, gümüş, gold metal: 2.799 TL",
           "İlk yıldan sonra profil: aylık 59,90 TL",
           "Kartsız dijital kartvizit (link + QR): yıllık 718,80 TL",
           "10 ve üzeri adet: %20 indirim ve firma logosu",
@@ -1143,7 +1143,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "NFC kartvizit kaç TL?",
-        a: "Dijivizit'te mat siyah PVC ve ahşap NFC kartlar 2.500 TL, metal kartlar 4.000 TL'dir; KDV dahil, kargo ücretsiz. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+        a: "Dijivizit'te mat siyah PVC NFC kart 799 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
       },
       {
         q: "Kurumsal kartvizitlerde indirim var mı?",
@@ -1846,9 +1846,9 @@ export const NEW_GUIDES: Guide[] = [
           "10 ve üzeri kartlık kurumsal siparişlerde Dijivizit logosu yerine firma logonuz işlenir ve %20 indirim uygulanır.",
         ],
         list: [
-          "Mat siyah PVC: 2.500 TL",
-          "Koyu ve açık ahşap: 2.500 TL",
-          "Siyah, gümüş ve gold metal: 4.000 TL",
+          "Mat siyah PVC: 799 TL",
+          "Koyu ve açık ahşap: 1.399 TL",
+          "Siyah, gümüş ve gold metal: 2.799 TL",
         ],
         link: { href: "/kartvizit", label: "Kaplamaları ve fiyatları görün" },
       },
@@ -1956,7 +1956,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Kartlar: mat siyah PVC; siyah, gümüş ve gold metal; koyu ve açık ahşap; kartsız dijital kartvizit",
-          "Fiyat: PVC ve ahşap 2.500 TL, metal 4.000 TL; KDV dahil, kargo ücretsiz, 72 saatte teslim",
+          "Fiyat: PVC 799 TL, ahşap 1.399 TL, metal 2.799 TL; KDV dahil, kargo ücretsiz, 72 saatte teslim",
           "Abonelik: kartla gelen profil ilk yıl ücretsiz, sonra aylık 59,90 TL; kartsız dijital kartvizit yıllık 718,80 TL; otomatik çekim yok",
           "Ekip: ekip paneli, kart devri, 10 ve üzeri adette %20 indirim ve firma logosu",
           "Öne çıkanlar: ziyaretçi bilgi formu, kişi listesi ve takip hatırlatmaları, kâğıt kartvizit tarama, şehir ve cihaz bazında analitik, kayıp kartı kapatma, Apple Cüzdan",
@@ -2257,7 +2257,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "NFC kartvizit neden kredi kartı boyutunda?",
         paragraphs: [
           "NFC kartvizitler genellikle kredi kartı ölçüsündedir: cüzdanın kart bölmesine, kartlıklara ve telefon kılıflarının kart cebine banka kartınız gibi oturur. Kâğıt kartvizit gibi ayrı bir kutuda taşınmaz.",
-          "Dijivizit'in PVC, metal ve ahşap NFC kartları da kredi kartı boyutundadır. Mat siyah PVC ve ahşap kartlar 2.500 TL, metal kartlar 4.000 TL'dir; KDV dahil, kargo ücretsiz, 72 saatte teslim.",
+          "Dijivizit'in PVC, metal ve ahşap NFC kartları da kredi kartı boyutundadır. Mat siyah PVC kart 799 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz, 72 saatte teslim.",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },
@@ -2683,7 +2683,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "NFC etiket mi, NFC kartvizit mi?",
         paragraphs: [
           "Boş bir etiket alıp içine kendi web adresinizi yazmak mümkündür; ancak o zaman adresin açtığı sayfayı, sayfanın güncel kalmasını ve etiket kaybolduğunda ne olacağını da sizin düşünmeniz gerekir. NFC kartvizitte kart, dijital profil ve QR kod birlikte gelir.",
-          `Dijivizit kartları mat siyah PVC, ahşap ve metal olarak üretilir; PVC ve ahşap ${formatTry(PVC_PRICE)}, metal ${formatTry(METAL_PRICE)}'dir ve ilk yıl dijital profil ücretsizdir. Profilinizi panelden güncellersiniz, kart kaybolursa panelden kapatırsınız. Dijivizit ayrı NFC çıkartma satmaz.`,
+          `Dijivizit kartları mat siyah PVC, ahşap ve metal olarak üretilir; PVC ${formatTry(PVC_PRICE)}, ahşap ${formatTry(WOOD_PRICE)}, metal ${formatTry(METAL_PRICE)}'dir ve ilk yıl dijital profil ücretsizdir. Profilinizi panelden güncellersiniz, kart kaybolursa panelden kapatırsınız. Dijivizit ayrı NFC çıkartma satmaz.`,
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },
@@ -3175,7 +3175,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Dijital kartvizit yapmak",
         paragraphs: [
           "Bilgileriniz sık değişiyorsa ya da kartvizitlerin cüzdanda kaldığını düşünüyorsanız dijital kartvizit daha az zahmetlidir. Dijital kartvizit oluşturma aracında bilgilerinizi yazıp profilinizin telefonda nasıl görüneceğini hemen görürsünüz. Yayına aldığınızda link ve QR kodunuz e-postanıza gelir; numaranız değişince profili güncellersiniz, yeniden baskı gerekmez.",
-          `Kartsız dijital kartvizit aylık ${formatTry(DIGITAL_MONTHLY)}'dir. Fiziksel bir kart da isterseniz PVC ve ahşap NFC kartlar ${formatTry(PVC_PRICE)}, metal kartlar ${formatTry(METAL_PRICE)}'dir ve ilk yıl profil dahildir; kart telefona dokundurulduğunda aynı profil açılır.`,
+          `Kartsız dijital kartvizit aylık ${formatTry(DIGITAL_MONTHLY)}'dir. Fiziksel bir kart da isterseniz PVC NFC kart ${formatTry(PVC_PRICE)}, ahşap kartlar ${formatTry(WOOD_PRICE)}, metal kartlar ${formatTry(METAL_PRICE)}'dir ve ilk yıl profil dahildir; kart telefona dokundurulduğunda aynı profil açılır.`,
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Dijital kartvizit oluştur" },
       },

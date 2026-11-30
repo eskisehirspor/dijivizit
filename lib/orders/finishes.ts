@@ -7,7 +7,7 @@ export const FINISHES = [
     slug: "siyah-metal",
     name: "Siyah Metal NFC Kartvizit",
     material: "metal",
-    price: 4000,
+    price: 2799,
   },
   {
     id: "silver",
@@ -16,7 +16,7 @@ export const FINISHES = [
     slug: "gumus-metal",
     name: "Gümüş Metal NFC Kartvizit",
     material: "metal",
-    price: 4000,
+    price: 2799,
   },
   {
     id: "gold",
@@ -25,7 +25,7 @@ export const FINISHES = [
     slug: "gold-metal",
     name: "Gold Metal NFC Kartvizit",
     material: "metal",
-    price: 4000,
+    price: 2799,
   },
   {
     id: "wood",
@@ -34,7 +34,7 @@ export const FINISHES = [
     slug: "koyu-ahsap",
     name: "Koyu Ahşap NFC Kartvizit",
     material: "wood",
-    price: 2500,
+    price: 1399,
   },
   {
     id: "wood-light",
@@ -43,7 +43,7 @@ export const FINISHES = [
     slug: "acik-ahsap",
     name: "Açık Ahşap NFC Kartvizit",
     material: "wood",
-    price: 2500,
+    price: 1399,
   },
   {
     id: "pvc-black",
@@ -52,7 +52,7 @@ export const FINISHES = [
     slug: "siyah-mat-pvc",
     name: "Siyah Mat PVC NFC Kartvizit",
     material: "pvc",
-    price: 2500,
+    price: 799,
   },
   {
     id: "digital",
@@ -82,7 +82,7 @@ export function isDigital(finish: Finish): boolean {
 /** Physical cards only, for pickers and renders that show a card. */
 export const CARD_FINISHES = FINISHES.filter((f) => f.material !== "digital");
 
-/** "4.000 TL" for cards, "59,90 TL/ay" for the monthly digital product. */
+/** "2.799 TL" for cards, "59,90 TL/ay" for the monthly digital product. */
 export function formatPrice(finish: Finish, amount: number = finish.price): string {
   return isDigital(finish) ? `${formatTry(amount)}/ay` : formatTry(amount);
 }
@@ -135,7 +135,7 @@ export function unitPrice(finish: Finish, quantity: number): number {
   return Math.round(finish.price * (1 - discount) * 100) / 100;
 }
 
-/** "4.000 TL", "59,90 TL". */
+/** "2.799 TL", "59,90 TL". */
 export function formatTry(amount: number): string {
   const decimals = Number.isInteger(amount) ? 0 : 2;
   return `${amount.toLocaleString("tr-TR", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })} TL`;

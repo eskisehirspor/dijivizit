@@ -17,17 +17,17 @@ const wood = FINISHES.find((f) => f.id === "wood")!;
 
 describe("finish pricing", () => {
   it("charges the list price below the bulk threshold", () => {
-    expect(unitPrice(black, 1)).toBe(4000);
-    expect(unitPrice(wood, 9)).toBe(2500);
+    expect(unitPrice(black, 1)).toBe(2799);
+    expect(unitPrice(wood, 9)).toBe(1399);
   });
 
   it("applies the bulk discount from 10 cards", () => {
-    expect(unitPrice(black, 10)).toBe(3200);
-    expect(unitPrice(wood, 25)).toBe(2000);
+    expect(unitPrice(black, 10)).toBe(2239.2);
+    expect(unitPrice(wood, 25)).toBe(1119.2);
   });
 
   it("formats Turkish lira", () => {
-    expect(formatTry(4000)).toBe("4.000 TL");
+    expect(formatTry(2799)).toBe("2.799 TL");
     expect(formatTry(59.9)).toBe("59,90 TL");
   });
 
@@ -38,7 +38,7 @@ describe("finish pricing", () => {
 
   it("puts the list price in the product structured data", () => {
     const ld = productJsonLd(black);
-    expect(ld.offers.price).toBe("4000.00");
+    expect(ld.offers.price).toBe("2799.00");
     expect(ld.offers.priceCurrency).toBe("TRY");
   });
 });
@@ -48,7 +48,7 @@ describe("digital product", () => {
 
   it("is a monthly price and stays out of the card picker", () => {
     expect(formatPrice(digital)).toBe("59,90 TL/ay");
-    expect(formatPrice(black)).toBe("4.000 TL");
+    expect(formatPrice(black)).toBe("2.799 TL");
     expect(isDigital(digital)).toBe(true);
     expect(CARD_FINISHES.some((f) => (f.id as string) === "digital")).toBe(false);
   });
@@ -66,8 +66,8 @@ describe("digital product", () => {
 describe("order totals", () => {
   it("charges cards per piece and the digital card a year up front", () => {
     const digital = FINISHES.find((f) => f.id === "digital")!;
-    expect(orderTotal(black, 2)).toBe(8000);
-    expect(orderTotal(black, 10)).toBe(32000);
+    expect(orderTotal(black, 2)).toBe(5598);
+    expect(orderTotal(black, 10)).toBe(22392);
     expect(orderTotal(digital, 1)).toBe(718.8);
     expect(orderTotal(digital, 10)).toBe(5750.4);
   });

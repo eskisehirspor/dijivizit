@@ -45,8 +45,9 @@ describe("card cost calculator", () => {
   it("applies the bulk discount from the threshold", () => {
     const r = compareCardCosts({ ...base, people: PRICING.bulkMinQuantity, option: "black" });
     expect(r.bulkDiscount).toBe(true);
-    expect(r.cardTotal).toBe(
+    expect(r.cardTotal).toBeCloseTo(
       metal * (1 - PRICING.bulkDiscountPercent / 100) * PRICING.bulkMinQuantity,
+      2,
     );
   });
 
@@ -58,9 +59,9 @@ describe("card cost calculator", () => {
   });
 
   it("reports when paper stays cheaper", () => {
-    const r = compareCardCosts({ ...base, years: 1 });
+    const r = compareCardCosts({ ...base, option: "black", years: 1 });
     expect(r.breakEvenYear).toBeNull();
-    const heavy = compareCardCosts({ ...base, reprintsPerYear: 2, years: 1 });
+    const heavy = compareCardCosts({ ...base, option: "black", reprintsPerYear: 2, years: 1 });
     expect(heavy.paperTotal).toBe(4500);
     expect(heavy.breakEvenYear).toBe(1);
   });

@@ -37,7 +37,7 @@ export const COMPARISON: readonly (readonly [string, string, string, string])[] 
     "İlk maliyet",
     "Baskı başına ödenir; her değişiklikte yeniden basılır.",
     `${formatTry(priceOf("digital"))}/ay; yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin ödenir. Kart ve kargo ücreti yok.`,
-    `PVC ve ahşap ${formatTry(priceOf("pvc"))}, metal ${formatTry(priceOf("metal"))}; tek seferlik. Profil ilk ${PRICING.profileFreeYears === 1 ? "" : `${PRICING.profileFreeYears} `}yıl ücretsiz, sonra ${formatTry(PRICING.profileMonthlyFee)}/ay.`,
+    `PVC ${formatTry(priceOf("pvc"))}, ahşap ${formatTry(priceOf("wood"))}, metal ${formatTry(priceOf("metal"))}; tek seferlik. Profil ilk ${PRICING.profileFreeYears === 1 ? "" : `${PRICING.profileFreeYears} `}yıl ücretsiz, sonra ${formatTry(PRICING.profileMonthlyFee)}/ay.`,
   ],
   [
     "Bilgi değişince",
@@ -93,7 +93,7 @@ export const FAQ = [
   },
   {
     q: "Dijital kartvizit ücretsiz mi?",
-    a: "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar ahşap ve mat siyah PVC'de 2.500 TL, metalde 4.000 TL'dir; KDV ve kargo dahildir.",
+    a: "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir; KDV ve kargo dahildir.",
   },
   {
     q: "Dijivizit güvenilir mi?",
@@ -177,7 +177,7 @@ export const GUIDE_BLOCKS = [
   },
   {
     title: "Fiyatlar neye göre değişir?",
-    body: "Fark kartın malzemesindedir: ahşap ve mat siyah PVC 2.500 TL, metal 4.000 TL. Profil ilk yıl ücretsiz, sonra aylık 59,90 TL; içinde analitik, kişi listesi, hatırlatmalar ve sınırsız güncelleme var.",
+    body: "Fark kartın malzemesindedir: mat siyah PVC 799 TL, ahşap 1.399 TL, metal 2.799 TL. Profil ilk yıl ücretsiz, sonra aylık 59,90 TL; içinde analitik, kişi listesi, hatırlatmalar ve sınırsız güncelleme var.",
     href: "/dijital-kartvizit-fiyatlari",
   },
   {

@@ -1389,7 +1389,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Öğrenciler için uygun bir seçenek var mı?",
-        a: "Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık olarak ödenir; ahşap ve mat siyah PVC kartlar metal kartlardan daha uygun fiyatlıdır. Güncel fiyatlar Fiyatlar sayfasında yazar.",
+        a: "Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık olarak ödenir; mat siyah PVC kart 799 TL, ahşap 1.399 TL, metal 2.799 TL'dir. Güncel fiyatlar Fiyatlar sayfasında yazar.",
       },
       {
         q: "Akademik özgeçmişimi ve yayın listemi ekleyebilir miyim?",

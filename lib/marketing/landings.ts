@@ -197,7 +197,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Dijital kartvizit fiyatları",
         paragraphs: [
-          "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar ahşap ve mat siyah PVC'de 2.500 TL, siyah, gümüş ve gold metalde 4.000 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
+          "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
       {
@@ -231,7 +231,7 @@ export const LANDINGS: Landing[] = [
     faq: [
       {
         q: "Dijital kartvizit fiyatları ne kadar?",
-        a: "Dijivizit'te NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar ahşap ve mat siyah PVC'de 2.500 TL, metalde 4.000 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
+        a: "Dijivizit'te NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
       },
       {
         q: "Dijital kartvizit hangi telefonlarda açılır?",
@@ -526,7 +526,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "PVC kartın fiyatı ne kadar?",
-        a: "Güncel fiyat bu sayfada yazar; ahşap kartlarla aynı fiyattadır ve metal kartlardan daha uygundur.",
+        a: "Mat siyah PVC kart 799 TL'dir (KDV ve kargo dahil); ahşap ve metal kartlardan daha uygundur.",
       },
     ],
     guides: [

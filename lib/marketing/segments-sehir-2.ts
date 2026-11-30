@@ -270,7 +270,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Kayseri'ye sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 2.500 TL'dir. 10 ve üzeri adette firma logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
         ],
       },
     ],
@@ -281,7 +281,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Mobilya firmamıza hangi kart uygun?",
-        a: "Koyu ve açık ahşap kartlar 2.500 TL'dir ve ahşap ürünlerle uyumludur. Daha ağır bir his isteyenler siyah, gümüş ya da gold metal kartı (4.000 TL) seçer; mat siyah PVC de 2.500 TL'dir.",
+        a: "Koyu ve açık ahşap kartlar 1.399 TL'dir ve ahşap ürünlerle uyumludur. Daha ağır bir his isteyenler siyah, gümüş ya da gold metal kartı (2.799 TL) seçer; mat siyah PVC 799 TL'dir.",
       },
       {
         q: "Temsilcimiz değişince kart ne olur?",
@@ -508,7 +508,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 799 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -730,7 +730,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Otelimizin logosuyla ahşap kart yaptırabilir miyiz?",
-        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 2.500 TL'dir.",
+        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 1.399 TL'dir.",
       },
       {
         q: "Sezon bitince kartlar ne olur?",

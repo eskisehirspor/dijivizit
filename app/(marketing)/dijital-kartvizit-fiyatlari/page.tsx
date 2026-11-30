@@ -66,7 +66,7 @@ const EXAMPLES = [
 const FAQ = [
   {
     q: "Dijital kartvizit fiyatları ne kadar?",
-    a: `Mat siyah PVC ve ahşap NFC kartvizit ${formatTry(PVC.price)}, metal NFC kartvizit ${formatTry(METAL.price)}. Kart istemeyenler için kartsız dijital kartvizit aylık ${fee}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak ödenir. Fiyatlara KDV dahildir.`,
+    a: `Mat siyah PVC NFC kartvizit ${formatTry(PVC.price)}, ahşap ${formatTry(WOOD.price)}, metal NFC kartvizit ${formatTry(METAL.price)}. Kart istemeyenler için kartsız dijital kartvizit aylık ${fee}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak ödenir. Fiyatlara KDV dahildir.`,
   },
   {
     q: "Dijital kartvizitin aylık ücreti var mı?",
@@ -139,10 +139,11 @@ export default function PricesPage() {
           Dijital Kartvizit Fiyatları 2026
         </h1>
         <p className="text-lg leading-relaxed text-pretty text-muted-foreground sm:text-xl">
-          Dijivizit&apos;te NFC kartvizit {formatTry(PVC.price)} (mat siyah PVC ve ahşap) ile{" "}
-          {formatTry(METAL.price)} (metal) arasındadır; kartsız dijital kartvizit aylık {fee}.
-          Fiyatlara KDV dahildir, kargo ücretsizdir. Kart bir kez ödenir, dijital profil{" "}
-          {FREE_PERIOD} ücretsizdir, sonra aylık {fee}; otomatik çekim yoktur. {bulk} uygulanır.
+          Dijivizit&apos;te NFC kartvizit {formatTry(PVC.price)} (mat siyah PVC),{" "}
+          {formatTry(WOOD.price)} (ahşap) ve {formatTry(METAL.price)} (metal); kartsız dijital
+          kartvizit aylık {fee}. Fiyatlara KDV dahildir, kargo ücretsizdir. Kart bir kez ödenir,
+          dijital profil {FREE_PERIOD} ücretsizdir, sonra aylık {fee}; otomatik çekim yoktur. {bulk}{" "}
+          uygulanır.
         </p>
       </header>
 
@@ -236,8 +237,9 @@ export default function PricesPage() {
           <p className={prose}>
             {PRICING.bulkMinQuantity} ve üzeri adetlik siparişlerde her kartta %
             {PRICING.bulkDiscountPercent} indirim uygulanır: metal kart{" "}
-            {formatTry(unitPrice(METAL, TEAM))}, PVC ve ahşap {formatTry(unitPrice(PVC, TEAM))}{" "}
-            olur. Kartlar farklı kişilere ait olabilir; herkes kendi profilini yönetir.
+            {formatTry(unitPrice(METAL, TEAM))}, ahşap {formatTry(unitPrice(WOOD, TEAM))}, PVC{" "}
+            {formatTry(unitPrice(PVC, TEAM))} olur. Kartlar farklı kişilere ait olabilir; herkes
+            kendi profilini yönetir.
           </p>
         </section>
 
