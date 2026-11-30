@@ -27,8 +27,10 @@ import {
   formatTry,
   getFinishBySlug,
   isDigital,
+  previousPrice,
   unitPrice,
 } from "@/lib/orders/finishes";
+import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -114,8 +116,9 @@ export default async function ProductPage({ params }: Params) {
           <h1 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
             {finish.name}
           </h1>
+          {previousPrice(finish) ? <SaleBanner /> : null}
           <p className="text-3xl font-semibold tracking-tight">
-            {formatPrice(finish)}{" "}
+            <SalePrice finish={finish} />{" "}
             <span className="text-base font-normal text-muted-foreground">KDV dahil</span>
           </p>
           <p className="text-muted-foreground">

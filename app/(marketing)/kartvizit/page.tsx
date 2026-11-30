@@ -3,15 +3,9 @@ import Link from "next/link";
 
 import { MARKETING_ORIGIN } from "@/lib/hosts";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
+import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
-import {
-  CARD_FINISHES,
-  FINISHES,
-  PRICING,
-  formatPrice,
-  formatTry,
-  unitPrice,
-} from "@/lib/orders/finishes";
+import { CARD_FINISHES, FINISHES, PRICING, formatTry, unitPrice } from "@/lib/orders/finishes";
 import { getLanding } from "@/lib/marketing/landings";
 
 /** The NFC kartvizit explainer lives here too: Google ranks this page for the term. */
@@ -75,6 +69,7 @@ export default function ProductsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <div className="mb-14 flex max-w-2xl flex-col gap-4">
+        <SaleBanner />
         <p className="text-sm font-medium tracking-wide text-muted-foreground">Kartvizitler</p>
         <h1 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-6xl">
           NFC kartvizit fiyatları
@@ -107,7 +102,9 @@ export default function ProductsPage() {
                 <h2 className="text-xl font-semibold tracking-tight group-hover:underline">
                   {f.name}
                 </h2>
-                <p className="text-lg font-medium">{formatPrice(f)}</p>
+                <p className="text-lg font-medium">
+                  <SalePrice finish={f} />
+                </p>
                 <p className="text-sm text-muted-foreground">{f.note}</p>
               </div>
             </Link>

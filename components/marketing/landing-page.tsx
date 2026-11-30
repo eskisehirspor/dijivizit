@@ -7,6 +7,7 @@ import { LANDINGS, type Landing } from "@/lib/marketing/landings";
 import { SEGMENTS } from "@/lib/marketing/segments";
 import { TOOLS } from "@/lib/marketing/tools";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
+import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
 import { CARD_FINISHES, FINISHES, formatPrice, formatTry } from "@/lib/orders/finishes";
 
@@ -144,6 +145,7 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
           </span>
         </div>
         <PromiseStrip className="pt-4" />
+        <SaleBanner className="mt-2" />
       </header>
 
       <section aria-labelledby="modeller" className="mt-16">
@@ -173,7 +175,7 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
                   />
                 </div>
                 <span className="text-sm font-medium group-hover:underline">{f.name}</span>
-                <span className="text-sm text-muted-foreground">{formatPrice(f)}</span>
+                <SalePrice finish={f} className="text-sm text-muted-foreground" />
               </Link>
             </li>
           ))}

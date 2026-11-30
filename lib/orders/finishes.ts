@@ -103,6 +103,34 @@ export function analyticsItem(finish: Finish) {
   return { id: finish.id, name: finish.name, price: chargePerUnit(finish) };
 }
 
+/**
+ * Year-end sale banner and struck-through prices. The previous prices are the
+ * ones actually charged before the 30 Nov 2026 price cut, so the discount is
+ * real; PVC is not on sale. Set `active` to false to end it (planned mid-January).
+ */
+export const SALE = { active: true, label: "Büyük Yıl Sonu İndirimi" } as const;
+
+const PREVIOUS_PRICE: Partial<Record<Finish["material"], number>> = { metal: 4000, wood: 2500 };
+
+/** The pre-sale price to show struck through, if this finish is on sale. */
+export function previousPrice(finish: Finish): number | undefined {
+  if (!SALE.active) return undefined;
+  const prev = PREVIOUS_PRICE[finish.material];
+  return prev && prev > finish.price ? prev : undefined;
+}
+
+/** Discount against the previous price, rounded down so it never overstates. */
+export function saleDiscountPercent(finish: Finish): number | undefined {
+  const prev = previousPrice(finish);
+  return prev ? Math.floor((1 - finish.price / prev) * 100) : undefined;
+}
+
+/** Largest sale discount across finishes, for "%44'e varan" headlines. */
+export function maxSaleDiscountPercent(): number | undefined {
+  const all = FINISHES.map(saleDiscountPercent).filter((x): x is number => x !== undefined);
+  return all.length ? Math.max(...all) : undefined;
+}
+
 /** Promises shown across the site. */
 export const PROMISES = {
   deliveryHours: 72,
