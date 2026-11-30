@@ -72,7 +72,13 @@ export const TOOLS: Tool[] = [
         a: "Kenarı en az 2 cm olacak şekilde basmanı öneririz. İndirdiğin PNG yüksek çözünürlüklüdür, baskıda bozulmaz.",
       },
     ],
-    guides: ["qr-kod-kartvizit", "dijital-kartvizit-nedir", "nfc-kartvizit-mi-kagit-kartvizit-mi"],
+    guides: [
+      "qr-kod-kartvizit",
+      "qr-kod-nasil-okutulur",
+      "kartvizit-nasil-yapilir",
+      "dijital-kartvizit-nedir",
+      "nfc-kartvizit-mi-kagit-kartvizit-mi",
+    ],
   },
   {
     slug: "dijital-kartvizit-olustur",

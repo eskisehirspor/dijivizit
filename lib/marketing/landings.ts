@@ -264,6 +264,7 @@ export const LANDINGS: Landing[] = [
       "dijital-kartvizit-uygulamasi",
       "dijital-kartvizit-apple-cuzdan",
       "kartvizit-telefona-kaydetme",
+      "qr-kod-nasil-okutulur",
     ],
     siblings: ["nfc-kartvizit", "akilli-kartvizit"],
   },

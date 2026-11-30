@@ -2999,4 +2999,204 @@ export const NEW_GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "qr-kod-nasil-okutulur",
+    label: "QR kod nasıl okutulur?",
+    title: "QR Kod Nasıl Okutulur? iPhone, Android ve Bilgisayar",
+    description:
+      "QR kod nasıl okutulur? iPhone ve Android'de kamerayla, ekran görüntüsünden ve bilgisayarda QR kod okutma adımları; okumayan QR kod için çözümler ve güvenlik.",
+    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    imageAlt: "Telefon ekranında açılmış Dijivizit mobil kartvizit profili",
+    published: "2026-11-30",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Güncel iPhone ve Android telefonlarda QR kod okutmak için ayrı bir uygulama gerekmez. Kamerayı açıp kodu çerçeveye alın; ekranın altında bir bağlantı ya da bildirim belirir, ona dokunduğunuzda kodun içindeki sayfa, kişi kartı veya Wi-Fi bilgisi açılır.",
+        ],
+        link: { href: "/dijital-kartvizit", label: "QR kodlu dijital kartvizit" },
+      },
+      {
+        heading: "iPhone'da QR kod okutma",
+        paragraphs: [
+          "Kamera uygulamasını açın ve arka kamerayı QR koda tutun. Kod tanındığında ekranda sarı bir bağlantı düğmesi çıkar; dokunmanız yeterlidir. Kamera kodu görmüyorsa Ayarlar > Kamera bölümünde QR Kodlarını Tara seçeneğinin açık olduğundan emin olun.",
+          "Denetim Merkezi'ne Kod Tarayıcı'yı da ekleyebilirsiniz. Ayarlar > Denetim Merkezi'nden eklediğiniz bu kısayol, kodu doğrudan tarar ve bağlantıyı açar.",
+        ],
+      },
+      {
+        heading: "Android'de QR kod okutma",
+        paragraphs: [
+          "Çoğu Android telefonun kamera uygulaması QR kodu kendiliğinden tanır. Kamerayı açıp koda tutun ve çıkan bağlantıya dokunun. Menüler markaya göre değişir; tanımazsa kamera ayarlarında QR kod tarama seçeneğini arayın.",
+        ],
+        list: [
+          "Samsung: Kamera ayarlarındaki QR kodlarını tara seçeneğini açın; hızlı ayarlar panelinde ayrıca QR tarayıcı kısayolu bulunur.",
+          "Xiaomi, Redmi, Poco: Kamera uygulaması kodu tanır; bazı modellerde Tarayıcı uygulaması da vardır.",
+          "Diğer markalar: Google Lens ya da Google uygulamasındaki kamera simgesi QR kodu okur.",
+        ],
+      },
+      {
+        heading: "Ekran görüntüsündeki QR kodu okutma",
+        paragraphs: [
+          "Size mesajla gelen ya da telefonunuzun ekranındaki bir QR kodu başka bir telefonla okutmanız gerekmez.",
+        ],
+        list: [
+          "iPhone: Görseli Fotoğraflar'da açın; telefon kodu algıladığında köşede metin simgesi çıkar ya da koda basılı tutarak bağlantıyı açabilirsiniz.",
+          "Android: Görseli Google Fotoğraflar'da açıp Lens düğmesine dokunun; kodun içindeki bağlantı gösterilir.",
+        ],
+      },
+      {
+        heading: "Bilgisayarda QR kod okutma",
+        paragraphs: [
+          "Bilgisayarlarda çoğu zaman yerleşik bir tarayıcı yoktur. Ekrandaki bir QR kodu okutmak için en kolay yol telefonunuzun kamerasını ekrana tutmaktır. Telefon elinizde değilse Chrome'da sayfaya sağ tıklayıp Google Lens ile ara seçeneğini kullanabilir ya da kodun görselini Google Lens'e yükleyebilirsiniz.",
+        ],
+      },
+      {
+        heading: "QR kod okumuyorsa ne yapmalı?",
+        paragraphs: [],
+        list: [
+          "Telefonu biraz uzaklaştırın; kod çerçeveye tam sığmalı ve dört köşesi görünmeli.",
+          "Kamera merceğini silin, ortam karanlıksa ışığı artırın.",
+          "Parlak yüzeylerde ve ekranlarda yansıma olmaması için açıyı hafifçe değiştirin.",
+          "Kâğıtta çok küçük basılmış kodlar okunmayabilir; kartvizitte kenarı en az 2 cm olmalıdır.",
+          "Kod yırtık, buruşuk ya da üzerinde logo kaplanmış alan çok büyükse okunamayabilir; kodun sahibinden linki isteyin.",
+        ],
+        link: { href: "/rehber/kartvizit-olculeri", label: "Kartvizit ölçüleri ve QR kod boyutu" },
+      },
+      {
+        heading: "QR kod okutmak güvenli mi?",
+        paragraphs: [
+          "QR kodu okutmak tek başına telefonunuza bir şey yüklemez; yalnızca kodun içindeki bilgiyi gösterir. Risk, açtığınız bağlantıdadır. Kamera bağlantının adresini önizlemede gösterir: tanımadığınız, garip görünen ya da kısaltılmış bir adresse açmayın.",
+          "Bir QR koddan açılan sayfa sizden şifre, kart bilgisi ya da doğrulama kodu istiyorsa durun. Otopark, şarj istasyonu gibi herkese açık yerlerde orijinal kodun üzerine yapıştırılmış etiketlere dikkat edin.",
+        ],
+      },
+      {
+        heading: "QR kodlu kartvizit okutunca ne olur?",
+        paragraphs: [
+          "Kartvizitlerdeki QR kodlar iki türlüdür. vCard QR kodda iletişim bilgileri kodun içine yazılıdır; okutunca telefon kişiyi rehbere eklemeyi önerir, internet gerekmez. Dijital kartvizit QR kodu ise bir profil linkine gider; açılan sayfada telefon, WhatsApp, sosyal medya ve konum bulunur, Rehberime Kaydet ile kişi kaydedilir.",
+          "Dijivizit'te NFC kartla birlikte aynı profile açılan link ve QR kodunuz da hazırdır; NFC'si olmayan telefonlar kodu ekranınızdan okutur. Bilgileriniz değişince profili panelden güncellersiniz, QR kod aynı kalır.",
+        ],
+        link: { href: "/qr-kartvizit-olustur", label: "Ücretsiz QR kartvizit oluştur" },
+      },
+    ],
+    faq: [
+      {
+        q: "QR kod okutmak için uygulama indirmem gerekir mi?",
+        a: "Güncel iPhone ve Android telefonlarda gerekmez; kamera uygulaması QR kodu tanır. Kameranız tanımıyorsa Google Lens kullanabilirsiniz.",
+      },
+      {
+        q: "QR kod okutmak için internet gerekir mi?",
+        a: "Kodu okumak için gerekmez. Ancak kodun içinde bir web sitesi linki varsa sayfanın açılması için internet bağlantısı gerekir. vCard QR kodlar ise internetsiz de rehbere kaydedilir.",
+      },
+      {
+        q: "Telefonumdaki bir QR kodu aynı telefonla okutabilir miyim?",
+        a: "Evet. Ekran görüntüsünü iPhone'da Fotoğraflar'da, Android'de Google Fotoğraflar'da Lens ile açın; kodun içindeki bağlantı gösterilir.",
+      },
+      {
+        q: "Kartvizitteki QR kod neden okunmuyor?",
+        a: "En sık nedenler kodun çok küçük basılması, parlak yüzeyde yansıma ve düşük ışıktır. Kartvizitte kenarı en az 2 cm olan, koyu renk kod ve açık zemin en kolay okunan seçenektir.",
+      },
+    ],
+  },
+  {
+    slug: "kartvizit-nasil-yapilir",
+    label: "Kartvizit nasıl yapılır?",
+    title: "Kartvizit Nasıl Yapılır? Word, Canva ve Baskı Adımları",
+    description:
+      "Kartvizit nasıl yapılır? Bilgileri seçme, Word ya da Canva'da tasarlama, ölçü ve kesim payı, baskıya dosya hazırlama ve dijital kartvizit yapma adımları.",
+    image: "/rehber/yeni-isletme-kontrol-listesi.jpg",
+    imageAlt: "Üst üste duran açık ahşap, koyu ahşap, gold, gümüş ve siyah Dijivizit kartvizitler",
+    published: "2026-11-30",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Kartvizit yapmak dört adımdır: karta yazılacak bilgileri seçin, Word, Canva ya da bir tasarım programında 85 × 55 mm ölçüsünde tasarlayın, dosyayı kesim paylı PDF olarak kaydedin ve matbaaya gönderin. Kâğıda basılmayacak bir kartvizit istiyorsanız dijital kartvizit dakikalar içinde hazırlanır ve link, QR kod ya da NFC kartla paylaşılır.",
+        ],
+        link: { href: "/kartvizit", label: "NFC kartvizit modelleri ve fiyatları" },
+      },
+      {
+        heading: "1. Karta ne yazacağınıza karar verin",
+        paragraphs: [
+          "Önce içeriği netleştirin; tasarım ondan sonra gelir. Ad soyad, unvan, şirket, telefon ve e-posta temel bilgilerdir. Web sitesi, adres ve bir sosyal medya hesabı işinize göre eklenir. Her şeyi sığdırmaya çalışmayın: küçük bir kartta az bilgi daha okunaklıdır.",
+        ],
+        link: { href: "/rehber/kartvizite-ne-yazilir", label: "Kartvizite ne yazılır?" },
+      },
+      {
+        heading: "2. Word'de kartvizit yapmak",
+        paragraphs: [
+          "Word'de Dosya > Yeni bölümündeki arama kutusuna kartvizit yazın ve hazır şablonlardan birini açın. Şablonlar genellikle bir sayfaya birden fazla kart yerleştirir; bir kartta yaptığınız değişikliği diğerlerine kopyalayın.",
+          "Word evde yazıcıdan basılacak kartlar için pratiktir, ancak matbaa baskısında renk ve kesim payı ayarı sınırlıdır. Matbaaya gönderecekseniz dosyayı PDF olarak kaydedin ve matbaanın istediği ölçüyü sorun.",
+        ],
+      },
+      {
+        heading: "3. Canva ile kartvizit tasarlamak",
+        paragraphs: [
+          "Canva'da kartvizit araması yaparak bir şablon seçin. Hazır şablonların bir kısmı Amerikan ölçüsündedir; Türkiye'de yaygın ölçü için özel boyut olarak 85 × 55 mm girin.",
+          "Tasarım bitince İndir menüsünden baskı için PDF seçeneğini seçin ve kırpma işaretleri ile taşma payını açın. Matbaanız CMYK dosya istiyorsa bunu da önceden sorun.",
+        ],
+        link: {
+          href: "/rehber/kartvizit-tasarimi-ipuclari",
+          label: "Kartvizit tasarımı için 10 ipucu",
+        },
+      },
+      {
+        heading: "4. Ölçü, kesim payı ve dosya ayarları",
+        paragraphs: [
+          "Hangi programı kullanırsanız kullanın, baskı öncesi şu ayarlar kartın düzgün çıkmasını sağlar:",
+        ],
+        list: [
+          "Net ölçü: 85 × 55 mm (dikey kartta 55 × 85 mm).",
+          "Kesim payı: her kenara 2–3 mm; 3 mm payla dosya 91 × 61 mm olur.",
+          "Güvenli alan: ad, telefon ve QR kod kesim çizgisinden en az 3–5 mm içeride.",
+          "Çözünürlük: en az 300 dpi; logo mümkünse vektörel.",
+          "Yazı boyutu: iletişim bilgileri için 7–8 punto altına inmeyin.",
+        ],
+        link: { href: "/rehber/kartvizit-olculeri", label: "Kartvizit ölçüleri rehberi" },
+      },
+      {
+        heading: "5. Kartviziti bastırmak",
+        paragraphs: [
+          "Matbaaya PDF dosyanızla birlikte kâğıt türünü, gramajı, tek ya da çift yüz baskıyı ve adedi bildirin. Kâğıt kartvizitler genellikle 300–400 gr/m² kâğıda basılır; selofan, lak ya da yaldız gibi seçenekler fiyatı değiştirir.",
+          "Çok sayıda bastırmadan önce bir örnek isteyin ve kartı elinizde kontrol edin: numaradaki tek bir hatalı rakam, tüm baskının yeniden yapılması demektir.",
+        ],
+        link: {
+          href: "/rehber/kartvizit-fiyatlari",
+          label: "Kartvizit fiyatları neye göre değişir?",
+        },
+      },
+      {
+        heading: "Kartvizite QR kod eklemek",
+        paragraphs: [
+          "Kâğıt kartvizite QR kod eklemek, karşınızdakinin sizi rehberine elle yazmasına gerek bırakmaz. Ücretsiz QR kartvizit aracında bilgilerinizi yazıp okutulunca rehbere kaydedilen kodu PNG olarak indirebilir, kartınızın arka yüzüne yerleştirebilirsiniz. Kodu kenarı en az 2 cm olacak şekilde basın.",
+        ],
+        link: { href: "/qr-kartvizit-olustur", label: "Ücretsiz QR kartvizit oluştur" },
+      },
+      {
+        heading: "Dijital kartvizit yapmak",
+        paragraphs: [
+          "Bilgileriniz sık değişiyorsa ya da kartvizitlerin cüzdanda kaldığını düşünüyorsanız dijital kartvizit daha az zahmetlidir. Dijital kartvizit oluşturma aracında bilgilerinizi yazıp profilinizin telefonda nasıl görüneceğini hemen görürsünüz. Yayına aldığınızda link ve QR kodunuz e-postanıza gelir; numaranız değişince profili güncellersiniz, yeniden baskı gerekmez.",
+          `Kartsız dijital kartvizit aylık ${formatTry(DIGITAL_MONTHLY)}'dir. Fiziksel bir kart da isterseniz PVC ve ahşap NFC kartlar ${formatTry(PVC_PRICE)}, metal kartlar ${formatTry(METAL_PRICE)}'dir ve ilk yıl profil dahildir; kart telefona dokundurulduğunda aynı profil açılır.`,
+        ],
+        link: { href: "/dijital-kartvizit-olustur", label: "Dijital kartvizit oluştur" },
+      },
+    ],
+    faq: [
+      {
+        q: "Kartvizit kendim yapabilir miyim?",
+        a: "Evet. Word ya da Canva'daki hazır şablonlarla kendi kartvizitinizi tasarlayabilir, 85 × 55 mm ölçüsünde ve kesim paylı PDF olarak matbaaya gönderebilirsiniz.",
+      },
+      {
+        q: "Kartvizit hangi programda yapılır?",
+        a: "Basit kartlar için Word ve Canva yeterlidir. Profesyonel baskı ve kurumsal kimlik için tasarımcılar genellikle Adobe Illustrator ya da InDesign gibi vektörel programları kullanır.",
+      },
+      {
+        q: "Evde yazıcıdan kartvizit basılır mı?",
+        a: "Kalın kâğıdı destekleyen bir yazıcı ve hazır kesimli kartvizit kâğıdıyla basılabilir. Ancak kâğıt kalınlığı ve kesim kalitesi matbaa baskısı kadar düzgün olmaz; dağıtacağınız kartlar için matbaa daha iyi sonuç verir.",
+      },
+      {
+        q: "Telefondan kartvizit yapılır mı?",
+        a: "Evet. Canva'nın mobil uygulamasıyla kâğıt kartvizit tasarlayabilir ya da tarayıcıdan dijital kartvizit oluşturabilirsiniz; dijital kartvizit için uygulama indirmeniz gerekmez.",
+      },
+    ],
+  },
 ];
