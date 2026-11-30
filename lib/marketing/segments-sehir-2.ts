@@ -76,7 +76,7 @@ export const MORE_SEHIR: Landing[] = [
     siblings: [
       "dijital-kartvizit/mersin",
       "dijital-kartvizit/gaziantep",
-      "dijital-kartvizit/konya",
+      "dijital-kartvizit/hatay",
       "dijital-kartvizit/antalya",
     ],
   },
@@ -225,8 +225,8 @@ export const MORE_SEHIR: Landing[] = [
     siblings: [
       "dijital-kartvizit/adana",
       "dijital-kartvizit/mersin",
-      "dijital-kartvizit/kayseri",
-      "dijital-kartvizit/istanbul",
+      "dijital-kartvizit/hatay",
+      "dijital-kartvizit/diyarbakir",
     ],
   },
   {
@@ -302,7 +302,7 @@ export const MORE_SEHIR: Landing[] = [
       "dijital-kartvizit/konya",
       "dijital-kartvizit/ankara",
       "dijital-kartvizit/gaziantep",
-      "dijital-kartvizit/eskisehir",
+      "dijital-kartvizit/malatya",
     ],
   },
   {
@@ -744,5 +744,435 @@ export const MORE_SEHIR: Landing[] = [
       "instagram-kartvizit",
     ],
     siblings: ["dijital-kartvizit/antalya", "dijital-kartvizit/izmir", "dijital-kartvizit/denizli"],
+  },
+  {
+    slug: "dijital-kartvizit/manisa",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Manisa",
+    title: "Manisa NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Manisa'da NFC kartvizit ve dijital kartvizit: organize sanayi, beyaz eşya ve elektronik tedarikçileri, üzüm ve tarım firmaları için. Ücretsiz kargoyla.",
+    h1: "Manisa'da NFC ve dijital kartvizit",
+    lead: "Manisa'da bir tedarikçi görüşmesi çoğu zaman organize sanayideki bir fabrikanın toplantı odasında, bir üzüm alımı ise bağın kenarında yapılır. Tanıştığınız kişinin rehberine tek dokunuşla girin; teknik dokümanınız ve kataloğunuz da yanınızda olsun.",
+    sections: [
+      {
+        heading: "Manisa'da sanayi, tarım ve kartvizit",
+        paragraphs: [
+          "Manisa, organize sanayi bölgesiyle beyaz eşya, elektronik ve otomotiv yan sanayinde Ege'nin önemli üretim merkezlerindendir. Fabrikaların çevresinde yüzlerce tedarikçi, lojistik ve hizmet firması çalışır. Sultaniye üzümü, zeytin ve tarım ürünleri ise ilçelerde ticaretin temelidir.",
+          "Satın alma, kalite ve üretim ekipleriyle yapılan görüşmelerde aynı firmadan birçok kişiyle tanışırsınız. Kâğıt kartvizit bir masada unutulur; Dijivizit kartını telefona dokundurduğunuzda adınız, firmanız ve telefonlarınız karşı tarafın rehberine tek kayıt olarak eklenir.",
+        ],
+      },
+      {
+        heading: "Tedarikçi ve satış ekipleri için akıllı kartvizit",
+        list: [
+          "Firma tanıtımını, kalite belgelerini ve ürün föylerini PDF olarak profile ekleyin; satın almacı görüşmeden sonra da ulaşır",
+          "Satış, teknik destek ve sevkiyat numaralarınızı ayrı, etiketli satırlarda gösterin",
+          "Değişen fiyat listesini panelden yenisiyle değiştirin; dağıttığınız kartlar ve QR kodlar güncel dosyayı açar",
+          "Size verilen kâğıt kartvizitlerin fotoğrafını çekin; ad, firma ve telefon otomatik okunsun, her birine takip hatırlatması kurun",
+        ],
+      },
+      {
+        heading: "Bağdan ihracata: üzüm ve tarım ticareti",
+        paragraphs: [
+          "Kuru üzüm ve tarım ürünü alan tüccarlar, ihracatçılar ve kooperatifler sezon boyunca çok sayıda üreticiyle görüşür. Profilinize WhatsApp bağlantınızı ve konumunuzu ekleyin; üretici sizi tek dokunuşla kaydeder, sonra doğrudan yazar.",
+          "Sahada herkesin telefonunda NFC açık olmayabilir. Profilinizin QR kodunu kendi telefonunuzdan okutabilir ya da linki paylaşabilirsiniz; uygulama indirmek gerekmez.",
+        ],
+      },
+      {
+        heading: "Manisa'ya sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Manisa'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Satış ve tedarik ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden çalışanlara atanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Manisa'da NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Manisa'da mağazamız yoktur; kartlar Manisa'nın tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Çalışan ayrılınca kartı ne yapacağız?",
+        a: "Ekip panelinden kartı yeni çalışana devredersiniz; aynı kart yeni kişinin profilini açar. Geri alınamayan kartı panelden kapatabilirsiniz.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Kartın üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu bulunur; adınız ve bilgileriniz kartta değil profilinizde durur. Bilgileriniz değiştiğinde kartı yeniden bastırmazsınız.",
+      },
+    ],
+    guides: [
+      "kurumsal-dijital-kartvizit",
+      "fuarda-kartvizit",
+      "nfc-kartvizit-mi-kagit-kartvizit-mi",
+      "kartvizit-telefona-kaydetme",
+    ],
+    siblings: [
+      "dijital-kartvizit/izmir",
+      "dijital-kartvizit/aydin",
+      "dijital-kartvizit/balikesir",
+      "dijital-kartvizit/denizli",
+    ],
+  },
+  {
+    slug: "dijital-kartvizit/balikesir",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Balıkesir",
+    title: "Balıkesir NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Balıkesir'de NFC kartvizit ve dijital kartvizit: zeytinyağı üreticileri, gıda ve hayvancılık firmaları, Edremit ve Ayvalık'ta turizm için akıllı kartvizit.",
+    h1: "Balıkesir'de NFC ve dijital kartvizit",
+    lead: "Balıkesir'de bir zeytinyağı siparişi bir tadımda, bir yem ya da süt anlaşması bir çiftlik ziyaretinde, bir otel rezervasyonu ise körfezde bir sohbette başlar. Tanıştığınız kişi sizi tek dokunuşla rehberine kaydetsin.",
+    sections: [
+      {
+        heading: "Balıkesir'de ticaret ve kartvizit",
+        paragraphs: [
+          "Balıkesir; Edremit Körfezi'nden Ayvalık'a uzanan zeytinliklerle zeytin ve zeytinyağının, iç kesimlerde hayvancılık, süt ürünleri, yem ve beyaz et üretiminin güçlü olduğu bir şehirdir. Bandırma limanı ve sanayisi, körfezdeki turizm de il ekonomisinin önemli parçalarıdır.",
+          "Bu işlerin çoğunda müşteriyle ilk görüşme yüz yüze, sonrası telefonla ve WhatsApp'la yürür. Doğru numaranın ilk tanışmada rehbere girmesi sonraki her siparişi kolaylaştırır.",
+        ],
+      },
+      {
+        heading: "Zeytinyağı üreticileri ve gıda firmaları için",
+        list: [
+          "Ürün kataloğunuzu ve fiyat listenizi PDF olarak profile ekleyin; tadıma gelen müşteri evine döndükten sonra da sipariş verir",
+          "Hasat sonrası değişen fiyat listesini panelden yenisiyle değiştirin; kart ve QR kod aynı kalır",
+          "Online mağazanızı, Instagram hesabınızı ve WhatsApp sipariş hattınızı tek profilde toplayın",
+          "Mağazada ve pazar standında profil QR kodu bulundurun; müşteri sizi rehberine kaydeder, bir sonraki siparişte doğrudan arar",
+        ],
+      },
+      {
+        heading: "Körfezde turizm ve sezonluk ekipler",
+        paragraphs: [
+          "Ayvalık, Edremit ve Erdek çevresindeki otel, pansiyon ve restoranlar profil QR kodunu resepsiyona ve masalara koyar; misafir sizi kaydeder, gelecek yıl yeniden yazar.",
+          "Ekip panelinde fiziksel kart çalışana atanır; sezon bittiğinde aynı kart yeni çalışana devredilir. Kaybolan kart panelden kapatılır.",
+        ],
+      },
+      {
+        heading: "Balıkesir'e sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Balıkesir'de şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Balıkesir'de NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Balıkesir'de mağazamız yoktur; kartlar Balıkesir'in tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Müşterim beni telefonuna nasıl kaydeder?",
+        a: "Kartı telefonuna dokundurduğunuzda ya da QR kodu okuttuğunda profiliniz açılır; Rehberime Kaydet'e dokunur ve bilgileriniz tek kayıt olarak eklenir. Uygulama gerekmez.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Fiyat listemiz değişince kartları yeniden bastırmamız gerekir mi?",
+        a: "Hayır. Yeni listeyi panelden yüklersiniz; dağıttığınız kartlar ve QR kodlar güncel dosyayı açar.",
+      },
+    ],
+    guides: ["ahsap-kartvizit", "whatsapp-kartvizit", "instagram-kartvizit", "qr-kod-kartvizit"],
+    siblings: [
+      "dijital-kartvizit/bursa",
+      "dijital-kartvizit/izmir",
+      "dijital-kartvizit/manisa",
+      "dijital-kartvizit/tekirdag",
+    ],
+  },
+  {
+    slug: "dijital-kartvizit/aydin",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Aydın",
+    title: "Aydın NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Aydın'da NFC kartvizit ve dijital kartvizit: incir ve zeytin ihracatçıları, Kuşadası ve Didim'de otel, emlak ve turizm firmaları için akıllı kartvizit.",
+    h1: "Aydın'da NFC ve dijital kartvizit",
+    lead: "Aydın'da bir incir ihracatı bir alıcı ziyaretinde, bir villa satışı ise Kuşadası'nda yabancı bir müşteriyle yapılan ilk görüşmede başlar. İletişim bilgileriniz ve sunumunuz tanıştığınız anda karşınızdakinin telefonunda olsun.",
+    sections: [
+      {
+        heading: "Aydın'da tarım, ihracat ve turizm",
+        paragraphs: [
+          "Aydın; kuru incir, zeytin ve zeytinyağı, kestane ve pamukta Türkiye'nin önde gelen üretim bölgelerindendir ve bu ürünlerin önemli bir kısmı ihraç edilir. Kuşadası ve Didim ise yerli ve yabancı turistin, yazlık ve konut alıcılarının yoğun olduğu turizm merkezleridir.",
+          "İhracatçı yabancı alıcıyla, emlak danışmanı yurt dışında yaşayan müşteriyle uzun süre telefondan ve WhatsApp'tan görüşür. İlk tanışmada doğru numaranın kaydedilmesi bu yazışmanın başlangıcıdır.",
+        ],
+      },
+      {
+        heading: "İhracatçılar için akıllı kartvizit",
+        list: [
+          "Ürün kataloğunu, analiz raporlarını ve sertifikaları PDF olarak profile ekleyin; alıcı ülkesine döndükten sonra da inceler",
+          "Numaralarınızı +90 ile başlayarak girin; yurt dışından doğrudan aranır, WhatsApp'tan tek dokunuşla yazılırsınız",
+          "“Hakkımda” yazısına kısa bir İngilizce tanıtım ekleyin",
+          "Numune gönderdiğiniz her alıcıya takip hatırlatması kurun; günü gelince e-postanıza düşer",
+        ],
+      },
+      {
+        heading: "Kuşadası ve Didim'de emlak ve otelcilik",
+        paragraphs: [
+          "Yabancı alıcıyla çalışan emlak danışmanları için profil; portföy sunumunu, iletişim bilgilerini ve konumu tek bağlantıda toplar. Analitik panelinde profilinizin hangi şehirlerden açıldığını görürsünüz.",
+          "Otel, acente ve restoranlar profil QR kodunu resepsiyona ve masalara koyar; misafir sizi kaydeder, WhatsApp'tan yazar. Ekip panelinde kartlar sezonluk çalışanlara atanır ve devredilir.",
+        ],
+      },
+      {
+        heading: "Aydın'a sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Aydın'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Aydın'da NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Aydın'da mağazamız yoktur; kartlar Aydın'ın tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Yabancı müşterilerim kartı okutabilir mi?",
+        a: "Evet. Profil, uygulama gerekmeden her telefonun tarayıcısında açılır; NFC'si kapalı telefonlar için profil QR kodunu ekranınızdan okutabilirsiniz.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Kartın üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu bulunur; adınız ve bilgileriniz kartta değil profilinizde durur. Bilgileriniz değiştiğinde kartı yeniden bastırmazsınız.",
+      },
+    ],
+    guides: [
+      "fuarda-kartvizit",
+      "whatsapp-kartvizit",
+      "dijital-kartvizit-ornekleri",
+      "nfc-kartvizit-hangi-telefonlarda-calisir",
+    ],
+    siblings: [
+      "dijital-kartvizit/izmir",
+      "dijital-kartvizit/mugla",
+      "dijital-kartvizit/denizli",
+      "dijital-kartvizit/manisa",
+    ],
+  },
+  {
+    slug: "dijital-kartvizit/hatay",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Hatay",
+    title: "Hatay NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Hatay'da NFC kartvizit ve dijital kartvizit: İskenderun'da demir-çelik, liman ve lojistik firmaları, ihracatçılar ve inşaat sektörü için akıllı kartvizit.",
+    h1: "Hatay'da NFC ve dijital kartvizit",
+    lead: "Hatay'da iş bir İskenderun limanı görüşmesinde, bir nakliye anlaşmasında ya da bir şantiye toplantısında başlar. Tanıştığınız kişinin rehberine tek dokunuşla girin; firma bilgileriniz ve belgeleriniz de yanınızda olsun.",
+    sections: [
+      {
+        heading: "Hatay'da sanayi, liman ve ticaret",
+        paragraphs: [
+          "Hatay; İskenderun Körfezi'ndeki limanları ve demir-çelik sanayisiyle Türkiye'nin önemli üretim ve lojistik merkezlerindendir. Uluslararası nakliye, ihracat ve dış ticaret firmaları, tarım ve gıda üreticileri ile inşaat sektörü ilin iş hayatını belirler.",
+          "Nakliyeci, gümrük müşaviri, tedarikçi ve müteahhitler gün içinde çok sayıda kişiyle görüşür. Kâğıt kartvizit kamyon kabininde ya da şantiye konteynerinde kaybolur; Dijivizit kartını telefona dokundurduğunuzda bilgileriniz karşı tarafın rehberine tek kayıt olarak eklenir.",
+        ],
+      },
+      {
+        heading: "Lojistik ve dış ticaret firmaları için",
+        list: [
+          "Firma tanıtımınızı, yetki belgelerinizi ve hizmet listenizi PDF olarak profile ekleyin",
+          "Operasyon, satış ve muhasebe numaralarınızı ayrı, etiketli satırlarda gösterin",
+          "Numaralarınızı +90 ile başlayarak girin; yurt dışındaki müşteri doğrudan arar, WhatsApp'tan yazar",
+          "Size verilen kâğıt kartvizitlerin fotoğrafını çekin; ad, firma ve telefon otomatik okunsun, her birine takip hatırlatması kurun",
+        ],
+      },
+      {
+        heading: "İnşaat ve yeniden yapılanma projelerinde",
+        paragraphs: [
+          "Şantiyelerde müteahhit, taşeron, tedarikçi ve mühendisler sürekli yeni kişilerle tanışır. Proje referanslarınızı ve ürün föylerinizi profile eklerseniz, satın almacı belgelere tek dokunuşla ulaşır.",
+          "Ekip panelinde kartlar çalışanlara atanır; çalışan ayrıldığında aynı kart yeni kişiye devredilir. Bilgileriniz değişince profili güncellersiniz, kartı yeniden bastırmazsınız.",
+        ],
+      },
+      {
+        heading: "Hatay'a sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Hatay'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hatay'da NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Hatay'da mağazamız yoktur; kartlar Hatay'ın tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Telefonunda NFC olmayan biri kartı okutabilir mi?",
+        a: "NFC'si olmayan ya da kapalı telefonlar için profil QR kodunu kendi ekranınızdan okutursunuz ya da linki WhatsApp'tan gönderirsiniz. Uygulama gerekmez.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Kartın üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu bulunur; adınız ve bilgileriniz kartta değil profilinizde durur. Bilgileriniz değiştiğinde kartı yeniden bastırmazsınız.",
+      },
+    ],
+    guides: [
+      "kurumsal-dijital-kartvizit",
+      "kartvizit-telefona-kaydetme",
+      "nfc-kartvizit-mi-kagit-kartvizit-mi",
+      "metal-kartvizit",
+    ],
+    siblings: [
+      "dijital-kartvizit/adana",
+      "dijital-kartvizit/mersin",
+      "dijital-kartvizit/gaziantep",
+    ],
+  },
+  {
+    slug: "dijital-kartvizit/diyarbakir",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Diyarbakır",
+    title: "Diyarbakır NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Diyarbakır'da NFC kartvizit ve dijital kartvizit: ticaret, tarım, inşaat ve sağlık sektörü için akıllı kartvizit. Uygulamasız, 72 saatte ücretsiz kargoyla.",
+    h1: "Diyarbakır'da NFC ve dijital kartvizit",
+    lead: "Diyarbakır bölgenin ticaret, sağlık ve hizmet merkezidir; bir toptancı, bir müteahhit ya da bir klinik her gün çevre illerden gelen müşterilerle görüşür. Bu müşteriler sizi telefonlarına tek dokunuşla kaydetsin.",
+    sections: [
+      {
+        heading: "Diyarbakır'da iş hayatı ve kartvizit",
+        paragraphs: [
+          "Diyarbakır; toptan ve perakende ticaret, tarım ve tarıma dayalı sanayi, inşaat ve sağlık hizmetlerinde Güneydoğu Anadolu'nun önde gelen şehirlerindendir. Buğday, pamuk ve karpuz üretimi, çevre illere uzanan toptan ticaret ağı ve hastaneleriyle bölgeden sürekli ziyaretçi alır.",
+          "Çevre illerden gelen müşteri bir kez görüşür, sonrasını telefonla yürütür. Kâğıt kartvizit kaybolursa iletişim de kopar; profilinize eklenen numara, WhatsApp ve konum ise müşterinin rehberinde kalır.",
+        ],
+      },
+      {
+        heading: "Toptancılar ve bayiler için akıllı kartvizit",
+        list: [
+          "Ürün kataloğunuzu ve fiyat listenizi PDF olarak profile ekleyin; çevre illerdeki müşteriniz sipariş verirken bakar",
+          "Değişen fiyat listesini panelden yenisiyle değiştirin; dağıttığınız kartlar ve QR kodlar güncel dosyayı açar",
+          "Satış, depo ve muhasebe numaralarınızı ayrı, etiketli satırlarda gösterin",
+          "Dükkânınıza profil QR kodu asın; müşteri sizi kaydeder, bir sonraki siparişte WhatsApp'tan yazar",
+        ],
+      },
+      {
+        heading: "Sağlık, inşaat ve hizmet sektörü",
+        paragraphs: [
+          "Doktor, diş hekimi ve klinikler randevu hattını, WhatsApp'ı ve konumu profilde toplar; hasta kliniği haritadan tek dokunuşla bulur. Müteahhit ve emlak danışmanları proje sunumlarını ve portföylerini profile ekler.",
+          "Profil uygulama gerekmeden her telefonun tarayıcısında açılır. NFC'si kapalı telefonlar için profil QR kodunu ekranınızdan okutabilir ya da linki paylaşabilirsiniz.",
+        ],
+      },
+      {
+        heading: "Diyarbakır'a sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Diyarbakır'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Diyarbakır'da NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Diyarbakır'da mağazamız yoktur; kartlar Diyarbakır'ın tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Müşterim beni telefonuna nasıl kaydeder?",
+        a: "Kartı telefonuna dokundurduğunuzda ya da QR kodu okuttuğunda profiliniz açılır; Rehberime Kaydet'e dokunur ve bilgileriniz tek kayıt olarak eklenir. Uygulama gerekmez.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Kartın üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu bulunur; adınız ve bilgileriniz kartta değil profilinizde durur. Bilgileriniz değiştiğinde kartı yeniden bastırmazsınız.",
+      },
+    ],
+    guides: [
+      "dijital-kartvizit-nedir",
+      "whatsapp-kartvizit",
+      "kartvizit-telefona-kaydetme",
+      "nfc-kartvizit-hangi-telefonlarda-calisir",
+    ],
+    siblings: [
+      "dijital-kartvizit/gaziantep",
+      "dijital-kartvizit/malatya",
+      "dijital-kartvizit/doktor",
+    ],
+  },
+  {
+    slug: "dijital-kartvizit/malatya",
+    parent: PARENT,
+    kind: "sehir",
+    term: "Malatya",
+    title: "Malatya NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
+    description:
+      "Malatya'da NFC kartvizit ve dijital kartvizit: kayısı üreticileri ve ihracatçıları, tekstil, inşaat ve ticaret firmaları için akıllı kartvizit. Ücretsiz kargo.",
+    h1: "Malatya'da NFC ve dijital kartvizit",
+    lead: "Malatya'da bir kayısı satışı bir tüccarın deposunda, bir ihracat anlaşması ise yabancı bir alıcıyla yapılan numune görüşmesinde başlar. İletişim bilgileriniz ve kataloğunuz tanıştığınız anda karşınızdakinin telefonunda olsun.",
+    sections: [
+      {
+        heading: "Malatya'da kayısı, sanayi ve ticaret",
+        paragraphs: [
+          "Malatya, dünyada kuru kayısı denince akla gelen ilk şehirlerdendir; üretimin büyük bölümü işlenip ihraç edilir. Kayısının yanında tekstil ve hazır giyim, gıda, inşaat ve toptan ticaret de şehrin önemli sektörleridir.",
+          "Kayısı tüccarı ve ihracatçılar sezon boyunca hem üreticiyle hem de yurt içi ve yurt dışındaki alıcılarla görüşür. Bu yazışmanın ilk adımı, doğru numaranın rehbere girmesidir.",
+        ],
+      },
+      {
+        heading: "Kayısı ihracatçıları ve tüccarlar için",
+        list: [
+          "Ürün kataloğunu, analiz raporlarını ve sertifikaları PDF olarak profile ekleyin; alıcı numune inceledikten sonra da ulaşır",
+          "Sezona göre değişen fiyat listesini panelden yenisiyle değiştirin; kart ve QR kod aynı kalır",
+          "Numaralarınızı +90 ile başlayarak girin ve “Hakkımda” yazısına kısa bir İngilizce tanıtım ekleyin",
+          "Numune gönderdiğiniz her alıcıya takip hatırlatması kurun; günü gelince e-postanıza düşer, WhatsApp mesajı hazır yazılmış olur",
+        ],
+      },
+      {
+        heading: "Tekstil, inşaat ve perakende",
+        paragraphs: [
+          "Tekstil ve hazır giyim üreticileri koleksiyon kataloğunu, müteahhit ve emlak danışmanları proje sunumlarını profile ekler. Kayısı ve kuru meyve satan mağazalar ise profil QR kodunu tezgâha koyar; müşteri sizi kaydeder, bir sonraki siparişi WhatsApp'tan verir.",
+          "Profil uygulama gerekmeden her telefonda açılır. NFC'si kapalı telefonlar için profil QR kodunu ekranınızdan okutabilir ya da linki paylaşabilirsiniz.",
+        ],
+      },
+      {
+        heading: "Malatya'ya sipariş ve teslimat",
+        paragraphs: [
+          "Dijivizit'in Malatya'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Malatya'da NFC kartvizit nereden alınır?",
+        a: "Dijivizit'ten online sipariş verirsiniz. Malatya'da mağazamız yoktur; kartlar Malatya'nın tüm ilçelerine ücretsiz kargoyla gönderilir.",
+      },
+      {
+        q: "Fiyat listemiz her sezon değişiyor, kartları yeniden bastırmamız gerekir mi?",
+        a: "Hayır. Yeni listeyi panelden yüklersiniz; dağıttığınız kartlar ve QR kodlar güncel dosyayı açar.",
+      },
+      {
+        q: "Hangi kart seçenekleri var?",
+        a: "Mat siyah PVC ile koyu ve açık ahşap 2.500 TL, siyah, gümüş ve gold metal 4.000 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+      },
+      {
+        q: "Kartın üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu bulunur; adınız ve bilgileriniz kartta değil profilinizde durur. Bilgileriniz değiştiğinde kartı yeniden bastırmazsınız.",
+      },
+    ],
+    guides: [
+      "fuarda-kartvizit",
+      "dijital-kartvizit-ornekleri",
+      "whatsapp-kartvizit",
+      "kurumsal-dijital-kartvizit",
+    ],
+    siblings: [
+      "dijital-kartvizit/kayseri",
+      "dijital-kartvizit/gaziantep",
+      "dijital-kartvizit/diyarbakir",
+    ],
   },
 ];

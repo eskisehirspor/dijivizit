@@ -1181,7 +1181,8 @@ const BASE_SEGMENTS: Landing[] = [
     siblings: [
       "dijital-kartvizit/istanbul",
       "dijital-kartvizit/antalya",
-      "dijital-kartvizit/bursa",
+      "dijital-kartvizit/manisa",
+      "dijital-kartvizit/aydin",
       "dijital-kartvizit/satis-temsilcisi",
     ],
   },
@@ -1258,7 +1259,7 @@ const BASE_SEGMENTS: Landing[] = [
     siblings: [
       "dijital-kartvizit/kocaeli",
       "dijital-kartvizit/istanbul",
-      "dijital-kartvizit/eskisehir",
+      "dijital-kartvizit/balikesir",
       "dijital-kartvizit/satis-temsilcisi",
     ],
   },

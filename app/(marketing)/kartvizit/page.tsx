@@ -4,7 +4,14 @@ import Link from "next/link";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
-import { FINISHES, formatPrice, formatTry } from "@/lib/orders/finishes";
+import {
+  CARD_FINISHES,
+  FINISHES,
+  PRICING,
+  formatPrice,
+  formatTry,
+  unitPrice,
+} from "@/lib/orders/finishes";
 import { getLanding } from "@/lib/marketing/landings";
 
 /** The NFC kartvizit explainer lives here too: Google ranks this page for the term. */
@@ -107,6 +114,52 @@ export default function ProductsPage() {
           </li>
         ))}
       </ul>
+
+      <section className="mt-20 flex max-w-3xl flex-col gap-4 border-t border-border/60 pt-16">
+        <h2 className="text-2xl font-semibold tracking-tight">NFC kartvizit fiyat tablosu</h2>
+        <p className="leading-relaxed text-pretty text-foreground/85">
+          Fiyatlar kart başınadır; KDV, kargo ve ilk yıl dijital profil dahildir.{" "}
+          {PRICING.bulkMinQuantity} ve üzeri adette kart başına %{PRICING.bulkDiscountPercent}{" "}
+          indirim uygulanır.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[28rem] border-collapse text-left">
+            <thead>
+              <tr className="border-b border-border/60 text-sm text-muted-foreground">
+                <th scope="col" className="py-3 pr-4 font-medium">
+                  Kart
+                </th>
+                <th scope="col" className="py-3 pr-4 font-medium">
+                  1–{PRICING.bulkMinQuantity - 1} adet
+                </th>
+                <th scope="col" className="py-3 font-medium">
+                  {PRICING.bulkMinQuantity}+ adet
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {CARD_FINISHES.map((f) => (
+                <tr key={f.id} className="border-b border-border/60">
+                  <th scope="row" className="py-3 pr-4 font-medium">
+                    <Link href={`/kartvizit/${f.slug}`} className="hover:underline">
+                      {f.name}
+                    </Link>
+                  </th>
+                  <td className="py-3 pr-4">{formatTry(f.price)}</td>
+                  <td className="py-3">{formatTry(unitPrice(f, PRICING.bulkMinQuantity))}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="leading-relaxed text-pretty text-foreground/85">
+          Kâğıt kartvizitle yıllık maliyeti karşılaştırmak için{" "}
+          <Link href="/kartvizit-maliyet-hesaplama" className="underline">
+            kartvizit maliyet hesaplama
+          </Link>{" "}
+          aracını kullanabilirsiniz.
+        </p>
+      </section>
 
       <section className="mt-20 flex max-w-2xl flex-col gap-4 border-t border-border/60 pt-16">
         <h2 className="text-2xl font-semibold tracking-tight">Fiyat ve koşullar</h2>

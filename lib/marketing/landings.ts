@@ -7,6 +7,11 @@
  * Every claim here must match what the product actually does (see the app and
  * docs/kilavuz); prices come from lib/orders/finishes.ts.
  */
+import { FINISHES, PRICING, formatTry } from "@/lib/orders/finishes";
+
+const PVC_PRICE = FINISHES.find((f) => f.material === "pvc")!.price;
+const METAL_PRICE = FINISHES.find((f) => f.material === "metal")!.price;
+
 export type LandingSection = {
   heading: string;
   paragraphs?: string[];
@@ -110,7 +115,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "NFC kartvizit fiyatları ne kadar?",
-        a: "Güncel fiyatlar bu sayfada ve Fiyatlar sayfasında yazar; KDV dahil, kargo ücretsizdir. 10 ve üzeri adette indirim uygulanır.",
+        a: `Mat siyah PVC ve ahşap NFC kartvizit ${formatTry(PVC_PRICE)}, siyah, gümüş ve gold metal NFC kartvizit ${formatTry(METAL_PRICE)}'dir. Fiyatlara KDV, kargo ve ilk yıl dijital profil dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
       },
     ],
     guides: [
