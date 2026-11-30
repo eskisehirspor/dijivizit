@@ -175,11 +175,21 @@ def main():
     w, h = (int(v) for v in a.res.split("x"))
     os.makedirs(a.out, exist_ok=True)
     for sid in ids:
-        out = os.path.join(a.out, f"{sid}.png")
+        cut = bool(os.environ.get("CUTOUT"))
+        out = os.path.join(a.out, f"{sid.replace('noir-', 'cut-') if cut else sid}.png")
         if os.environ.get("SKIP_EXISTING") and os.path.exists(out):
             continue
         SHOTS[sid]()
         sc = bpy.context.scene
+        if cut:
+            # Product alone on transparent film; floor only catches its shadow,
+            # so the post can put type behind and in front of it.
+            if "Wall" in bpy.data.objects:
+                bpy.data.objects.remove(bpy.data.objects["Wall"])
+            if "Floor" in bpy.data.objects:
+                bpy.data.objects["Floor"].is_shadow_catcher = True
+            sc.render.film_transparent = True
+            sc.render.image_settings.color_mode = "RGBA"
         sc.render.resolution_x, sc.render.resolution_y = w, h
         sc.render.resolution_percentage = 100
         sc.cycles.samples = a.samples

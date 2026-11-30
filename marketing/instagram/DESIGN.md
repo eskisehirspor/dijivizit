@@ -80,3 +80,11 @@ Build: `python3 render/noir.py --out R --samples 64`, then
 `node marketing/instagram/noir.mjs R OUT`, then copy `OUT/posts/*.png` and
 `OUT/stories/*.png` to `public/ig/{posts,stories}/<id>.jpg`. Plan per post:
 `marketing/instagram/noir/posts.json`.
+
+## Update 2026-11-30 — "Pro" (replaces Noir before publishing)
+
+Görkem found Noir too quiet. Posts 30–76 use `pro.mjs` instead: product cutouts
+(`CUTOUT=1 python3 render/noir.py`) large on a finish-coloured glow, heavy
+uppercase Geist headlines with a gradient second line, a ghost word behind the
+product, price card, feature chips and a contact strip (web, phone, Instagram).
+Plan: `pro/plan.py` → `pro/posts.json`.

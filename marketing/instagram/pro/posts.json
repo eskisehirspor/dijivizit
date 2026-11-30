@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "30-a18",
+  "n": 30,
+  "eyebrow": "Açık ahşap · yakın plan",
+  "title": "Doğadan<br><em>masana.</em>",
+  "body": "Açık ahşap, yakılmış logo. Kartvizitin en sıcak hali.",
+  "ghost": "MEŞE",
+  "layout": "detail",
+  "image": "noir-macro-wood-light",
+  "finish": "wood-light",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Gerçek ahşap"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Açık ahşap"
+ },
+ {
+  "id": "31-a12",
+  "n": 31,
+  "eyebrow": "Gümüş metal · arka yüz",
+  "title": "Detayda<br><em>saklı.</em>",
+  "body": "Gümüş çerçeve, mat gri iç yüzey. Elinde tuttuğunda farkı hissedersin.",
+  "ghost": "ÇERÇEVE",
+  "layout": "detail",
+  "image": "noir-back-silver",
+  "finish": "silver",
+  "chips": [
+   [
+    "card",
+    "Çerçeveli arka"
+   ],
+   [
+    "shield",
+    "Metal"
+   ],
+   [
+    "check",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "32-a10",
+  "n": 32,
+  "eyebrow": "Baskı sadece önde",
+  "title": "Arkası<br><em>sade.</em>",
+  "body": "Ön yüzde logo ve NFC işareti, arkada sadece NFC dairesi. Gerisi senin profilinde.",
+  "ghost": "ARKA",
+  "layout": "detail",
+  "image": "noir-back-black",
+  "finish": "black",
+  "chips": [
+   [
+    "nfc",
+    "NFC dairesi"
+   ],
+   [
+    "qr",
+    "QR yedeği"
+   ],
+   [
+    "check",
+    "Baskısız arka"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "33-a07",
+  "n": 33,
+  "eyebrow": "Koyu ahşap",
+  "title": "Doğal.<br><em>Her damar farklı.</em>",
+  "body": "Gerçek ahşap, lazerle yakılmış logo. Her kart kendine özgü. 1.399 TL.",
+  "ghost": "AHŞAP",
+  "layout": "hero",
+  "image": "cut-lean-wood",
+  "finish": "wood",
+  "price": "1.399",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Gerçek ahşap"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Koyu ahşap"
+ },
+ {
+  "id": "34-a50",
+  "n": 34,
+  "eyebrow": "Şimdi",
+  "title": "Sıradaki tanışman<br><em>dijital olsun.</em>",
+  "body": "dijivizit.com'da kaplamanı seç, kartın 72 saatte gelsin.",
+  "ghost": "SEN",
+  "layout": "statement",
+  "image": "cut-fan",
+  "finish": "gold",
+  "w": 560,
+  "cy": 860,
+  "tag": "Gold metal"
+ },
+ {
+  "id": "35-a20",
+  "n": 35,
+  "eyebrow": "Kurumsal",
+  "title": "Logonuz<br><em>gold üstünde.</em>",
+  "body": "10+ kartlık kurumsal siparişlerde kartlara firma logosu lazerle kazınır.",
+  "ghost": "LOGO",
+  "layout": "hero",
+  "image": "cut-float-gold",
+  "finish": "gold",
+  "tag": "Kurumsal",
+  "chips": [
+   [
+    "card",
+    "Logonuz kazınır"
+   ],
+   [
+    "check",
+    "10+ kart"
+   ],
+   [
+    "edit",
+    "Tek panel"
+   ]
+  ]
+ },
+ {
+  "id": "36-a53",
+  "n": 36,
+  "eyebrow": "Emlak · Ahşap",
+  "title": "Anahtarı değil,<br><em>kartı uzat.</em>",
+  "body": "Ceviz ahşap NFC kartvizit. Müşteriniz numaranızı tek dokunuşla kaydeder.",
+  "ghost": "AHŞAP",
+  "layout": "side",
+  "image": "cut-tap-wood",
+  "finish": "wood",
+  "feats": [
+   [
+    "nfc",
+    "Telefona dokundur"
+   ],
+   [
+    "check",
+    "Rehbere kaydedilir"
+   ],
+   [
+    "app",
+    "Uygulama gerekmez"
+   ]
+  ],
+  "tag": "Koyu ahşap"
+ },
+ {
+  "id": "37-a38",
+  "n": 37,
+  "eyebrow": "Mat siyah PVC",
+  "title": "Hafif.<br><em>Mat. Şık.</em>",
+  "body": "Mat siyah PVC NFC kartvizit, 1.600 TL.",
+  "ghost": "MAT",
+  "layout": "hero",
+  "image": "cut-lean-pvc-black",
+  "finish": "pvc-black",
+  "price": "1.600",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Hafif ve ince"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Mat PVC"
+ },
+ {
+  "id": "38-a22",
+  "n": 38,
+  "eyebrow": "Kurumsal · ahşap",
+  "title": "Ekibine<br><em>doğal bir dokunuş.</em>",
+  "body": "Ahşap kurumsal kartlar, firma logolu. Tek panelden yönetim.",
+  "ghost": "ORMAN",
+  "layout": "hero",
+  "w": 700,
+  "image": "cut-duo-wood",
+  "finish": "wood",
+  "tag": "Kurumsal",
+  "chips": [
+   [
+    "card",
+    "Firma logolu"
+   ],
+   [
+    "edit",
+    "Tek panel"
+   ],
+   [
+    "check",
+    "10+ kart"
+   ]
+  ]
+ },
+ {
+  "id": "39-a04",
+  "n": 39,
+  "eyebrow": "Siyah metal",
+  "title": "Sessiz.<br><em>Ama akılda kalır.</em>",
+  "body": "Kumlu mat siyah metal, lazer kazıma logo. Dokundur, profilin açılsın.",
+  "ghost": "SİYAH",
+  "layout": "hero",
+  "image": "cut-float-black",
+  "finish": "black",
+  "price": "2.799",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "shield",
+    "Metal gövde"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "40-a31",
+  "n": 40,
+  "eyebrow": "Hızlı teslim",
+  "title": "72 saatte<br><em>kapında.</em>",
+  "body": "Kargo ücretsiz. Kart okunmazsa yenisini gönderiyoruz.",
+  "ghost": "72S",
+  "layout": "number",
+  "num": "72",
+  "unit": "ÜCRETSİZ KARGO",
+  "finish": "wood",
+  "chips": [
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ],
+   [
+    "shield",
+    "Ücretsiz değişim"
+   ],
+   [
+    "check",
+    "KDV dahil"
+   ]
+  ],
+  "tag": "Koyu ahşap"
+ },
+ {
+  "id": "41-a35",
+  "n": 41,
+  "eyebrow": "Gerçek fotoğraf",
+  "title": "Avucunda<br><em>bir tanışma.</em>",
+  "body": "Siyah metal NFC kartvizit. Kartı göster, telefona dokundur, bitti.",
+  "ghost": "ELİNDE",
+  "layout": "photo",
+  "image": "public/landing/products/black/el-1.webp",
+  "finish": "black",
+  "price": "2.799",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "shield",
+    "Metal gövde"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "42-a40",
+  "n": 42,
+  "eyebrow": "Biliyor muydun",
+  "title": "Kâğıt kartvizit<br><em>çekmecede kaybolur.</em>",
+  "body": "Kâğıt kartvizitlerin çoğu bir köşede unutulur. Dijital kartvizit ise doğrudan rehbere kaydedilir.",
+  "ghost": "KÂĞIT",
+  "layout": "statement",
+  "image": "cut-float-silver",
+  "finish": "silver",
+  "w": 600,
+  "cy": 880,
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "43-a17",
+  "n": 43,
+  "eyebrow": "Siyah metal · yakın plan",
+  "title": "Kumlu mat<br><em>siyah metal.</em>",
+  "body": "Ağırlığını hissettiren bir kart. Logo ve NFC işareti lazerle kazınır.",
+  "ghost": "KUMLU",
+  "layout": "detail",
+  "image": "noir-macro-black",
+  "finish": "black",
+  "chips": [
+   [
+    "check",
+    "Kumlu mat yüzey"
+   ],
+   [
+    "card",
+    "Lazer kazıma"
+   ],
+   [
+    "shield",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "44-a51",
+  "n": 44,
+  "eyebrow": "Fuarda",
+  "title": "Standda kartvizit<br><em>bitmez artık.</em>",
+  "body": "Siyah metal NFC kartvizit. Yüzlerce ziyaretçiye tek kartla rehberlerine kaydol.",
+  "ghost": "FUAR",
+  "layout": "hero",
+  "image": "cut-lean-black",
+  "finish": "black",
+  "tag": "Fuar",
+  "chips": [
+   [
+    "nfc",
+    "Sınırsız paylaşım"
+   ],
+   [
+    "qr",
+    "QR yedeği"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ]
+ },
+ {
+  "id": "45-a43",
+  "n": 45,
+  "eyebrow": "Nasıl çalışır · 3",
+  "title": "Dokundur,<br><em>tanış.</em>",
+  "body": "Kartın 72 saatte kapında. Telefona dokundur, bilgilerin rehbere kaydolsun.",
+  "ghost": "03",
+  "layout": "screen",
+  "image": "profil",
+  "finish": "gold",
+  "feats": [
+   [
+    "nfc",
+    "Kartı telefona yaklaştır"
+   ],
+   [
+    "globe",
+    "Profilin tarayıcıda açılır"
+   ],
+   [
+    "check",
+    "Tek dokunuşla rehbere kaydet"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "46-a23",
+  "n": 46,
+  "eyebrow": "Gold metal",
+  "title": "Kâğıt<br><em>çöpe.</em>",
+  "body": "Bir yılda dağıttığın kâğıt kartvizitler çekmecelerde kayboluyor. Tek bir gold kart yeter.",
+  "ghost": "ÇÖPE",
+  "layout": "hero",
+  "image": "cut-lean-gold",
+  "finish": "gold",
+  "price": "2.799",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "shield",
+    "Metal gövde"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "47-a01",
+  "n": 47,
+  "eyebrow": "Metal NFC kartvizit",
+  "title": "Kartvizit<br>bitti.",
+  "body": "Bir kez al, yıllarca güncelle. Telefona dokundur, bilgilerin tek dokunuşla rehbere kaydedilsin.",
+  "ghost": "BİTTİ",
+  "layout": "statement",
+  "image": "cut-float-black",
+  "finish": "black",
+  "w": 620,
+  "cy": 880,
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "48-a34",
+  "n": 48,
+  "eyebrow": "Gold metal",
+  "title": "Detaylar<br><em>fark yaratır.</em>",
+  "body": "Kenardan kenara gold. Lazer kazıma logo, NFC işareti.",
+  "ghost": "IŞIK",
+  "layout": "detail",
+  "image": "noir-edge-gold",
+  "finish": "gold",
+  "chips": [
+   [
+    "check",
+    "Kenardan kenara gold"
+   ],
+   [
+    "card",
+    "Lazer kazıma"
+   ],
+   [
+    "shield",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "49-a08",
+  "n": 49,
+  "eyebrow": "Açık ahşap",
+  "title": "Sıcak bir<br><em>tanışma.</em>",
+  "body": "Açık ahşap NFC kartvizit. Hafif, doğal, akılda kalıcı.",
+  "ghost": "MEŞE",
+  "layout": "hero",
+  "image": "cut-lean-wood-light",
+  "finish": "wood-light",
+  "price": "1.399",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Gerçek ahşap"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Açık ahşap"
+ },
+ {
+  "id": "50-a42",
+  "n": 50,
+  "eyebrow": "Nasıl çalışır · 2",
+  "title": "Profilini<br><em>doldur.</em>",
+  "body": "Fotoğraf, telefon, WhatsApp, sosyal hesaplar, IBAN, belgeler. Hepsi tek sayfada.",
+  "ghost": "02",
+  "layout": "screen",
+  "image": "belgeler",
+  "finish": "silver",
+  "feats": [
+   [
+    "card",
+    "Fatura ve şirket bilgileri"
+   ],
+   [
+    "edit",
+    "Belgeler ve kataloglar"
+   ],
+   [
+    "check",
+    "Uzmanlık alanların"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "51-a45",
+  "n": 51,
+  "eyebrow": "Güncelleme",
+  "title": "Numaran değişti.<br><em>Kartın değişmedi.</em>",
+  "body": "Panelden güncelle; kartını daha önce alan herkes yeni bilgini görür.",
+  "ghost": "∞",
+  "layout": "screen",
+  "image": "panel",
+  "finish": "black",
+  "feats": [
+   [
+    "edit",
+    "Panelden düzenle"
+   ],
+   [
+    "phone",
+    "Yeni numaran anında yayında"
+   ],
+   [
+    "card",
+    "Kartın aynı kalır"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "52-a57",
+  "n": 52,
+  "eyebrow": "Klinik · Siyah metal",
+  "title": "Hastanız<br><em>sizi kaydetsin.</em>",
+  "body": "Randevu, konum, WhatsApp — hepsi tek kartta. Profilinizi istediğiniz zaman güncelleyin.",
+  "ghost": "KLİNİK",
+  "layout": "side",
+  "image": "cut-tap-black",
+  "finish": "black",
+  "feats": [
+   [
+    "globe",
+    "Randevu linki ve konum"
+   ],
+   [
+    "phone",
+    "WhatsApp ve telefon"
+   ],
+   [
+    "check",
+    "Tek dokunuşla rehberde"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "53-a41",
+  "n": 53,
+  "eyebrow": "Nasıl çalışır · 1",
+  "title": "Kaplamanı<br><em>seç.</em>",
+  "body": "Metal, ahşap ya da mat PVC. 1.399 TL'den başlayan fiyatlar.",
+  "ghost": "01",
+  "layout": "index",
+  "image": "cut-fan",
+  "finish": "gold",
+  "tag": "Gold metal"
+ },
+ {
+  "id": "54-a27",
+  "n": 54,
+  "eyebrow": "Koyu ahşap",
+  "title": "Ahşap kart.<br><em>Dijital profil.</em>",
+  "body": "Telefona dokundur, profilin açılsın. Pili yok, şarjı yok, yıllarca çalışır.",
+  "ghost": "TAP",
+  "layout": "hero",
+  "rot": 5,
+  "image": "cut-float-wood",
+  "finish": "wood",
+  "price": "1.399",
+  "chips": [
+   [
+    "nfc",
+    "Pili yok"
+   ],
+   [
+    "check",
+    "Şarjı yok"
+   ],
+   [
+    "shield",
+    "Yıllarca çalışır"
+   ]
+  ],
+  "tag": "Koyu ahşap"
+ },
+ {
+  "id": "55-a29",
+  "n": 55,
+  "eyebrow": "Analitik",
+  "title": "Kim, ne zaman,<br><em>nereden açtı?</em>",
+  "body": "Kartının kaç kez, hangi şehirden açıldığını panelinde gör.",
+  "ghost": "PANEL",
+  "layout": "statement",
+  "image": "cut-float-gold",
+  "finish": "gold",
+  "w": 600,
+  "cy": 880,
+  "tag": "Gold metal"
+ },
+ {
+  "id": "56-a46",
+  "n": 56,
+  "eyebrow": "Esnaf için",
+  "title": "IBAN'ını<br><em>tek dokunuşla</em> paylaş.",
+  "body": "Fatura ve banka bilgilerin profilinde; karşı taraf tek dokunuşla kopyalar.",
+  "ghost": "IBAN",
+  "layout": "screen",
+  "image": "banka",
+  "finish": "gold",
+  "feats": [
+   [
+    "card",
+    "Hesap sahibi ve IBAN"
+   ],
+   [
+    "check",
+    "Tek dokunuşla kopyala"
+   ],
+   [
+    "edit",
+    "Fatura bilgileri hazır"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "57-a36",
+  "n": 57,
+  "eyebrow": "Gümüş metal",
+  "title": "Cebinde<br><em>parlıyor.</em>",
+  "body": "Parlak gümüş NFC kartvizit, 2.799 TL. KDV ve kargo dahil.",
+  "ghost": "GÜMÜŞ",
+  "layout": "hero",
+  "rot": -6,
+  "image": "cut-float-silver",
+  "finish": "silver",
+  "price": "2.799",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "shield",
+    "Metal gövde"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "58-a48",
+  "n": 58,
+  "eyebrow": "Uygulama",
+  "title": "Sıfır uygulama.<br><em>Sıfır zahmet.</em>",
+  "body": "Ne sen ne karşındaki uygulama indirir. Profil tarayıcıda açılır.",
+  "ghost": "0",
+  "layout": "number",
+  "num": "0",
+  "unit": "IPHONE · ANDROID",
+  "finish": "pvc-black",
+  "chips": [
+   [
+    "app",
+    "Uygulama yok"
+   ],
+   [
+    "nfc",
+    "iPhone · Android"
+   ],
+   [
+    "qr",
+    "QR yedeği"
+   ]
+  ],
+  "tag": "Mat PVC"
+ },
+ {
+  "id": "59-a37",
+  "n": 59,
+  "eyebrow": "Gold metal",
+  "title": "Elinde<br><em>gold.</em>",
+  "body": "Ayna parlaklığında gold NFC kartvizit. Fark edilmemek imkânsız.",
+  "ghost": "GOLD",
+  "layout": "detail",
+  "image": "noir-macro-gold",
+  "finish": "gold",
+  "chips": [
+   [
+    "check",
+    "Ayna parlaklığı"
+   ],
+   [
+    "card",
+    "Lazer kazıma"
+   ],
+   [
+    "shield",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "60-a52",
+  "n": 60,
+  "eyebrow": "Fuar · Gold metal",
+  "title": "Bir kart,<br><em>bin tanışma.</em>",
+  "body": "Gold metal NFC kartvizit. Telefona dokundurun; bilgileriniz anında karşıda.",
+  "ghost": "GOLD",
+  "layout": "side",
+  "image": "cut-tap-gold",
+  "finish": "gold",
+  "feats": [
+   [
+    "nfc",
+    "Telefona dokundur"
+   ],
+   [
+    "globe",
+    "Profilin açılsın"
+   ],
+   [
+    "check",
+    "Rehbere kaydolsun"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "61-a32",
+  "n": 61,
+  "eyebrow": "Güvence",
+  "title": "14 gün<br><em>cayma hakkı.</em>",
+  "body": "Ödeme Shopier güvencesiyle. Okunmayan kart ücretsiz değişir.",
+  "ghost": "14",
+  "layout": "number",
+  "num": "14",
+  "unit": "SHOPIER GÜVENCESİ",
+  "finish": "silver",
+  "chips": [
+   [
+    "shield",
+    "Shopier güvencesi"
+   ],
+   [
+    "check",
+    "Ücretsiz değişim"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "62-a30",
+  "n": 62,
+  "eyebrow": "Takip",
+  "title": "Tanıştın.<br><em>Unutma.</em>",
+  "body": "Kişiye not ve takip tarihi ekle; günü gelince e-postana hatırlatma gelsin.",
+  "ghost": "HATIRLAT",
+  "layout": "hero",
+  "image": "cut-lean-silver",
+  "finish": "silver",
+  "tag": "Takip",
+  "chips": [
+   [
+    "edit",
+    "Kişiye not ekle"
+   ],
+   [
+    "check",
+    "Takip tarihi"
+   ],
+   [
+    "globe",
+    "E-posta hatırlatma"
+   ]
+  ]
+ },
+ {
+  "id": "63-a02",
+  "n": 63,
+  "eyebrow": "Uygulama gerekmez",
+  "title": "Tek dokunuş.<br><em>Rehberde.</em>",
+  "body": "Kartı telefona yaklaştır; telefon, WhatsApp, konum ve sosyal hesapların karşındakinin rehberinde.",
+  "ghost": "DOKUN",
+  "layout": "hero",
+  "image": "cut-stack",
+  "finish": "gold",
+  "chips": [
+   [
+    "app",
+    "Uygulama yok"
+   ],
+   [
+    "nfc",
+    "iPhone · Android"
+   ],
+   [
+    "qr",
+    "QR yedeği"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "64-a26",
+  "n": 64,
+  "eyebrow": "Gümüş metal",
+  "title": "Numara yazdırmak<br><em>tarih oldu.</em>",
+  "body": "Karşındaki tek dokunuşla tüm bilgilerini rehberine kaydeder.",
+  "ghost": "KAYDET",
+  "layout": "side",
+  "image": "cut-tap-black",
+  "finish": "silver",
+  "feats": [
+   [
+    "nfc",
+    "Tek dokunuş"
+   ],
+   [
+    "phone",
+    "Telefon ve WhatsApp"
+   ],
+   [
+    "check",
+    "Rehbere kayıt"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "65-a14",
+  "n": 65,
+  "eyebrow": "Gold metal · yakın plan",
+  "title": "Kenarına kadar<br><em>gold.</em>",
+  "body": "Ayna parlaklığında yüzey, lazer kazıma logo.",
+  "ghost": "DETAY",
+  "layout": "detail",
+  "image": "noir-back-gold",
+  "finish": "gold",
+  "chips": [
+   [
+    "check",
+    "Ayna parlaklığı"
+   ],
+   [
+    "card",
+    "Gold çerçeveli arka"
+   ],
+   [
+    "shield",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "66-a33",
+  "n": 66,
+  "eyebrow": "Ahşap · tek yüz baskı",
+  "title": "Bir yüzü<br><em>yeter.</em>",
+  "body": "Baskı yalnızca önde: solda logo, sağda NFC işareti.",
+  "ghost": "SADE",
+  "layout": "hero",
+  "image": "cut-float-wood-light",
+  "finish": "wood-light",
+  "price": "1.399",
+  "chips": [
+   [
+    "card",
+    "Önde logo"
+   ],
+   [
+    "nfc",
+    "Sağda NFC"
+   ],
+   [
+    "check",
+    "Arka sade"
+   ]
+  ],
+  "tag": "Açık ahşap"
+ },
+ {
+  "id": "67-a16",
+  "n": 67,
+  "eyebrow": "Mat siyah PVC · yakın plan",
+  "title": "Dokunduğun an<br><em>anlarsın.</em>",
+  "body": "Kadife dokulu mat yüzey, hafif ve ince.",
+  "ghost": "KADİFE",
+  "layout": "detail",
+  "image": "noir-macro-pvc-black",
+  "finish": "pvc-black",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Hafif ve ince"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Mat PVC"
+ },
+ {
+  "id": "68-a55",
+  "n": 68,
+  "eyebrow": "Toplantıdan sonra",
+  "title": "Anlaşma bitti,<br><em>kart masada.</em>",
+  "body": "Mat siyah metal NFC kartvizit. Unutulmayan son izlenim.",
+  "ghost": "DEAL",
+  "layout": "hero",
+  "w": 700,
+  "image": "cut-duo-black-gold",
+  "finish": "gold",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "shield",
+    "Metal gövde"
+   ],
+   [
+    "truck",
+    "72 saatte kargo"
+   ]
+  ],
+  "tag": "Gold metal"
+ },
+ {
+  "id": "69-a47",
+  "n": 69,
+  "eyebrow": "Kurumsal",
+  "title": "Çalışan ayrıldı,<br><em>kart kaldı.</em>",
+  "body": "Kartın hangi profili açacağını panelden değiştir; yeni çalışana devret.",
+  "ghost": "B2B",
+  "layout": "statement",
+  "image": "cut-stack",
+  "finish": "silver",
+  "w": 620,
+  "cy": 890,
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "70-a06",
+  "n": 70,
+  "eyebrow": "Gümüş metal",
+  "title": "Parlak bir<br><em>ilk izlenim.</em>",
+  "body": "Parlak gümüş ön yüz, gümüş çerçeveli mat arka yüz. 2.799 TL, KDV ve kargo dahil.",
+  "ghost": "GÜMÜŞ",
+  "layout": "detail",
+  "image": "noir-edge-silver",
+  "finish": "silver",
+  "chips": [
+   [
+    "check",
+    "Parlak gümüş"
+   ],
+   [
+    "card",
+    "Çerçeveli mat arka"
+   ],
+   [
+    "shield",
+    "2.799 TL"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "71-a03",
+  "n": 71,
+  "eyebrow": "Metal · Ahşap · Mat PVC",
+  "title": "Altı kaplama.<br><em>Tek dokunuş.</em>",
+  "body": "1.399 TL'den başlayan fiyatlar · KDV dahil · Ücretsiz kargo",
+  "ghost": "06",
+  "layout": "index",
+  "image": "cut-stack",
+  "finish": "gold",
+  "tag": "Gold metal"
+ },
+ {
+  "id": "72-a13",
+  "n": 72,
+  "eyebrow": "Koyu ahşap · yakın plan",
+  "title": "Gerçek ahşap.<br><em>Gerçek doku.</em>",
+  "body": "Logo lazerle yakılır, baskı silinmez. Her kartın damar deseni tek.",
+  "ghost": "DOKU",
+  "layout": "detail",
+  "image": "noir-macro-wood",
+  "finish": "wood",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Gerçek ahşap"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Koyu ahşap"
+ },
+ {
+  "id": "73-a09",
+  "n": 73,
+  "eyebrow": "Mat siyah PVC",
+  "title": "Kadife gibi<br><em>mat siyah.</em>",
+  "body": "İnce, hafif, mat siyah PVC NFC kartvizit. 1.600 TL, kargo bedava.",
+  "ghost": "MAT",
+  "layout": "hero",
+  "image": "cut-lean-pvc-black",
+  "finish": "pvc-black",
+  "price": "1.600",
+  "chips": [
+   [
+    "nfc",
+    "NFC + QR"
+   ],
+   [
+    "check",
+    "Hafif ve ince"
+   ],
+   [
+    "truck",
+    "Ücretsiz kargo"
+   ]
+  ],
+  "tag": "Mat PVC"
+ },
+ {
+  "id": "74-a25",
+  "n": 74,
+  "eyebrow": "Siyah metal",
+  "title": "Dokun.<br><em>O kadar.</em>",
+  "body": "iPhone ve NFC'li Android telefonlarda uygulama olmadan açılır.",
+  "ghost": "NFC",
+  "layout": "side",
+  "image": "cut-tap-black",
+  "finish": "black",
+  "feats": [
+   [
+    "nfc",
+    "iPhone"
+   ],
+   [
+    "nfc",
+    "NFC'li Android"
+   ],
+   [
+    "app",
+    "Uygulama gerekmez"
+   ]
+  ],
+  "tag": "Siyah metal"
+ },
+ {
+  "id": "75-a24",
+  "n": 75,
+  "eyebrow": "Gümüş metal",
+  "title": "Yeniden<br><em>bastırma.</em>",
+  "body": "Bilgin değişince kartı değil, profili güncellersin.",
+  "ghost": "BİTTİ",
+  "layout": "statement",
+  "image": "cut-float-silver",
+  "finish": "silver",
+  "w": 600,
+  "cy": 880,
+  "tag": "Gümüş metal"
+ },
+ {
+  "id": "76-a15",
+  "n": 76,
+  "eyebrow": "Gümüş metal · yakın plan",
+  "title": "Yakından<br><em>daha güzel.</em>",
+  "body": "Parlak gümüş, koyu lazer kazıma. Silinmez, solmaz.",
+  "ghost": "PARLAK",
+  "layout": "detail",
+  "image": "noir-macro-silver",
+  "finish": "silver",
+  "chips": [
+   [
+    "check",
+    "Parlak gümüş"
+   ],
+   [
+    "card",
+    "Koyu lazer kazıma"
+   ],
+   [
+    "shield",
+    "Silinmez"
+   ]
+  ],
+  "tag": "Gümüş metal"
+ }
+]
