@@ -116,8 +116,25 @@ if (existing.ok) {
   }
 } else {
   notice(`GET /products -> ${existing.status}; using ids from the catalog file`);
-  for (const item of catalog)
-    if (item.id) map[item.finish] = { id: String(item.id), url: item.url };
+  for (const item of catalog) {
+    if (!item.id) continue;
+    map[item.finish] = { id: String(item.id), url: item.url };
+    // The list endpoint can be refused while single products are not: apply the price per id.
+    const one = await shopier(`/products/${item.id}`);
+    const current = one.ok ? one.body?.priceData?.price : undefined;
+    if (one.ok && current && Number(current) === Number(item.price)) continue;
+    const priceData = one.ok
+      ? { ...one.body.priceData, price: item.price }
+      : { currency: "TRY", price: item.price, shippingPrice: "0.00" };
+    let res;
+    for (const method of ["PUT", "PATCH"]) {
+      res = await shopier(`/products/${item.id}`, { method, body: JSON.stringify({ priceData }) });
+      if (res.ok || ![404, 405].includes(res.status)) break;
+    }
+    notice(
+      `price ${item.finish}: ${current ?? `? (GET ${one.status})`} -> ${item.price} ${res.status} ${res.ok ? "" : JSON.stringify(res.body).slice(0, 400)}`,
+    );
+  }
 }
 if (Object.keys(map).length) {
   await supabaseUpsert([{ name: "shopier_products", token: JSON.stringify(map) }]);
