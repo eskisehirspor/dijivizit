@@ -97,6 +97,21 @@ if (existing.ok) {
       product = created.body;
       notice(`created ${item.finish}: ${product.id} ${product.url}`);
     }
+    const current = product.priceData?.price;
+    if (current && Number(current) !== Number(item.price)) {
+      const priceData = { ...product.priceData, price: item.price };
+      let res;
+      for (const method of ["PUT", "PATCH"]) {
+        res = await shopier(`/products/${product.id}`, {
+          method,
+          body: JSON.stringify({ priceData }),
+        });
+        if (res.ok || ![404, 405].includes(res.status)) break;
+      }
+      notice(
+        `price ${item.finish}: ${current} -> ${item.price} ${res.status} ${res.ok ? "" : JSON.stringify(res.body).slice(0, 400)}`,
+      );
+    }
     map[item.finish] = { id: String(product.id), url: product.url };
   }
 } else {
