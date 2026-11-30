@@ -52,7 +52,7 @@ export const FINISHES = [
     slug: "siyah-mat-pvc",
     name: "Siyah Mat PVC NFC Kartvizit",
     material: "pvc",
-    price: 799,
+    price: 1600,
   },
   {
     id: "digital",

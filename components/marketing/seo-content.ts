@@ -93,7 +93,7 @@ export const FAQ = [
   },
   {
     q: "Dijital kartvizit ücretsiz mi?",
-    a: "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir; KDV ve kargo dahildir.",
+    a: "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir; KDV ve kargo dahildir.",
   },
   {
     q: "Dijivizit güvenilir mi?",
@@ -177,7 +177,7 @@ export const GUIDE_BLOCKS = [
   },
   {
     title: "Fiyatlar neye göre değişir?",
-    body: "Fark kartın malzemesindedir: mat siyah PVC 799 TL, ahşap 1.399 TL, metal 2.799 TL. Profil ilk yıl ücretsiz, sonra aylık 59,90 TL; içinde analitik, kişi listesi, hatırlatmalar ve sınırsız güncelleme var.",
+    body: "Fark kartın malzemesindedir: mat siyah PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL. Profil ilk yıl ücretsiz, sonra aylık 59,90 TL; içinde analitik, kişi listesi, hatırlatmalar ve sınırsız güncelleme var.",
     href: "/dijital-kartvizit-fiyatlari",
   },
   {

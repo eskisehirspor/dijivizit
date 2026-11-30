@@ -203,7 +203,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Dijital kartvizit fiyatları",
         paragraphs: [
-          "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
+          "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
       {
@@ -237,7 +237,7 @@ export const LANDINGS: Landing[] = [
     faq: [
       {
         q: "Dijital kartvizit fiyatları ne kadar?",
-        a: "Dijivizit'te NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 799 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
+        a: "Dijivizit'te NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
       },
       {
         q: "Dijital kartvizit hangi telefonlarda açılır?",
@@ -503,7 +503,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "PVC mi metal mi?",
         list: [
-          "PVC: hafif, ince, daha uygun fiyatlı; günlük kullanım ve ekipler için",
+          "PVC: hafif, ince, metalden daha uygun fiyatlı; günlük kullanım ve ekipler için",
           "Metal: ağır ve gösterişli; ilk izlenimin öne çıktığı yerler için",
           "İkisinde de NFC ve dijital profil aynı şekilde çalışır",
         ],
@@ -532,7 +532,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "PVC kartın fiyatı ne kadar?",
-        a: "Mat siyah PVC kart 799 TL'dir (KDV ve kargo dahil); ahşap ve metal kartlardan daha uygundur.",
+        a: "Mat siyah PVC kart 1.600 TL'dir (KDV ve kargo dahil); metal kartlardan daha uygundur.",
       },
     ],
     guides: [
