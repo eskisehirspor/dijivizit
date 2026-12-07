@@ -129,6 +129,7 @@ export const LANDINGS: Landing[] = [
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
       "kartvizit-nasil-verilir",
       "nfc-etiket-nedir",
+      "kartvizit-kagidi",
     ],
     siblings: ["dijital-kartvizit", "akilli-kartvizit"],
   },
