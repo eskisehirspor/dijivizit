@@ -1,6 +1,8 @@
 import createNextIntlPlugin from "next-intl/plugin";
 import type { NextConfig } from "next";
 
+import { MERGED_GUIDES } from "./lib/marketing/merged-guides";
+
 const withNextIntl = createNextIntlPlugin("./lib/i18n/request.ts");
 
 // Avatars are served from Supabase Storage, so next/image needs to be told which
@@ -61,6 +63,13 @@ const nextConfig: NextConfig = {
         ],
       },
     ];
+  },
+  async redirects() {
+    return Object.entries(MERGED_GUIDES).map(([slug, destination]) => ({
+      source: `/rehber/${slug}`,
+      destination,
+      permanent: true,
+    }));
   },
   images: {
     remotePatterns: supabaseImagePatterns(),

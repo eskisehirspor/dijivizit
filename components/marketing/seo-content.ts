@@ -173,7 +173,7 @@ export const GUIDE_BLOCKS = [
   {
     title: "Dijital kartvizit nasıl yapılır?",
     body: "Kaplamanı seçip siparişi verirsin, panelde fotoğrafını, iletişim bilgilerini ve linklerini eklersin, kartın 72 saatte gelir. Kartı telefona dokundurduğunda profilin açılır; link ve QR kodun da hazırdır.",
-    href: "/rehber/dijital-kartvizit-nasil-olusturulur",
+    href: "/dijital-kartvizit-olustur",
   },
   {
     title: "Fiyatlar neye göre değişir?",

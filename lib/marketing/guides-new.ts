@@ -19,7 +19,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Cep Kartviziti Nedir? Mobil ve Telefon Kartviziti",
     description:
       "Cep kartviziti, mobil kartvizit ve telefon kartviziti nedir, nasıl çalışır? Telefonda taşınan dijital kartvizitin kâğıttan farkı ve nasıl oluşturulduğu.",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Telefon ekranında açılmış Dijivizit mobil kartvizit profili",
     published: "2026-11-07",
     sections: [
@@ -58,7 +58,7 @@ export const NEW_GUIDES: Guide[] = [
           "Dijivizit'te profilinizi birkaç dakikada oluşturursunuz: fotoğrafınızı, iletişim bilgilerinizi ve linklerinizi eklersiniz, size özel profil linki ve QR kodunuz hazır olur. İsterseniz telefona dokundurunca profilinizi açan metal, ahşap veya PVC NFC kart da alabilirsiniz.",
         ],
         link: {
-          href: "/rehber/dijital-kartvizit-nasil-olusturulur",
+          href: "/dijital-kartvizit-olustur",
           label: "Dijital kartvizit nasıl oluşturulur?",
         },
       },
@@ -91,7 +91,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Ücretsiz Dijital Kartvizit: Ne Alırsınız, Sınırı Ne?",
     description:
       "Ücretsiz dijital kartvizit mümkün mü? Ücretsiz QR kartvizitin size neler verdiği, sınırları ve ücretli dijital kartvizitin ne zaman gerçekten değdiği.",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-03",
     sections: [
@@ -376,7 +376,7 @@ export const NEW_GUIDES: Guide[] = [
           "Gerekiyorsa IBAN ve fatura bilgileri",
         ],
         link: {
-          href: "/rehber/dijital-kartvizit-nasil-olusturulur",
+          href: "/dijital-kartvizit-olustur",
           label: "Dijital kartvizit nasıl oluşturulur?",
         },
       },
@@ -420,7 +420,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Linktree Alternatifi: Link-in-Bio mi, Dijital Kartvizit mi?",
     description:
       "Linktree alternatifi mi arıyorsunuz? Link-in-bio araçları ile dijital kartvizitin farkları: rehbere kaydet, NFC kart, QR kod ve analitikte hangisi uygun?",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Siyah NFC kartvizit telefona dokunduruluyor, ekranda dijital kartvizit profili açık",
     published: "2026-11-03",
     sections: [
@@ -506,7 +506,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Akıllı Kartvizit Nedir? Nasıl Çalışır, Ne İşe Yarar?",
     description:
       "Akıllı kartvizit nedir, nasıl çalışır? NFC çip, QR kod ve dijital profilden oluşan akıllı kartvizitin kâğıt kartvizitten farkları, özellikleri ve fiyatı.",
-    image: "/rehber/nfc-kartvizit-nedir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-11-03",
     sections: [
@@ -526,7 +526,7 @@ export const NEW_GUIDES: Guide[] = [
           "QR kod: Profilinize aittir ve telefonunuzda durur. NFC'si olmayan ya da kapalı olan telefonlar onu ekranınızdan okutarak aynı profili açar.",
           "Dijital profil: Fotoğrafınız, iletişim bilgileriniz, sosyal medya hesaplarınız, adresiniz ve belgeleriniz bu sayfada durur. Bilgileriniz değişince yalnızca profili güncellersiniz.",
         ],
-        link: { href: "/rehber/nfc-kartvizit-nedir", label: "NFC kartvizit nasıl çalışır?" },
+        link: { href: "/kartvizit", label: "NFC kartvizit nasıl çalışır?" },
       },
       {
         heading: "Kâğıt kartvizitten ne farkı var?",
@@ -791,7 +791,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "NFC Kartvizit Güvenli mi? Kopyalanır mı, KVKK'ya Uygun mu?",
     description:
       "NFC kartvizit güvenli mi, kopyalanır mı, telefondan veri çalar mı? NFC çipte ne saklanır, kayıp kartta ne yapılır ve KVKK açısından nelere dikkat edilir.",
-    image: "/rehber/nfc-kartvizit-nedir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-11-05",
     sections: [
@@ -820,7 +820,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [
           "Hayır. Kartvizit okutmak, okutan kişinin rehberini, fotoğraflarını ya da konumunu paylaşmaz. NFC yalnızca birkaç santimetre mesafede ve telefonun ekranı açıkken çalışır. Telefon karttaki bağlantıyı okur, ekranda gösterir; bağlantıyı açmak yine kullanıcının elindedir.",
         ],
-        link: { href: "/rehber/nfc-kartvizit-nedir", label: "NFC kartvizit nasıl çalışır?" },
+        link: { href: "/kartvizit", label: "NFC kartvizit nasıl çalışır?" },
       },
       {
         heading: "Dijivizit'te güvenlik önlemleri",
@@ -1157,7 +1157,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "E-Kartvizit Nedir? Sanal ve Online Kartvizit Rehberi",
     description:
       "E-kartvizit nedir? Sanal, online ve elektronik kartvizit nasıl çalışır, nasıl paylaşılır, kâğıt kartvizitten farkı ne ve e-kartviziti nasıl oluşturursunuz?",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-05",
     sections: [
@@ -1178,7 +1178,7 @@ export const NEW_GUIDES: Guide[] = [
           "Dijital kartvizit: bu kullanımların hepsini kapsayan genel ad",
           "NFC / akıllı kartvizit: aynı profili telefona dokundurarak açan fiziksel kart",
         ],
-        link: { href: "/rehber/dijital-kartvizit-nedir", label: "Dijital kartvizit nedir?" },
+        link: { href: "/dijital-kartvizit", label: "Dijital kartvizit nedir?" },
       },
       {
         heading: "E-kartvizitin üç biçimi",
@@ -1247,7 +1247,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "VCF Dosyası Nedir, Nasıl Açılır? vCard Rehberi",
     description:
       "VCF dosyası nedir, nasıl açılır? vCard formatı, iPhone, Android, Gmail ve Outlook'ta VCF dosyasını rehbere ekleme ve dijital kartvizitte vCard kullanımı.",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Siyah NFC kartvizit telefona dokunduruluyor, ekranda dijital kartvizit profili açık",
     published: "2026-11-05",
     sections: [
@@ -1694,7 +1694,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Dijital Kartvizit Nasıl Paylaşılır? 7 Yöntem",
     description:
       "Dijital kartvizit nasıl paylaşılır? NFC kart, QR kod, profil linki, WhatsApp, e-posta imzası, Apple Cüzdan ve sosyal medyayla kartvizit paylaşmanın 7 yolu.",
-    image: "/rehber/nfc-kartvizit-nereden-alinir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "İş toplantısında siyah metal NFC kartvizit karşı tarafa uzatılıyor",
     published: "2026-11-05",
     sections: [
@@ -2009,7 +2009,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Dijital Kartvizit Uygulaması: Uygulama Gerekir mi?",
     description:
       "Dijital kartvizit uygulaması indirmek şart mı? Uygulamalı ve uygulamasız dijital kartvizit farkları, karşı tarafın deneyimi ve seçerken bakılacaklar.",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-09",
     sections: [
@@ -2111,7 +2111,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Kartvizit Nasıl Verilir? Görgü Kuralları ve İpuçları",
     description:
       "Kartvizit nasıl verilir ve nasıl alınır? Doğru zamanlama, tutuş, toplantı ve fuar görgü kuralları ile dijital ve NFC kartvizit paylaşırken dikkat edilecekler.",
-    image: "/rehber/nfc-kartvizit-nereden-alinir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "İş toplantısında siyah metal NFC kartvizit karşı tarafa uzatılıyor",
     published: "2026-11-09",
     sections: [
@@ -2457,7 +2457,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "iPhone NFC Nasıl Açılır? Ayar Yok, Böyle Okutulur",
     description:
       "iPhone NFC nasıl açılır? Açma ayarı yoktur: XS ve sonrası etiketleri arka planda okur, iPhone 7, 8 ve X'te Denetim Merkezi'ndeki NFC Etiketi Okuyucu kullanılır.",
-    image: "/rehber/nfc-kartvizit-nedir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-11-13",
     sections: [
@@ -2544,7 +2544,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Redmi NFC Açma: Xiaomi, Redmi, Poco'da 3 Adım (HyperOS)",
     description:
       "Redmi, Xiaomi ve Poco'da NFC: Kontrol Merkezi'ndeki NFC düğmesi ya da Ayarlar > Diğer bağlantı seçenekleri > NFC. Telefonda NFC var mı, nerede, kart nereye tutulur?",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Siyah NFC kartvizit telefona dokunduruluyor, ekranda dijital kartvizit profili açık",
     published: "2026-11-13",
     sections: [
@@ -2626,7 +2626,7 @@ export const NEW_GUIDES: Guide[] = [
           "NFC etiket, küçük bir çip ve ona bağlı bir antenden oluşan, telefona yaklaştırıldığında içindeki bilgiyi aktaran pasif bir parçadır. Çıkartma, kart, anahtarlık ya da bileklik gibi farklı biçimlerde üretilir. Çoğu etikette tek bir kayıt durur: bir web adresi, bir metin ya da bir telefon numarası.",
           "Telefon etiketi okuduğunda bu kaydı açar. İçinde web adresi olan bir etiket tarayıcıda o sayfayı açar; NFC kartvizitler de bu şekilde çalışır.",
         ],
-        link: { href: "/rehber/nfc-kartvizit-nedir", label: "NFC kartvizit nasıl çalışır?" },
+        link: { href: "/kartvizit", label: "NFC kartvizit nasıl çalışır?" },
       },
       {
         heading: "Pil gerekir mi, nasıl çalışır?",
@@ -2713,7 +2713,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "Dijital Kartvizit Apple Cüzdan'a Nasıl Eklenir?",
     description:
       "Dijital kartvizit Apple Cüzdan'a nasıl eklenir? iPhone'da adım adım ekleme, Cüzdan'daki QR kodun gösterilmesi, güncelleme, silme ve Android için seçenekler.",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-16",
     sections: [
@@ -2802,7 +2802,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "E-posta İmzası Nasıl Eklenir? Gmail, Outlook, Apple Mail",
     description:
       "E-posta imzası nasıl eklenir? Gmail, Outlook ve Apple Mail'de imza ekleme adımları, imzada neler olmalı, telefonda imza ve imzaya dijital kartvizit ekleme.",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-23",
     sections: [
@@ -3005,7 +3005,7 @@ export const NEW_GUIDES: Guide[] = [
     title: "QR Kod Nasıl Okutulur? iPhone, Android ve Bilgisayar",
     description:
       "QR kod nasıl okutulur? iPhone ve Android'de kamerayla, ekran görüntüsünden ve bilgisayarda QR kod okutma adımları; okumayan QR kod için çözümler ve güvenlik.",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Telefon ekranında açılmış Dijivizit mobil kartvizit profili",
     published: "2026-11-30",
     sections: [

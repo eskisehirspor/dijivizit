@@ -5,6 +5,7 @@
  * ...) so the landing page does not have to rank for everything at once.
  */
 import { NEW_GUIDES } from "@/lib/marketing/guides-new";
+import { MERGED_GUIDES } from "./merged-guides";
 
 export type GuideSection = {
   heading: string;
@@ -36,7 +37,7 @@ const BASE_GUIDES: Guide[] = [
     title: "NFC Kartvizit Nedir, Nasıl Çalışır?",
     description:
       "NFC kartvizit nedir, nasıl çalışır, hangi bilgileri paylaşır? Telefona dokundurunca profil açan akıllı kartvizitin kısa ve net rehberi.",
-    image: "/rehber/nfc-kartvizit-nedir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-10-25",
     sections: [
@@ -189,7 +190,7 @@ const BASE_GUIDES: Guide[] = [
     title: "Dijital Kartvizit Nasıl Oluşturulur? Adım Adım Rehber",
     description:
       "Dijital kartvizit nasıl oluşturulur? Profil bilgileri, fotoğraf, sosyal medya bağlantıları ve NFC kart ile dijital kartvizitinizi adım adım hazırlayın.",
-    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-10-25",
     updated: "2026-11-13",
@@ -326,7 +327,7 @@ const BASE_GUIDES: Guide[] = [
     title: "Dijital Kartvizit Nedir? Avantajları ve Kullanımı",
     description:
       "Dijital kartvizit nedir, kâğıt kartvizitten farkı ne? Bağlantı, QR kod ve NFC kartla paylaşılan, her zaman güncel kalan dijital kartvizitin rehberi.",
-    image: "/rehber/dijital-kartvizit-nedir.jpg",
+    image: "/dijital-kartvizit.jpg",
     imageAlt: "Siyah NFC kartvizit telefona dokunduruluyor, ekranda dijital kartvizit profili açık",
     published: "2026-10-28",
     sections: [
@@ -692,7 +693,7 @@ const BASE_GUIDES: Guide[] = [
     title: "NFC Kartvizit Nereden Alınır? Satın Almadan Önce 8 Soru",
     description:
       "NFC kartvizit nereden alınır, nelere dikkat edilir? Abonelik, QR yedeği, malzeme, kart kaybı ve kurumsal kullanım için satın almadan önce sorulacak 8 soru.",
-    image: "/rehber/nfc-kartvizit-nereden-alinir.jpg",
+    image: "/kartvizit.jpg",
     imageAlt: "İş toplantısında siyah metal NFC kartvizit karşı tarafa uzatılıyor",
     published: "2026-11-02",
     updated: "2026-11-05",
@@ -820,7 +821,11 @@ const BASE_GUIDES: Guide[] = [
   },
 ];
 
-export const GUIDES: Guide[] = [...BASE_GUIDES, ...NEW_GUIDES];
+export { MERGED_GUIDES };
+
+export const GUIDES: Guide[] = [...BASE_GUIDES, ...NEW_GUIDES].filter(
+  (g) => !(g.slug in MERGED_GUIDES),
+);
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);
