@@ -76,7 +76,6 @@ export const TOOLS: Tool[] = [
       "qr-kod-kartvizit",
       "qr-kod-nasil-okutulur",
       "kartvizit-nasil-yapilir",
-      "dijital-kartvizit-nedir",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
     ],
   },
@@ -133,11 +132,7 @@ export const TOOLS: Tool[] = [
         a: "Hayır. Gizliliğin için profil adresin rastgele bir kod içerir; linki bilmeyen biri profilini tahmin edemez.",
       },
     ],
-    guides: [
-      "dijital-kartvizit-nasil-olusturulur",
-      "dijital-kartvizit-nedir",
-      "en-iyi-dijital-kartvizit-nasil-secilir",
-    ],
+    guides: ["en-iyi-dijital-kartvizit-nasil-secilir"],
   },
   {
     slug: "e-posta-imzasi-olustur",
@@ -191,12 +186,7 @@ export const TOOLS: Tool[] = [
         a: "İmza Gmail ve Outlook uygulamalarında, hesabına bilgisayardan eklediğin haliyle görünür. iPhone Mail uygulamasının imza alanı biçimlendirmeyi kısmen korur; en iyi sonuç için imzayı bilgisayardan ekle.",
       },
     ],
-    guides: [
-      "e-posta-imzasi-nasil-eklenir",
-      "dijital-kartvizit-nedir",
-      "kartvizite-ne-yazilir",
-      "qr-kod-kartvizit",
-    ],
+    guides: ["e-posta-imzasi-nasil-eklenir", "kartvizite-ne-yazilir", "qr-kod-kartvizit"],
   },
   {
     slug: "kartvizit-maliyet-hesaplama",
@@ -247,11 +237,7 @@ export const TOOLS: Tool[] = [
         a: "Tasarım ücreti, kargo, kaybolan ya da dağıtılmadan eskiyen kartlar hesaba katılmaz. Kendi matbaa fiyatını girdiğinde sonuç gerçeğe en yakın olur.",
       },
     ],
-    guides: [
-      "nfc-kartvizit-mi-kagit-kartvizit-mi",
-      "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-nedir",
-    ],
+    guides: ["nfc-kartvizit-mi-kagit-kartvizit-mi", "kurumsal-dijital-kartvizit"],
   },
 ];
 

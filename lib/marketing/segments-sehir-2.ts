@@ -71,7 +71,6 @@ export const MORE_SEHIR: Landing[] = [
       "kurumsal-dijital-kartvizit",
       "qr-kod-kartvizit",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
-      "nfc-kartvizit-nereden-alinir",
     ],
     siblings: [
       "dijital-kartvizit/mersin",
@@ -216,12 +215,7 @@ export const MORE_SEHIR: Landing[] = [
         a: "Standart kartlarda Dijivizit logosu bulunur. 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz karta işlenir; metal kartlarda lazerle kazınır, ahşap kartlarda lazerle yakılır.",
       },
     ],
-    guides: [
-      "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-ornekleri",
-      "qr-kod-kartvizit",
-      "nfc-kartvizit-nereden-alinir",
-    ],
+    guides: ["kurumsal-dijital-kartvizit", "dijital-kartvizit-ornekleri", "qr-kod-kartvizit"],
     siblings: [
       "dijital-kartvizit/adana",
       "dijital-kartvizit/mersin",
@@ -372,7 +366,6 @@ export const MORE_SEHIR: Landing[] = [
       "nfc-kartvizit-hangi-telefonlarda-calisir",
       "telefonda-nfc-nasil-acilir",
       "kurumsal-dijital-kartvizit",
-      "nfc-kartvizit-nereden-alinir",
     ],
     siblings: [
       "dijital-kartvizit/trabzon",
@@ -443,12 +436,7 @@ export const MORE_SEHIR: Landing[] = [
         a: "İstediğiniz kadar. Panelden yeni PDF'i yüklediğinizde kartınız ve QR kodunuz güncel listeyi açar.",
       },
     ],
-    guides: [
-      "qr-kod-kartvizit",
-      "nfc-kartvizit-hangi-telefonlarda-calisir",
-      "instagram-kartvizit",
-      "dijital-kartvizit-nedir",
-    ],
+    guides: ["qr-kod-kartvizit", "nfc-kartvizit-hangi-telefonlarda-calisir", "instagram-kartvizit"],
     siblings: [
       "dijital-kartvizit/samsun",
       "dijital-kartvizit/antalya",
@@ -664,12 +652,7 @@ export const MORE_SEHIR: Landing[] = [
         a: "Hayır. Profil iPhone'da ve Android'de tarayıcıda açılır; ne sizin ne karşı tarafın uygulama indirmesi gerekir.",
       },
     ],
-    guides: [
-      "kurumsal-dijital-kartvizit",
-      "qr-kod-kartvizit",
-      "nfc-kartvizit-nedir",
-      "dijital-kartvizit-nasil-olusturulur",
-    ],
+    guides: ["kurumsal-dijital-kartvizit", "qr-kod-kartvizit"],
     siblings: [
       "dijital-kartvizit/istanbul",
       "dijital-kartvizit/kocaeli",
@@ -1092,7 +1075,6 @@ export const MORE_SEHIR: Landing[] = [
       },
     ],
     guides: [
-      "dijital-kartvizit-nedir",
       "whatsapp-kartvizit",
       "kartvizit-telefona-kaydetme",
       "nfc-kartvizit-hangi-telefonlarda-calisir",

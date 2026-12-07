@@ -157,7 +157,6 @@ const BASE_SEGMENTS: Landing[] = [
       },
     ],
     guides: [
-      "dijital-kartvizit-nasil-olusturulur",
       "kartvizite-ne-yazilir",
       "instagram-kartvizit",
       "ahsap-kartvizit",
@@ -316,12 +315,7 @@ const BASE_SEGMENTS: Landing[] = [
         a: "Hayır. Kartın içinde yalnızca profilinize giden bağlantı vardır; profil de yalnızca sizin bilgilerinizi gösterir.",
       },
     ],
-    guides: [
-      "kartvizite-ne-yazilir",
-      "dijital-kartvizit-nedir",
-      "qr-kod-kartvizit",
-      "metal-kartvizit",
-    ],
+    guides: ["kartvizite-ne-yazilir", "qr-kod-kartvizit", "metal-kartvizit"],
     siblings: [
       "dijital-kartvizit/dis-hekimi",
       "dijital-kartvizit/psikolog",
@@ -397,12 +391,7 @@ const BASE_SEGMENTS: Landing[] = [
         a: "Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Kartsız dijital kartvizit ise 2 saat içinde e-postayla gelir.",
       },
     ],
-    guides: [
-      "kartvizite-ne-yazilir",
-      "qr-kod-kartvizit",
-      "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
-    ],
+    guides: ["kartvizite-ne-yazilir", "qr-kod-kartvizit", "kurumsal-dijital-kartvizit"],
     siblings: [
       "dijital-kartvizit/doktor",
       "dijital-kartvizit/diyetisyen",
@@ -472,12 +461,7 @@ const BASE_SEGMENTS: Landing[] = [
         a: "Kart sizinse profilinizdeki adresi güncellersiniz. Kart merkezin ekip panelindeyse merkez kartı başka bir psikoloğa atar; kişisel profilinizi ayrıca kullanmaya devam edebilirsiniz.",
       },
     ],
-    guides: [
-      "dijital-kartvizit-nedir",
-      "kartvizite-ne-yazilir",
-      "ahsap-kartvizit",
-      "ucretsiz-dijital-kartvizit",
-    ],
+    guides: ["kartvizite-ne-yazilir", "ahsap-kartvizit", "ucretsiz-dijital-kartvizit"],
     siblings: [
       "dijital-kartvizit/diyetisyen",
       "dijital-kartvizit/doktor",
@@ -627,7 +611,6 @@ const BASE_SEGMENTS: Landing[] = [
     ],
     guides: [
       "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
       "kartvizite-ne-yazilir",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
     ],
@@ -1021,7 +1004,6 @@ const BASE_SEGMENTS: Landing[] = [
     ],
     guides: [
       "kurumsal-dijital-kartvizit",
-      "nfc-kartvizit-nereden-alinir",
       "qr-kod-kartvizit",
       "en-iyi-dijital-kartvizit-nasil-secilir",
     ],
@@ -1096,12 +1078,7 @@ const BASE_SEGMENTS: Landing[] = [
         a: "Hayır. Çipte yalnızca profilinizin bağlantısı bulunur; bilgiler profilde durur ve siz yönetirsiniz.",
       },
     ],
-    guides: [
-      "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-nedir",
-      "metal-kartvizit",
-      "akilli-kartvizit-nedir",
-    ],
+    guides: ["kurumsal-dijital-kartvizit", "metal-kartvizit"],
     siblings: [
       "dijital-kartvizit/istanbul",
       "dijital-kartvizit/eskisehir",
@@ -1330,7 +1307,6 @@ const BASE_SEGMENTS: Landing[] = [
       "kurumsal-dijital-kartvizit",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
       "qr-kod-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
     ],
     siblings: [
       "dijital-kartvizit/izmir",
@@ -1401,12 +1377,7 @@ const BASE_SEGMENTS: Landing[] = [
         a: "Evet. 10 ve üzeri adette %20 indirim uygulanır; kartlar ekip panelinden kişilere atanır.",
       },
     ],
-    guides: [
-      "ahsap-kartvizit",
-      "ucretsiz-dijital-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
-      "linktree-alternatifi",
-    ],
+    guides: ["ahsap-kartvizit", "ucretsiz-dijital-kartvizit", "linktree-alternatifi"],
     siblings: [
       "dijital-kartvizit/ankara",
       "dijital-kartvizit/bursa",
@@ -1558,7 +1529,6 @@ const BASE_SEGMENTS: Landing[] = [
       "kurumsal-dijital-kartvizit",
       "metal-kartvizit",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
-      "akilli-kartvizit-nedir",
     ],
     siblings: [
       "dijital-kartvizit/istanbul",

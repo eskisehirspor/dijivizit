@@ -200,6 +200,14 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
                 ))}
               </ul>
             ) : null}
+            {s.link ? (
+              <Link
+                href={s.link.href}
+                className="w-fit text-sm font-medium underline underline-offset-4"
+              >
+                {s.link.label} →
+              </Link>
+            ) : null}
           </section>
         ))}
       </div>

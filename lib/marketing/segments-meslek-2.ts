@@ -151,12 +151,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Panelden adresi ve telefonu güncellersiniz. Tezgâhtaki QR kod, kart ve daha önce sizi kaydedenlerin bağlantısı yeni bilgiyi gösterir.",
       },
     ],
-    guides: [
-      "qr-kod-kartvizit",
-      "kartvizite-ne-yazilir",
-      "dijital-kartvizit-nedir",
-      "ucretsiz-dijital-kartvizit",
-    ],
+    guides: ["qr-kod-kartvizit", "kartvizite-ne-yazilir", "ucretsiz-dijital-kartvizit"],
     siblings: [
       "dijital-kartvizit/doktor",
       "dijital-kartvizit/dis-hekimi",
@@ -233,12 +228,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Sabit bir muayenehaneniz varsa adresi eklersiniz. Yalnızca sahada çalışıyorsanız adres yerine hizmet verdiğiniz ilçeleri “Hakkımda” yazısında belirtmeniz yeterlidir.",
       },
     ],
-    guides: [
-      "kartvizite-ne-yazilir",
-      "ahsap-kartvizit",
-      "qr-kod-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
-    ],
+    guides: ["kartvizite-ne-yazilir", "ahsap-kartvizit", "qr-kod-kartvizit"],
     siblings: [
       "dijital-kartvizit/doktor",
       "dijital-kartvizit/eczaci",
@@ -401,7 +391,6 @@ export const MORE_MESLEK: Landing[] = [
     guides: [
       "qr-kod-kartvizit",
       "kurumsal-dijital-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
     ],
     siblings: [
@@ -641,12 +630,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Kart ve profil telefonunuza bağlı değildir. Kartı kaybederseniz panelden kapatırsınız; profilinize ve Kişiler listenize başka bir cihazdan giriş yaparak ulaşırsınız.",
       },
     ],
-    guides: [
-      "instagram-kartvizit",
-      "metal-kartvizit",
-      "linktree-alternatifi",
-      "dijital-kartvizit-nasil-olusturulur",
-    ],
+    guides: ["instagram-kartvizit", "metal-kartvizit", "linktree-alternatifi"],
     siblings: [
       "dijital-kartvizit/diyetisyen",
       "dijital-kartvizit/danisman-koc",
@@ -879,12 +863,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Evet. Bağlantıyı web sitesi satırı olarak ekleyip etiketine platformun adını yazarsınız.",
       },
     ],
-    guides: [
-      "kurumsal-dijital-kartvizit",
-      "metal-kartvizit",
-      "kartvizite-ne-yazilir",
-      "akilli-kartvizit-nedir",
-    ],
+    guides: ["kurumsal-dijital-kartvizit", "metal-kartvizit", "kartvizite-ne-yazilir"],
     siblings: [
       "dijital-kartvizit/mimar",
       "dijital-kartvizit/insaat-muteahhit",
@@ -1041,12 +1020,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Yalnızca çevrim içi çalışıyorsanız kartsız dijital kartvizit yeterlidir. Kart, yüz yüze etkinliklerde tanışmayı hızlandırır.",
       },
     ],
-    guides: [
-      "linktree-alternatifi",
-      "ucretsiz-dijital-kartvizit",
-      "dijital-kartvizit-nedir",
-      "dijital-kartvizit-ornekleri",
-    ],
+    guides: ["linktree-alternatifi", "ucretsiz-dijital-kartvizit", "dijital-kartvizit-ornekleri"],
     siblings: [
       "dijital-kartvizit/muhendis",
       "dijital-kartvizit/icerik-ureticisi",
@@ -1123,12 +1097,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Profil adresi adınızı değil rastgele bir kodu içerir; yalnızca kartınızı okutan ya da bağlantınızı paylaştığınız kişiler ulaşır. Kartı kaybederseniz panelden kapatırsınız.",
       },
     ],
-    guides: [
-      "dijital-kartvizit-nasil-olusturulur",
-      "ucretsiz-dijital-kartvizit",
-      "qr-kod-kartvizit",
-      "kartvizite-ne-yazilir",
-    ],
+    guides: ["ucretsiz-dijital-kartvizit", "qr-kod-kartvizit", "kartvizite-ne-yazilir"],
     siblings: [
       "dijital-kartvizit/ogretmen-egitmen",
       "dijital-kartvizit/freelancer-yazilimci",
@@ -1286,7 +1255,6 @@ export const MORE_MESLEK: Landing[] = [
     guides: [
       "kartvizite-ne-yazilir",
       "ucretsiz-dijital-kartvizit",
-      "dijital-kartvizit-nasil-olusturulur",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
     ],
     siblings: [
@@ -1606,12 +1574,7 @@ export const MORE_MESLEK: Landing[] = [
         a: "Evet. 10 ve üzeri adette %20 indirim uygulanır, kurumunuzun logosu karta işlenir ve kartları ekip panelinden yönetirsiniz.",
       },
     ],
-    guides: [
-      "dijital-kartvizit-nasil-olusturulur",
-      "ucretsiz-dijital-kartvizit",
-      "kartvizite-ne-yazilir",
-      "kurumsal-dijital-kartvizit",
-    ],
+    guides: ["ucretsiz-dijital-kartvizit", "kartvizite-ne-yazilir", "kurumsal-dijital-kartvizit"],
     siblings: [
       "dijital-kartvizit/akademisyen-ogrenci",
       "dijital-kartvizit/danisman-koc",

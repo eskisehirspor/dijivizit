@@ -8,4 +8,5 @@ export const MERGED_GUIDES: Record<string, string> = {
   "dijital-kartvizit-nedir": "/dijital-kartvizit",
   "nfc-kartvizit-nedir": "/kartvizit",
   "nfc-kartvizit-nereden-alinir": "/kartvizit",
+  "akilli-kartvizit-nedir": "/akilli-kartvizit",
 };

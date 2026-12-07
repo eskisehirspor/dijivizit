@@ -17,6 +17,8 @@ export type LandingSection = {
   heading: string;
   paragraphs?: string[];
   list?: string[];
+  /** A contextual link to the page that goes deeper on this section. */
+  link?: { href: string; label: string };
 };
 
 export type Landing = {
@@ -120,10 +122,8 @@ export const LANDINGS: Landing[] = [
       },
     ],
     guides: [
-      "nfc-kartvizit-nedir",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
       "telefonda-nfc-nasil-acilir",
-      "nfc-kartvizit-nereden-alinir",
       "metal-kartvizit",
       "ahsap-kartvizit",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
@@ -261,8 +261,6 @@ export const LANDINGS: Landing[] = [
       },
     ],
     guides: [
-      "dijital-kartvizit-nedir",
-      "dijital-kartvizit-nasil-olusturulur",
       "en-iyi-dijital-kartvizit-nasil-secilir",
       "qr-kod-kartvizit",
       "kurumsal-dijital-kartvizit",
@@ -277,7 +275,7 @@ export const LANDINGS: Landing[] = [
   {
     slug: "akilli-kartvizit",
     term: "Akıllı kartvizit",
-    title: "Akıllı Kartvizit | NFC, QR ve Dijital Profil | Dijivizit",
+    title: "Akıllı Kartvizit Nedir? NFC Kart, QR ve Fiyatlar (2026) | Dijivizit",
     description:
       "Akıllı kartvizit: NFC çipli metal, ahşap ya da PVC kart, link, QR kod ve güncel dijital profil. Rehbere tek dokunuşla kayıt, analitik ve ekip yönetimi.",
     h1: "Akıllı kartvizit",
@@ -296,6 +294,53 @@ export const LANDINGS: Landing[] = [
           "Görüntülenme, şehir ve cihaz istatistikleri",
           "Kaybolan kartı tek tıkla kapatma",
         ],
+      },
+      {
+        heading: "Üç parça: NFC, QR ve dijital profil",
+        paragraphs: [],
+        list: [
+          "NFC çip: Kartın içindedir, telefona dokundurulunca profilinizi açar. Pili yoktur, şarj edilmez; enerjisini telefondan alır.",
+          "QR kod: Profilinize aittir ve telefonunuzda durur. NFC'si olmayan ya da kapalı olan telefonlar onu ekranınızdan okutarak aynı profili açar.",
+          "Dijital profil: Fotoğrafınız, iletişim bilgileriniz, sosyal medya hesaplarınız, adresiniz ve belgeleriniz bu sayfada durur. Bilgileriniz değişince yalnızca profili güncellersiniz.",
+        ],
+        link: { href: "/kartvizit", label: "NFC kartvizit nasıl çalışır?" },
+      },
+      {
+        heading: "Kâğıt kartvizitten ne farkı var?",
+        paragraphs: [
+          "Kâğıt kartvizit verildiği anda işini bitirir; bilgilerin rehbere girmesi, karşı tarafın onları elle yazmasına bağlıdır. Akıllı kartvizitte iş, kart verildikten sonra devam eder:",
+        ],
+        list: [
+          "Karşı taraf sizi yazım hatası olmadan, tek dokunuşla rehberine kaydeder.",
+          'Ziyaretçi "Bilgilerimi bırak" ile kendi bilgisini size iletir.',
+          "Kartınızın kaç kez, hangi şehirlerden ve cihazlardan açıldığını görürsünüz.",
+          "Numaranız ya da unvanınız değişince yeniden baskı gerekmez.",
+          "Kart kaybolursa panelden tek tıkla kapatırsınız.",
+        ],
+        link: {
+          href: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi",
+          label: "NFC mi kâğıt mı? Karşılaştırma",
+        },
+      },
+      {
+        heading: "Uygulama gerekir mi?",
+        paragraphs: [
+          "Hayır. Profil telefonun tarayıcısında açılır. Güncel iPhone'lar NFC'yi kendiliğinden okur; Android telefonlarda NFC'nin açık olması yeterlidir. Kart yanınızda değilken profilinizi Apple Cüzdan'a ekleyip telefonunuzdaki QR'ı da gösterebilirsiniz.",
+        ],
+        link: { href: "/rehber/telefonda-nfc-nasil-acilir", label: "Telefonda NFC nasıl açılır?" },
+      },
+      {
+        heading: "Gizlilik ve güvenlik",
+        paragraphs: [
+          "Dijivizit profil adresi adınızı değil rastgele bir kodu içerir; linki bilmeyen biri profilinizi tahmin edemez. IBAN ve fatura bilgileri siz açmadıkça profilde görünmez. Kartı okutmak, okutan kişinin telefonundaki bilgileri paylaşmaz; yalnızca karttaki bağlantı okunur.",
+        ],
+      },
+      {
+        heading: "Şirketler için akıllı kartvizit",
+        paragraphs: [
+          "Ekip panelinde tüm çalışan kartlarını tek yerden yönetirsiniz. Bir çalışan ayrıldığında fiziksel kart yeniden basılmaz; kartın kimin profilini açacağını değiştirirsiniz. 10 ve üzeri adette %20 indirim uygulanır.",
+        ],
+        link: { href: "/rehber/kurumsal-dijital-kartvizit", label: "Kurumsal dijital kartvizit" },
       },
       {
         heading: "Kimler kullanıyor?",
@@ -335,11 +380,22 @@ export const LANDINGS: Landing[] = [
         q: "Ekip için toplu sipariş verebilir miyim?",
         a: "Evet. 10 ve üzeri adette indirim uygulanır; ekip panelinden kartları çalışanlarınıza atar, çalışan değişince kartı yeni kişiye devredersiniz.",
       },
+      {
+        q: "Akıllı kartvizitin pili biter mi?",
+        a: "Hayır. NFC çipin pili yoktur; enerjisini okuyan telefondan alır. Kart şarj gerektirmez.",
+      },
+      {
+        q: "Kartı kaybedersem ne olur?",
+        a: "Panelde Kartlarım sayfasından o kartı kapatırsınız; kart artık profilinizi açmaz, diğer kartlarınız çalışmaya devam eder.",
+      },
+      {
+        q: "Fiziksel kart olmadan akıllı kartvizit kullanabilir miyim?",
+        a: "Evet. Kartsız dijital kartvizitte profil linki ve QR kod verilir; aylık 59,90 TL'dir ve yıllık 718,80 TL olarak ödenir. İstediğiniz zaman NFC karta geçebilirsiniz.",
+      },
     ],
     guides: [
-      "nfc-kartvizit-nedir",
-      "dijital-kartvizit-nedir",
       "kurumsal-dijital-kartvizit",
+      "telefonda-nfc-nasil-acilir",
       "en-iyi-dijital-kartvizit-nasil-secilir",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
     ],
@@ -415,7 +471,6 @@ export const LANDINGS: Landing[] = [
     guides: [
       "metal-kartvizit",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
-      "nfc-kartvizit-nedir",
       "en-iyi-dijital-kartvizit-nasil-secilir",
     ],
     siblings: ["ahsap-kartvizit", "pvc-kartvizit", "nfc-kartvizit"],
@@ -478,7 +533,6 @@ export const LANDINGS: Landing[] = [
     ],
     guides: [
       "ahsap-kartvizit",
-      "nfc-kartvizit-nedir",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
       "en-iyi-dijital-kartvizit-nasil-secilir",
     ],
@@ -536,7 +590,6 @@ export const LANDINGS: Landing[] = [
       },
     ],
     guides: [
-      "nfc-kartvizit-nedir",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
       "kurumsal-dijital-kartvizit",
       "en-iyi-dijital-kartvizit-nasil-secilir",
@@ -599,11 +652,7 @@ export const LANDINGS: Landing[] = [
         a: "Evet. Aynı siparişte PVC, metal ve ahşap kartları birlikte isteyebilirsiniz; hepsi aynı ekip panelinden yönetilir.",
       },
     ],
-    guides: [
-      "kurumsal-dijital-kartvizit",
-      "en-iyi-dijital-kartvizit-nasil-secilir",
-      "nfc-kartvizit-nereden-alinir",
-    ],
+    guides: ["kurumsal-dijital-kartvizit", "en-iyi-dijital-kartvizit-nasil-secilir"],
     siblings: ["metal-kartvizit", "pvc-kartvizit", "dijital-kartvizit"],
   },
 ];
