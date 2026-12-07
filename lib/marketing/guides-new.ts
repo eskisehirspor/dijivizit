@@ -3,7 +3,7 @@
  * one search intent per guide, every product claim must match the product.
  */
 import type { Guide } from "@/lib/marketing/guides";
-import { FINISHES, PRICING, formatTry } from "@/lib/orders/finishes";
+import { FINISHES, PRICING, PROMISES, formatTry } from "@/lib/orders/finishes";
 
 const priceOf = (material: (typeof FINISHES)[number]["material"]) =>
   FINISHES.find((f) => f.material === material)!.price;
@@ -3196,6 +3196,224 @@ export const NEW_GUIDES: Guide[] = [
       {
         q: "Telefondan kartvizit yapılır mı?",
         a: "Evet. Canva'nın mobil uygulamasıyla kâğıt kartvizit tasarlayabilir ya da tarayıcıdan dijital kartvizit oluşturabilirsiniz; dijital kartvizit için uygulama indirmeniz gerekmez.",
+      },
+    ],
+  },
+  {
+    slug: "ingilizce-kartvizit",
+    label: "İngilizce kartvizit",
+    title: "İngilizce Kartvizit: Unvanlar ve Bilgiler Nasıl Yazılır?",
+    description:
+      "İngilizce kartvizit nasıl hazırlanır? Unvanların İngilizce karşılıkları, ad, telefon ve adres yazımı, çift dilli kartvizit ve yabancılarla dijital paylaşım.",
+    image: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi.jpg",
+    imageAlt: "Toplantı masasında siyah NFC kartvizit karşıdaki kişiye uzatılıyor",
+    published: "2026-12-07",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "İngilizce kartvizitte bilgiler Türkçe kartla aynıdır; değişen unvanın karşılığı, telefonun uluslararası yazımı ve adresin düzenidir. Adınızı ve şirketinizin resmi adını çevirmeyin, unvanı şirketinizin kullandığı İngilizce karşılıkla yazın, telefonu +90 ile başlatın. Yabancılarla sık görüşüyorsanız kartın bir yüzünü Türkçe, diğerini İngilizce yapabilir ya da dijital kartvizitle tek linkte iki dile de hitap edebilirsiniz.",
+        ],
+        link: { href: "/dijital-kartvizit", label: "Dijital kartvizit nedir?" },
+      },
+      {
+        heading: "İngilizce kartvizitte hangi bilgiler olur?",
+        paragraphs: [
+          "Kartvizitin İngilizcesi business card'dır. Alan adları da kartın üzerinde genellikle kısaltılmış ya da hiç yazılmadan, yalnızca simgeyle gösterilir:",
+        ],
+        list: [
+          "Ad soyad (Name): kartın en belirgin satırı.",
+          "Unvan (Title / Position): adın hemen altında.",
+          "Şirket (Company): ticaret unvanı ya da marka adı.",
+          "Telefon (Phone, Mobile): +90 ile, uluslararası biçimde.",
+          "E-posta (E-mail) ve web sitesi (Website).",
+          "Adres (Address): şehir ve ülke adıyla birlikte.",
+        ],
+        link: { href: "/rehber/kartvizite-ne-yazilir", label: "Kartvizite ne yazılır?" },
+      },
+      {
+        heading: "Unvanların İngilizce karşılıkları",
+        paragraphs: [
+          "Unvanı sözlükten birebir çevirmek yerine şirketinizin İngilizce yazışmalarda, LinkedIn'de ya da web sitesinde kullandığı karşılığı seçin. Aynı Türkçe unvan, şirketin yapısına göre farklı İngilizce karşılık alabilir; örneğin müdür her zaman director değildir. Sık kullanılan karşılıklar:",
+        ],
+        list: [
+          "Genel Müdür: General Manager",
+          "Yönetim Kurulu Başkanı: Chairman of the Board",
+          "Kurucu / Kurucu Ortak: Founder / Co-Founder",
+          "Müdür: Manager (bölümle birlikte: Sales Manager, Marketing Manager)",
+          "Satış Temsilcisi: Sales Representative",
+          "Uzman: Specialist (örneğin Human Resources Specialist)",
+          "Mühendis: Engineer (Civil Engineer, Mechanical Engineer)",
+          "Mimar: Architect",
+          "Avukat: Lawyer ya da Attorney at Law",
+          "Emlak Danışmanı: Real Estate Consultant",
+          "Serbest Çalışan: Freelance ya da Freelancer",
+        ],
+      },
+      {
+        heading: "Ad, telefon ve adres nasıl yazılır?",
+        paragraphs: [
+          "Adınız özel isimdir; Türkçe karakterleriyle yazın. Görkem Şahin, kartta Gorkem Sahin'e dönüşmek zorunda değildir. E-posta adresi ve web sitesi ise zaten Türkçe karakter içermemelidir.",
+          "Telefonu başındaki sıfır olmadan, ülke koduyla yazın: 0532 123 45 67 yerine +90 532 123 45 67. Yurt dışındaki biri numarayı bu biçimde doğrudan arayabilir ve WhatsApp'ta bulabilir.",
+          "Sokak ve mahalle adları çevrilmez; Cad., Sok. gibi kısaltmalar olduğu gibi kalabilir. Adresi posta koduyla birlikte ilçe, şehir ve ülke sırasıyla bitirin. Ülkenin uluslararası adı Türkiye'dir; birçok kurum İngilizce metinlerde de Türkiye yazar. Şirketin resmi adındaki A.Ş. veya Ltd. Şti. gibi ekleri de çevirmeyin.",
+        ],
+      },
+      {
+        heading: "Çift dilli kartvizit hazırlamak",
+        paragraphs: [
+          "Hem Türk hem yabancı muhataplarınız varsa kartın bir yüzünü Türkçe, diğerini İngilizce yapmak en temiz çözümdür. İki yüzde aynı düzeni kullanın; okuyan kişi hangi bilginin nerede olduğunu hemen anlar.",
+          "İki dili aynı yüze sığdırmaya çalışmak kartı kalabalıklaştırır ve yazıları küçültür. Ad, telefon ve e-posta dilden bağımsız olduğu için tek yüzlü bir kartta yalnızca unvanı iki dilde yazmak da yeterli olabilir.",
+        ],
+        link: {
+          href: "/rehber/kartvizit-tasarimi-ipuclari",
+          label: "Kartvizit tasarımı için 10 ipucu",
+        },
+      },
+      {
+        heading: "Sık yapılan hatalar",
+        paragraphs: [],
+        list: [
+          "Telefonu 0 ile başlatmak ya da yalnızca GSM yazıp ülke kodunu unutmak.",
+          "Unvanı abartmak: küçük bir ekipteki koordinatörlüğü CEO ya da Director diye yazmak güven sarsar.",
+          "Çeviri aracından gelen ifadeyi kontrol etmeden basmak; mümkünse İngilizceyi iyi bilen birine okutun.",
+          "Aynı yüzde iki dili karışık kullanmak: unvan İngilizce, adres Türkçe açıklamalı gibi.",
+          "Şirketin resmi adını çevirerek yazmak; faturada ve sözleşmede geçen ad farklı görünür.",
+        ],
+      },
+      {
+        heading: "Yabancılarla dijital kartvizit paylaşmak",
+        paragraphs: [
+          "Dijital kartvizitte ayrı bir İngilizce kart bastırmanız gerekmez. Dijivizit profili telefonunun dili Türkçe olmayan ziyaretçiye düğmeleri İngilizce gösterir: Call, Save to Contacts, Leave my details gibi. Ad, telefon ve e-posta zaten dilden bağımsızdır; Hakkımda yazısına kısa bir İngilizce paragraf ekleyerek kendinizi iki dilde tanıtabilirsiniz.",
+          "Numaralarınızı +90 ile girin; yabancı muhatabınız profilden tek dokunuşla arar, WhatsApp'tan yazar ya da sizi rehberine kaydeder. Profili NFC kartla, QR kodla ya da linki mesajla gönderek paylaşırsınız.",
+        ],
+        link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
+      },
+      {
+        heading: "Kimler için önemli?",
+        paragraphs: [
+          "İhracat yapan firmalar, fuara katılanlar, otel ve turizm çalışanları, tercümanlar ve yabancı alıcıyla çalışan emlak danışmanları kartvizitini en çok İngilizce paylaşanlardır. Fuarda yabancı ziyaretçiyle karşılaştığınızda kartın arka yüzündeki İngilizce bilgi ya da İngilizce görünen bir dijital profil, sizi tanıtmak için ayrıca açıklama yapma gereğini azaltır.",
+          "Meslek sayfalarımızda tercümanlar, otel ve turizm çalışanları ve emlak danışmanları için profile neler eklenmesi gerektiğini ayrıca anlattık.",
+        ],
+        link: { href: "/dijital-kartvizit/tercuman", label: "Tercümanlar için dijital kartvizit" },
+      },
+    ],
+    faq: [
+      {
+        q: "Kartvizit İngilizce ne demek?",
+        a: "Kartvizitin İngilizcesi business card'dır. Dijital kartvizit için digital business card, NFC kartvizit için NFC business card ifadeleri kullanılır.",
+      },
+      {
+        q: "İngilizce kartvizitte Türkçe karakterleri kaldırmalı mıyım?",
+        a: "Adınızda ve adresinizde kaldırmanız gerekmez; özel isimler olduğu gibi yazılır. E-posta adresi ve web sitesi ise Türkçe karakter içermemelidir.",
+      },
+      {
+        q: "Telefon numarası İngilizce kartvizitte nasıl yazılır?",
+        a: "Başındaki sıfır atılır ve ülke kodu eklenir: +90 532 123 45 67. Bu biçim yurt dışından doğrudan aranabilir ve WhatsApp'ta tanınır.",
+      },
+      {
+        q: "Dijital kartvizit İngilizce görünür mü?",
+        a: "Dijivizit profilinde düğmeler, telefonunun dili Türkçe olmayan ziyaretçiye İngilizce gösterilir. Sizin yazdığınız içerik olduğu gibi kalır; Hakkımda yazısına İngilizce bir paragraf ekleyebilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "kartvizit-kagidi",
+    label: "Kartvizit kâğıdı çeşitleri",
+    title: "Kartvizit Kâğıdı: Gramaj, Kuşe, Bristol ve Selefon",
+    description:
+      "Kartvizit kâğıdı nasıl seçilir? Kartvizit kaç gram olmalı, kuşe, bristol ve kraft farkı, mat ve parlak selefon, lak ve yaldız gibi işlemler ve NFC alternatifi.",
+    image: "/rehber/yeni-isletme-kontrol-listesi.jpg",
+    imageAlt: "Üst üste duran açık ahşap, koyu ahşap, gold, gümüş ve siyah Dijivizit kartvizitler",
+    published: "2026-12-07",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Kartvizit için en yaygın kâğıt 350 gr/m² mat kuşedir. Matbaalar genellikle 300–400 gram arasını önerir; daha ince kâğıt elde zayıf durur. Kuşe düzgün ve canlı baskı verir, bristol üzerine yazı yazmaya uygundur, kraft doğal bir görünüm sağlar. Selefon kartı korur, lak ve yaldız gibi işlemler öne çıkmasını sağlar ama fiyatı artırır.",
+        ],
+        link: { href: "/rehber/kartvizit-nasil-yapilir", label: "Kartvizit nasıl yapılır?" },
+      },
+      {
+        heading: "Gramaj nedir, kartvizit kaç gram olmalı?",
+        paragraphs: [
+          "Gramaj, kâğıdın bir metrekaresinin ağırlığıdır ve gr/m² ile gösterilir. Gramaj arttıkça kâğıt kalınlaşır ve sertleşir. Ofis yazıcısındaki A4 kâğıt 80 gram civarındadır; kartvizit bunun yaklaşık dört katı ağırlıktadır.",
+        ],
+        list: [
+          "300 gr: Ekonomik baskılarda kullanılır; ince ama iş görür.",
+          "350 gr: En yaygın seçenek; elde sağlam durur, cüzdanda kolay bükülmez.",
+          "400 gr ve üzeri: Daha kalın ve daha premium his verir; bazı matbaalar çok daha kalın özel kâğıtlar da sunar.",
+        ],
+      },
+      {
+        heading: "Kartvizit kâğıdı çeşitleri",
+        paragraphs: ["Matbaaların fiyat listelerinde en sık göreceğiniz kâğıtlar şunlardır:"],
+        list: [
+          "Kuşe: Yüzeyi kaplı, düzgün bir kâğıttır. Renkler canlı, fotoğraflar net basılır. Mat ve parlak türleri vardır; kartvizitte mat kuşe daha çok tercih edilir.",
+          "Bristol: Kaplamasız ya da az kaplı, hafif dokulu bir kâğıttır. Üzerine tükenmez kalemle not almak kolaydır; renkler kuşeye göre biraz daha yumuşak çıkar.",
+          "Kraft: Kahverengi, geri dönüştürülmüş görünümlü kâğıttır. Kafe, el yapımı ürün ve doğal ürün markalarında sık kullanılır; açık renkler üzerinde iyi görünmez.",
+          "Dokulu ve özel kâğıtlar: Keten, tuale gibi dokulu ya da renkli kâğıtlar ayrışmak isteyenler içindir; fiyatları standart kâğıtlardan yüksektir.",
+        ],
+      },
+      {
+        heading: "Selefon, lak, yaldız: yüzey işlemleri",
+        paragraphs: [
+          "Kâğıt seçildikten sonra kartın görünümünü ve dayanıklılığını yüzey işlemleri belirler. Her işlem fiyatı ve teslim süresini artırabilir; matbaanızdan örnek isteyin.",
+        ],
+        list: [
+          "Mat selefon: Kartı ince bir filmle kaplar; yansıma yapmaz, parmak izini az gösterir.",
+          "Parlak selefon: Renkleri daha canlı gösterir ama ışığı yansıtır.",
+          "Kadife (soft touch) selefon: Dokunulduğunda yumuşak, kadifemsi bir his verir.",
+          "Lak: Logo gibi belirli alanları parlatır; kabartma lak bu alanları hafifçe yükseltir.",
+          "Yaldız: Altın, gümüş ya da renkli metalik folyo ile yazı veya logo basılır.",
+          "Gofre ve kabartma: Kâğıda iz bırakarak logoyu çukur ya da kabarık hâle getirir.",
+          "Köşe yuvarlama: Kartın köşelerini yuvarlatır; kart cüzdanda daha az yıpranır.",
+        ],
+      },
+      {
+        heading: "Hangi kâğıdı seçmeli?",
+        paragraphs: [],
+        list: [
+          "Çok kart dağıtıyor ve bütçe öncelikliyse: 350 gr mat kuşe, selefonsuz ya da mat selefonlu.",
+          "Kartınıza randevu saati gibi not yazıyorsanız: bristol ya da selefonsuz kâğıt; selefonlu yüzeye tükenmez kalem iyi yazmaz.",
+          "Kartta QR kod varsa: mat yüzey; parlak selefon ışık altında yansıma yaparak kodun okunmasını zorlaştırabilir.",
+          "Doğal ya da el yapımı bir markanız varsa: kraft ya da dokulu kâğıt.",
+          "Öne çıkmak istiyorsanız: kalın kâğıt üzerine kadife selefon ve lokal lak ya da yaldız.",
+        ],
+        link: { href: "/rehber/qr-kod-kartvizit", label: "Kartvizite QR kod eklemek" },
+      },
+      {
+        heading: "Baskı öncesi kontrol listesi",
+        paragraphs: [
+          "Kâğıdı seçtikten sonra dosyanızı matbaaya göndermeden önce şunları netleştirin: kâğıt türü ve gramaj, tek ya da çift yüz baskı, selefon türü, ek işlemler, adet ve teslim süresi. Dosyayı 85 × 55 mm net ölçüde, her kenara 2–3 mm kesim payı ekleyerek ve en az 300 dpi çözünürlükte hazırlayın.",
+          "Fiyat teklifi alırken aynı özellikleri her matbaaya aynı şekilde yazın; 350 gr mat kuşe ile 350 gr kadife selefonlu kuşe arasındaki fark küçük görünür ama fiyatı değiştirir.",
+        ],
+        link: { href: "/rehber/kartvizit-olculeri", label: "Kartvizit ölçüleri rehberi" },
+      },
+      {
+        heading: "Kâğıt yerine PVC, ahşap ya da metal",
+        paragraphs: [
+          "Kâğıt kartvizit dağıtılır ve tükenir; bilgileriniz değişince kalan kartlar kullanılamaz. Tek bir kartla çok kişiye ulaşmak isterseniz NFC kartvizit başka bir yol sunar: kartı karşınızdakinin telefonuna dokundurursunuz, dijital profiliniz açılır ve sizi rehberine kaydeder. Kart sizde kalır, bilgiler panelden güncellenir.",
+          `Dijivizit'te kâğıt yerine üç malzeme var: kadife dokulu mat siyah PVC ${formatTry(PVC_PRICE)}, lazerle yakılmış logolu koyu ve açık ahşap ${formatTry(WOOD_PRICE)}, lazer kazımalı siyah, gümüş ve gold metal ${formatTry(METAL_PRICE)}. Fiyatlara KDV, kargo ve ilk yıl dijital profil dahildir; kart ${PROMISES.deliveryHours} saat içinde teslim edilir.`,
+        ],
+        link: { href: "/nfc-kartvizit", label: "NFC kartvizit modelleri ve fiyatları" },
+      },
+    ],
+    faq: [
+      {
+        q: "Kartvizit kaç gram olmalı?",
+        a: "En yaygın tercih 350 gr/m²'dir. 300 gram ekonomik bir seçenektir; 400 gram ve üzeri daha kalın ve premium bir his verir.",
+      },
+      {
+        q: "Kartvizit için kuşe mi bristol mü?",
+        a: "Canlı renkler ve net logo istiyorsanız kuşe, üzerine kalemle not yazılacaksa ya da daha doğal bir his istiyorsanız bristol uygundur.",
+      },
+      {
+        q: "Kartvizitte selefon şart mı?",
+        a: "Şart değildir ama kartı neme ve yıpranmaya karşı korur. Kartın üzerine yazı yazacaksanız selefonsuz kâğıdı tercih edin; QR kod varsa parlak yerine mat selefon seçin.",
+      },
+      {
+        q: "Evde kartvizit kâğıdına baskı yapılır mı?",
+        a: "Kalın kâğıdı destekleyen bir yazıcı ve hazır kesimli kartvizit kâğıdıyla yapılabilir. Ancak kalın kuşe ve selefon gibi işlemler için matbaa daha düzgün sonuç verir.",
       },
     ],
   },

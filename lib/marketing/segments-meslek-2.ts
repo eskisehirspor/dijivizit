@@ -474,6 +474,7 @@ export const MORE_MESLEK: Landing[] = [
       "ahsap-kartvizit",
       "qr-kod-kartvizit",
       "dijital-kartvizit-ornekleri",
+      "ingilizce-kartvizit",
     ],
     siblings: [
       "dijital-kartvizit/restoran-kafe",
@@ -1256,6 +1257,7 @@ export const MORE_MESLEK: Landing[] = [
       "kartvizite-ne-yazilir",
       "ucretsiz-dijital-kartvizit",
       "nfc-kartvizit-hangi-telefonlarda-calisir",
+      "ingilizce-kartvizit",
     ],
     siblings: [
       "dijital-kartvizit/avukat",
