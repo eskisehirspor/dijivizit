@@ -943,6 +943,7 @@ export const MORE_MESLEK: Landing[] = [
       "qr-kod-kartvizit",
       "ucretsiz-dijital-kartvizit",
       "kartvizite-ne-yazilir",
+      "asansor-konusmasi",
     ],
     siblings: [
       "dijital-kartvizit/psikolog",

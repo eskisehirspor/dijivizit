@@ -3417,4 +3417,224 @@ export const NEW_GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "tanisma-sonrasi-takip-mesaji",
+    label: "Tanışma sonrası takip mesajı",
+    title: "Tanışma Sonrası Takip Mesajı: Örnekler ve Zamanlama",
+    description:
+      "Tanışma sonrası takip mesajı ne zaman, nasıl yazılır? Fuar, toplantı ve etkinlik sonrası için WhatsApp ve e-posta örnekleri, sık yapılan hatalar ve hatırlatma.",
+    image: "/rehber/nfc-kartvizit-hangi-telefonlarda-calisir.jpg",
+    imageAlt:
+      "Gold NFC kartvizit telefona yaklaştırılıyor, ekranda Rehberime Kaydet düğmeli profil açık",
+    published: "2026-12-14",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Tanışma sonrası takip mesajını, konuşma henüz tazeyken, genellikle aynı gün ya da ertesi iş günü gönderin. Mesaj kısa olsun: kendinizi bir cümleyle hatırlatın, konuştuğunuz konuyu anın, tek ve net bir sonraki adım önerin. Uzun bir tanıtım metni, katalog yığını ya da hemen satış teklifi, karşınızdakinin mesajı yanıtlamadan bırakmasına yol açar.",
+        ],
+        link: { href: "/rehber/fuarda-kartvizit", label: "Fuar için kartvizit ve networking" },
+      },
+      {
+        heading: "Ne zaman gönderilmeli?",
+        paragraphs: [
+          "Zamanlama, mesajın kendisi kadar önemlidir. Birkaç gün geçtikten sonra karşınızdaki kişi kimle ne konuştuğunu karıştırmaya başlar; özellikle fuar ve kalabalık etkinliklerde onlarca kişiyle tanışılır.",
+        ],
+        list: [
+          "Toplantı ve birebir görüşme: aynı gün ya da ertesi sabah.",
+          "Fuar ve kongre: fuar bitince ilk iş günü; fuar günü akşamı gönderilen mesajlar diğer mesajların arasında kaybolabilir.",
+          "Söz verdiğiniz bir şey varsa (teklif, katalog, fiyat): söylediğiniz günde, söylediğiniz kanaldan.",
+          "Yanıt gelmediyse: bir hafta kadar bekleyip ikinci ve son kısa bir hatırlatma.",
+        ],
+      },
+      {
+        heading: "İyi bir takip mesajının yapısı",
+        paragraphs: [
+          "Etkili takip mesajları genellikle aynı dört parçadan oluşur. Hepsini birkaç cümleye sığdırabilirsiniz:",
+        ],
+        list: [
+          'Hatırlatma: nerede ve ne zaman tanıştığınız ("Dün İzmir\'deki fuarda standınızda tanışmıştık").',
+          "Kişisel ayrıntı: konuştuğunuz konu ya da karşınızdakinin söylediği bir şey; mesajın kopyala-yapıştır olmadığını gösterir.",
+          "Değer: söz verdiğiniz belge, faydalı bir link ya da tanıştırmak istediğiniz biri.",
+          'Tek bir sonraki adım: "Perşembe 10 dakikalık bir görüşme uygun olur mu?" gibi cevaplaması kolay bir soru.',
+        ],
+      },
+      {
+        heading: "WhatsApp için örnek mesajlar",
+        paragraphs: [
+          "WhatsApp'ta mesaj kısa ve samimi olmalı, ama ilk mesajda hâlâ kim olduğunuzu söylemelisiniz; karşınızdaki kişi numaranızı henüz kaydetmemiş olabilir.",
+          'Fuar sonrası: "Merhaba Ayşe Hanım, ben Dijivizit\'ten Mehmet. Dün fuarda standınızda paketleme hattınızı konuşmuştuk. Bahsettiğim örnek çalışmayı ekliyorum. Önümüzdeki hafta 15 dakikalık bir görüşme için uygun olduğunuz bir gün var mı?"',
+          'Toplantı sonrası: "Merhaba Can Bey, bugünkü görüşme için teşekkürler. Konuştuğumuz gibi fiyat çalışmasını cuma gününe kadar göndereceğim. Bu arada aklınıza gelen bir soru olursa buradan yazabilirsiniz."',
+          'Etkinlik sonrası, satış amacı olmadan: "Merhaba Elif, dünkü girişimcilik buluşmasında tanışmıştık. Bahsettiğim muhasebe programı buydu: [link]. İşine yararsa sevinirim, görüşmek üzere."',
+        ],
+        link: { href: "/rehber/whatsapp-kartvizit", label: "WhatsApp kartvizit" },
+      },
+      {
+        heading: "E-posta için örnek",
+        paragraphs: [
+          'Kurumsal muhataplarda, teklif ve belge göndereceğiniz durumlarda e-posta daha uygundur. Konu satırı mesajı açmadan neyle ilgili olduğunu anlatmalı: "Dünkü görüşmemiz: fiyat çalışması" ya da "Ambalaj Fuarı\'ndan: konuştuğumuz katalog".',
+          'Örnek metin: "Merhaba Selin Hanım, dün Ambalaj Fuarı\'nda standımızı ziyaret ettiğiniz için teşekkür ederim. Konuştuğumuz gibi geri dönüştürülebilir ambalaj serimizin kataloğunu ekte gönderiyorum; özellikle 12. sayfadaki ölçüler sizin ürünlerinize uygun görünüyor. Numune göndermemizi isterseniz adresinizi iletmeniz yeterli. İyi çalışmalar, Mehmet Yılmaz."',
+          "İmzanızda adınız, unvanınız, telefonunuz ve dijital kartvizit linkiniz bulunsun; karşınızdaki kişi sizi tek dokunuşla rehberine kaydedebilir.",
+        ],
+        link: {
+          href: "/rehber/e-posta-imzasi-nasil-eklenir",
+          label: "E-posta imzası nasıl eklenir?",
+        },
+      },
+      {
+        heading: "Sık yapılan hatalar",
+        paragraphs: [],
+        list: [
+          "Herkese aynı mesajı göndermek: ad dışında hiçbir kişisel ayrıntı yoksa mesaj toplu gönderim gibi okunur.",
+          "İlk mesajda uzun tanıtım ve fiyat listesi göndermek.",
+          "Birden fazla soru sormak ya da hiç soru sormamak; tek ve net bir sonraki adım cevaplamayı kolaylaştırır.",
+          "Kişinin izni olmadan onu bir WhatsApp grubuna ya da e-posta bültenine eklemek.",
+          "Yanıt gelmeyince her gün yeniden yazmak; bir hatırlatmadan sonra bırakmak daha profesyoneldir.",
+          "Söz verdiğiniz belgeyi ya da teklifi geciktirmek; ilk izlenimi en çok bu bozar.",
+        ],
+      },
+      {
+        heading: "Tanıştığınız kişileri unutmamak için",
+        paragraphs: [
+          "Takip mesajının en büyük düşmanı unutmaktır: cebe konan kâğıt kartvizitler çantada kalır, notlar kaybolur. Tanışır tanışmaz kişiyi kaydedin ve yanına kısa bir not düşün: nerede tanıştınız, ne konuştunuz, ne söz verdiniz.",
+          'Dijivizit panelinde aldığınız kâğıt kartvizitin fotoğrafını çektiğinizde ad, unvan, şirket ve telefon otomatik okunur. Sizin kartınızı okutan kişi de profilinizdeki "Bilgilerimi bırak" ile adını ve numarasını iletebilir. Bu kişiler Kişiler listenize düşer; her birine not ekleyip "1 hafta sonra ara" gibi bir takip hatırlatması kurabilirsiniz. Günü gelince hatırlatma sabah e-postanıza gelir, WhatsApp mesajı hazır yazılmış olur. Mesajı gönderen yine sizsiniz; Dijivizit kimseye sizin adınıza otomatik mesaj atmaz.',
+        ],
+        link: { href: "/dijital-kartvizit", label: "Dijital kartvizit nedir?" },
+      },
+      {
+        heading: "Kimler için önemli?",
+        paragraphs: [
+          "Satış temsilcileri, danışmanlar, sigorta acenteleri ve emlak danışmanları için iş çoğu zaman ilk görüşmeden değil, sonraki takipten çıkar. Fuara katılan firmalar ve serbest çalışanlar için de durum aynıdır: kartvizit kapıyı aralar, takip mesajı içeri girmenizi sağlar.",
+          "Kendi profilinizi hazırlamak için ücretsiz dijital kartvizit oluşturucuyu kullanabilir, satış ekipleri için hazırladığımız sayfaya göz atabilirsiniz.",
+        ],
+        link: {
+          href: "/dijital-kartvizit/satis-temsilcisi",
+          label: "Satış temsilcileri için dijital kartvizit",
+        },
+      },
+    ],
+    faq: [
+      {
+        q: "Tanıştıktan kaç gün sonra mesaj atılır?",
+        a: "En iyisi aynı gün ya da ertesi iş günüdür. Fuar ve kongre gibi kalabalık etkinliklerde etkinlik bittikten sonraki ilk iş günü uygundur.",
+      },
+      {
+        q: "Takip mesajı WhatsApp'tan mı e-postadan mı atılmalı?",
+        a: "Tanıştığınız kişi size hangi kanalı verdiyse onu kullanın. Samimi ve hızlı iletişim için WhatsApp, teklif, katalog ve kurumsal yazışma için e-posta daha uygundur.",
+      },
+      {
+        q: "Takip mesajına cevap gelmezse ne yapmalı?",
+        a: "Bir hafta kadar bekleyip kısa ve nazik bir hatırlatma gönderin. Ona da cevap gelmezse ısrar etmeyin; kişiyi notlarınızla birlikte listenizde tutun.",
+      },
+      {
+        q: "Dijivizit takip mesajını otomatik gönderir mi?",
+        a: "Hayır. Kurduğunuz hatırlatma günü gelince size e-postayla ulaşır ve WhatsApp mesajı hazır yazılmış olur; mesajı siz gönderirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "asansor-konusmasi",
+    label: "Asansör konuşması nedir?",
+    title: "Asansör Konuşması Nedir? 30 Saniyede Kendini Tanıtma",
+    description:
+      "Asansör konuşması (elevator pitch) nedir, nasıl hazırlanır? 30 saniyede kendini tanıtma kalıbı, meslek örnekleri, sık yapılan hatalar ve konuşmadan sonrası.",
+    image: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi.jpg",
+    imageAlt: "Toplantı masasında siyah NFC kartvizit karşıdaki kişiye uzatılıyor",
+    published: "2026-12-14",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          'Asansör konuşması (İngilizcesiyle elevator pitch), kendinizi ya da işinizi bir asansör yolculuğu kadar kısa sürede, yaklaşık 30 saniyede anlattığınız konuşmadır. Amacı her şeyi anlatmak değil, karşınızdakinin "Nasıl yani?" diye sormasını sağlamaktır. İyi bir asansör konuşması kim olduğunuzu, kime ne sorun çözdüğünüzü ve sizi farklı kılanı söyler, bir soruyla ya da kartvizit paylaşımıyla biter.',
+        ],
+      },
+      {
+        heading: "Nerede işe yarar?",
+        paragraphs: [
+          '"Ne iş yapıyorsunuz?" sorusunun geldiği her yerde: fuarda standınıza gelen ziyaretçiye, networking etkinliklerinde, iş görüşmelerinin başında, bir yatırımcı ya da müşteri adayıyla kısa bir karşılaşmada, hatta düğünde yanınıza oturan kişiye. Önceden hazırladığınızda bu soruya her seferinde dağınık ve uzun bir cevap vermekten kurtulursunuz.',
+        ],
+        link: { href: "/rehber/fuarda-kartvizit", label: "Fuarda networking rehberi" },
+      },
+      {
+        heading: "4 adımda asansör konuşması",
+        paragraphs: [
+          "Aşağıdaki kalıbı kendi işinize göre doldurun. Her adım bir, en fazla iki cümle olsun:",
+        ],
+        list: [
+          'Kimsiniz: adınız ve ne iş yaptığınız, unvanla değil işle anlatarak ("Mimarım" yerine "Küçük dükkânların iç mekânlarını tasarlıyorum").',
+          "Kime, hangi sorun için: hizmet verdiğiniz kişiler ve onların yaşadığı somut sorun.",
+          "Farkınız: sizi benzerlerinizden ayıran tek bir şey; uzun bir özellik listesi değil.",
+          'Kapanış: karşınızdakine yönelik bir soru ya da bir sonraki adım ("Siz bu konuda nasıl çalışıyorsunuz?", "Kartımı bırakayım, haftaya bir kahve içelim mi?").',
+        ],
+      },
+      {
+        heading: "Meslek örnekleri",
+        paragraphs: [
+          'Mali müşavir: "Ben Zeynep, mali müşavirim. Yeni şirket kuran girişimcilerin muhasebesini ve resmi işlemlerini üstleniyorum, böylece onlar işlerine odaklanıyor. Müşterilerimle her ay bir kez yüz yüze oturup rakamları sade bir dille konuşuyoruz. Siz şirketinizi yeni mi kurdunuz?"',
+          'Satış temsilcisi: "Ben Burak, endüstriyel ambalaj firmasında satıştan sorumluyum. Gıda üreticilerinin raf ömrünü uzatan ambalajlarla fire oranını azaltmalarına yardımcı oluyoruz. Siz hangi ürünleri üretiyorsunuz?"',
+          'Serbest yazılımcı: "Ben Deniz, serbest çalışan bir yazılımcıyım. Küçük işletmelerin randevu ve sipariş süreçlerini tek bir basit web uygulamasına taşıyorum. Telefon ve deftere göre çok daha az randevu kaçıyor. Siz randevuları nasıl takip ediyorsunuz?"',
+          'Öğrenci ya da iş arayan: "Ben Ece, endüstri mühendisliği son sınıftayım. Stajımda bir üretim hattında bekleme sürelerini azaltan bir proje yaptım; mezun olunca tedarik zinciri alanında çalışmak istiyorum. Sizin ekipte bu alanda nasıl projeler var?"',
+        ],
+        link: {
+          href: "/dijital-kartvizit/danisman-koc",
+          label: "Danışman ve koçlar için dijital kartvizit",
+        },
+      },
+      {
+        heading: "Sık yapılan hatalar",
+        paragraphs: [],
+        list: [
+          "Çok uzun konuşmak: bir dakikayı geçen konuşma, sohbet değil sunum olur.",
+          "Teknik terim ve kısaltmalarla doldurmak; karşınızdaki kişi sizin sektörünüzden olmayabilir.",
+          "Ezber gibi okumak: kalıbı bilin ama her seferinde karşınızdaki kişiye göre biraz değiştirin.",
+          'Yalnızca unvanınızı söylemek: "Danışmanım" kimseye ne yaptığınızı anlatmaz.',
+          "Kapanışsız bitirmek: soru ya da sonraki adım yoksa sohbet orada biter.",
+          "Karşınızdakini dinlememek; iyi bir asansör konuşması iki yönlü bir sohbeti başlatır.",
+        ],
+      },
+      {
+        heading: "Nasıl prova edilir?",
+        paragraphs: [
+          'Konuşmanızı yazın, sesli okuyun ve telefonla süre tutun. 30 saniyeyi geçiyorsa en zayıf cümleyi çıkarın. Ardından sizi tanımayan bir arkadaşınıza anlatın ve ona "Ben ne iş yapıyorum?" diye sorun; tek cümleyle doğru cevap veremiyorsa mesajı sadeleştirin.',
+          "Aynı konuşmanın iki sürümünü hazırlamak işinizi kolaylaştırır: 10 saniyelik kısa sürüm kalabalık ortamlar için, 30 saniyelik sürüm sohbet açıldığında kullanmak için.",
+        ],
+      },
+      {
+        heading: "Konuşmadan sonra: kartvizit ve takip",
+        paragraphs: [
+          "Asansör konuşması ilgiyi uyandırır, kartvizit bu ilginin kaybolmamasını sağlar. Konuşmanın sonunda bilgilerinizi bırakın: NFC kartvizit karşınızdakinin telefonuna dokundurulduğunda dijital profiliniz açılır, tek dokunuşla sizi rehberine kaydeder. Telefonunda NFC yoksa ya da kapalıysa profilinizin QR kodunu kendi telefon ekranınızdan okutur.",
+          "Profilinizdeki Hakkında bölümüne asansör konuşmanızın yazılı bir özetini koyabilirsiniz; sizi sonra hatırlamaya çalışan kişi ne yaptığınızı orada okur. Ertesi gün kısa bir takip mesajı gönderdiğinizde sohbet kaldığı yerden devam eder.",
+        ],
+        link: {
+          href: "/rehber/tanisma-sonrasi-takip-mesaji",
+          label: "Tanışma sonrası takip mesajı örnekleri",
+        },
+      },
+      {
+        heading: "Kartvizitiniz hazır mı?",
+        paragraphs: [
+          "Henüz bir dijital kartviziniz yoksa ücretsiz dijital kartvizit oluşturucuyla birkaç dakikada profil hazırlayabilir, QR kartvizit oluşturucuyla kâğıt kartınıza ya da sunumunuza ekleyeceğiniz QR kodu alabilirsiniz. Kartı dokundurarak paylaşmak isterseniz NFC kartvizit modellerine bakabilirsiniz.",
+        ],
+        link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
+      },
+    ],
+    faq: [
+      {
+        q: "Asansör konuşması kaç saniye olmalı?",
+        a: "Genellikle 30 saniye civarı önerilir. Kalabalık ortamlar için 10 saniyelik daha kısa bir sürüm hazırlamak da işe yarar.",
+      },
+      {
+        q: "Elevator pitch ne demek?",
+        a: "Elevator pitch, asansör konuşmasının İngilizcesidir: kendinizi, işinizi ya da fikrinizi bir asansör yolculuğu kadar kısa sürede anlatmak anlamına gelir.",
+      },
+      {
+        q: "İş görüşmesinde kendimi nasıl tanıtırım?",
+        a: "Aynı kalıbı kullanabilirsiniz: kim olduğunuz, ne yaptığınız ya da ne okuduğunuz, bunu somut bir örnekle gösteren tek bir başarı ve bu pozisyonda neden çalışmak istediğiniz. Bir dakikayı geçmemeye çalışın.",
+      },
+      {
+        q: "Asansör konuşmasını ezberlemeli miyim?",
+        a: "Ana mesajı ve sırayı bilin ama kelimesi kelimesine ezberlemeyin. Karşınızdaki kişiye ve ortama göre küçük değişiklikler yapmak konuşmayı daha doğal kılar.",
+      },
+    ],
+  },
 ];
