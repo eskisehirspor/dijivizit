@@ -18,6 +18,7 @@ export const routes = {
   contactNew: "/dashboard/contacts/new",
   contact: (contactId: string) => `/dashboard/contacts/${contactId}`,
   contactsExport: "/dashboard/contacts/export",
+  messageTemplates: "/dashboard/contacts/templates",
   admin: "/dashboard/admin",
   adminUser: (userId: string) => `/dashboard/admin/users/${userId}`,
   settings: "/settings",

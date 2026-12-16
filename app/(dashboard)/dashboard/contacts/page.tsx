@@ -1,12 +1,26 @@
-import { Camera, Download, Plus, Search } from "lucide-react";
+import { Camera, Download, LayoutList, Plus, Search, SquareKanban } from "lucide-react";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
+import { StageSelect } from "@/components/contacts/pipeline-controls";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { displayPhone, formatDay, istanbulToday } from "@/lib/contacts/format";
-import { listOwnContacts, listOwnTags } from "@/lib/dal/contacts";
+import {
+  formatMoney,
+  isStage,
+  OPEN_STAGES,
+  STAGES,
+  summarizePipeline,
+  type Stage,
+} from "@/lib/contacts/pipeline";
+import {
+  type ContactListItem,
+  listOwnContacts,
+  listOwnPipeline,
+  listOwnTags,
+} from "@/lib/dal/contacts";
 import { routes } from "@/lib/routes";
 import { cn } from "@/lib/utils";
 
@@ -18,24 +32,43 @@ export async function generateMetadata() {
 export default async function ContactsPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string; etiket?: string }>;
+  searchParams: Promise<{ q?: string; etiket?: string; asama?: string; gorunum?: string }>;
 }) {
-  const { q = "", etiket = "" } = await searchParams;
+  const { q = "", etiket = "", asama = "", gorunum = "" } = await searchParams;
   const query = q.slice(0, 60);
   const tag = etiket.slice(0, 30);
-  const [t, contacts, tags] = await Promise.all([
+  const stage = isStage(asama) ? asama : undefined;
+  const board = gorunum === "kanban";
+  const [t, contacts, tags, pipelineRows] = await Promise.all([
     getTranslations("contacts"),
-    listOwnContacts({ q: query, tag: tag || undefined }),
+    listOwnContacts({ q: query, tag: tag || undefined, stage: board ? undefined : stage }),
     listOwnTags(),
+    listOwnPipeline(),
   ]);
+  const summary = summarizePipeline(pipelineRows);
   const today = istanbulToday();
-  const tagHref = (value: string) => {
+  const href = (next: { etiket?: string; asama?: string; gorunum?: string }) => {
     const params = new URLSearchParams();
     if (query) params.set("q", query);
-    if (value) params.set("etiket", value);
-    const s = params.toString();
-    return s ? `${routes.contacts}?${s}` : routes.contacts;
+    const e = next.etiket ?? tag;
+    const a = next.asama ?? stage ?? "";
+    const g = next.gorunum ?? (board ? "kanban" : "");
+    if (e) params.set("etiket", e);
+    if (a && g !== "kanban") params.set("asama", a);
+    if (g) params.set("gorunum", g);
+    const str = params.toString();
+    return str ? `${routes.contacts}?${str}` : routes.contacts;
   };
+  const tagHref = (value: string) => href({ etiket: value });
+  const pct = (v: number | null) =>
+    v === null ? t("pipeline.none") : `%${Math.round(v * 100).toLocaleString("tr-TR")}`;
+  const chip = (active: boolean) =>
+    cn(
+      "rounded-full border px-3 py-1 text-xs transition-colors",
+      active
+        ? "border-foreground bg-foreground text-background"
+        : "border-border/60 text-muted-foreground hover:border-border hover:text-foreground",
+    );
 
   return (
     <div className="flex animate-rise flex-col gap-10">
@@ -64,9 +97,79 @@ export default async function ContactsPage({
         </div>
       </div>
 
+      {summary.total > 0 ? (
+        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border/60 bg-border/60 sm:grid-cols-4">
+          {[
+            { label: t("pipeline.open"), value: formatMoney(summary.openValue) },
+            { label: t("pipeline.won"), value: formatMoney(summary.wonValue) },
+            {
+              label: t("pipeline.winRate"),
+              value: pct(summary.winRate),
+              hint: t("pipeline.winRateHint"),
+            },
+            { label: t("pipeline.conversion"), value: pct(summary.conversionRate) },
+          ].map((item) => (
+            <div
+              key={item.label}
+              className="flex flex-col gap-1 bg-background px-4 py-3"
+              title={item.hint}
+            >
+              <dt className="text-xs text-muted-foreground">{item.label}</dt>
+              <dd className="text-lg font-semibold tracking-tight tabular-nums">{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : null}
+
       <div className="flex flex-col gap-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="inline-flex rounded-lg border border-border/60 p-0.5" role="group">
+            <Link
+              href={href({ gorunum: "" })}
+              aria-current={board ? undefined : "page"}
+              className={cn(
+                "inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-xs transition-colors",
+                board ? "text-muted-foreground hover:text-foreground" : "bg-muted font-medium",
+              )}
+            >
+              <LayoutList aria-hidden="true" className="size-3.5" />
+              {t("pipeline.list")}
+            </Link>
+            <Link
+              href={href({ gorunum: "kanban" })}
+              aria-current={board ? "page" : undefined}
+              className={cn(
+                "inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-xs transition-colors",
+                board ? "bg-muted font-medium" : "text-muted-foreground hover:text-foreground",
+              )}
+            >
+              <SquareKanban aria-hidden="true" className="size-3.5" />
+              {t("pipeline.board")}
+            </Link>
+          </div>
+          <Link
+            href={routes.messageTemplates}
+            className="text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground"
+          >
+            {t("whatsapp.manage")}
+          </Link>
+        </div>
+        {!board ? (
+          <div className="flex flex-wrap gap-2">
+            <Link href={href({ asama: "" })} className={chip(!stage)}>
+              {t("pipeline.allStages")}
+            </Link>
+            {STAGES.map((s) => (
+              <Link key={s} href={href({ asama: s })} className={chip(stage === s)}>
+                {t(`stages.${s}`)} · {summary.counts[s]}
+              </Link>
+            ))}
+          </div>
+        ) : null}
         <form action={routes.contacts} className="flex gap-2" role="search">
           {tag ? <input type="hidden" name="etiket" value={tag} /> : null}
+          {stage && !board ? <input type="hidden" name="asama" value={stage} /> : null}
+          {board ? <input type="hidden" name="gorunum" value="kanban" /> : null}
           <Input
             name="q"
             defaultValue={query}
@@ -82,16 +185,7 @@ export default async function ContactsPage({
         {tags.length > 0 ? (
           <div className="flex flex-wrap gap-2">
             {["", ...tags].map((value) => (
-              <Link
-                key={value || "all"}
-                href={tagHref(value)}
-                className={cn(
-                  "rounded-full border px-3 py-1 text-xs transition-colors",
-                  value === tag
-                    ? "border-foreground bg-foreground text-background"
-                    : "border-border/60 text-muted-foreground hover:border-border hover:text-foreground",
-                )}
-              >
+              <Link key={value || "all"} href={tagHref(value)} className={chip(value === tag)}>
                 {value ? `#${value}` : t("allTags")}
               </Link>
             ))}
@@ -101,8 +195,10 @@ export default async function ContactsPage({
 
       {contacts.length === 0 ? (
         <p className="rounded-lg border border-dashed border-border p-8 text-center text-sm text-pretty text-muted-foreground">
-          {query || tag ? t("emptySearch") : t("empty")}
+          {query || tag || stage ? t("emptySearch") : t("empty")}
         </p>
+      ) : board ? (
+        <Board contacts={contacts} today={today} t={t} />
       ) : (
         <section className="flex flex-col gap-3">
           <p className="text-xs text-muted-foreground">{t("count", { count: contacts.length })}</p>
@@ -120,6 +216,9 @@ export default async function ContactsPage({
                     <span className="min-w-0 flex-1">
                       <span className="flex items-center gap-2">
                         <span className="truncate text-sm font-medium">{c.full_name}</span>
+                        <Badge variant="outline" className="shrink-0">
+                          {t(`stages.${isStage(c.stage) ? c.stage : "new"}`)}
+                        </Badge>
                         {c.source === "card_form" ? (
                           <Badge variant="secondary" className="shrink-0">
                             {t("fromCard")}
@@ -130,6 +229,11 @@ export default async function ContactsPage({
                         {[sub, reach].filter(Boolean).join(" · ")}
                       </span>
                     </span>
+                    {c.deal_value !== null && Number(c.deal_value) > 0 ? (
+                      <span className="hidden shrink-0 text-xs text-muted-foreground tabular-nums sm:inline">
+                        {formatMoney(Number(c.deal_value))}
+                      </span>
+                    ) : null}
                     {c.nextFollowUp ? (
                       <span
                         className={cn(
@@ -147,6 +251,82 @@ export default async function ContactsPage({
           </ul>
         </section>
       )}
+    </div>
+  );
+}
+
+type T = Awaited<ReturnType<typeof getTranslations<"contacts">>>;
+
+/** Kanban: one column per stage, a stage picker on every card (works on touch screens too). */
+function Board({ contacts, today, t }: { contacts: ContactListItem[]; today: string; t: T }) {
+  const byStage = new Map<Stage, ContactListItem[]>(STAGES.map((s) => [s, []]));
+  for (const c of contacts) byStage.get(isStage(c.stage) ? c.stage : "new")!.push(c);
+
+  return (
+    <div className="-mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
+      <div className="grid auto-cols-[16rem] grid-flow-col gap-3">
+        {STAGES.map((s) => {
+          const items = byStage.get(s)!;
+          const value = items.reduce((sum, c) => sum + Number(c.deal_value ?? 0), 0);
+          return (
+            <section key={s} className="flex flex-col gap-2 rounded-lg bg-muted/40 p-2">
+              <header className="flex items-baseline justify-between gap-2 px-1.5 pt-1">
+                <h2 className="text-xs font-medium">
+                  {t(`stages.${s}`)} <span className="text-muted-foreground">{items.length}</span>
+                </h2>
+                {value > 0 && (OPEN_STAGES.includes(s) || s === "won") ? (
+                  <span className="text-xs text-muted-foreground tabular-nums">
+                    {formatMoney(value)}
+                  </span>
+                ) : null}
+              </header>
+              {items.length === 0 ? (
+                <p className="px-1.5 pb-2 text-xs text-muted-foreground">
+                  {t("pipeline.emptyColumn")}
+                </p>
+              ) : (
+                <ul className="flex flex-col gap-2">
+                  {items.map((c) => (
+                    <li
+                      key={c.id}
+                      className="flex flex-col gap-2 rounded-md border border-border/60 bg-background p-3"
+                    >
+                      <Link
+                        href={routes.contact(c.id)}
+                        className="flex flex-col gap-0.5 hover:underline"
+                      >
+                        <span className="truncate text-sm font-medium">{c.full_name}</span>
+                        {c.company ? (
+                          <span className="truncate text-xs text-muted-foreground">
+                            {c.company}
+                          </span>
+                        ) : null}
+                      </Link>
+                      <div className="flex items-center justify-between gap-2 text-xs text-muted-foreground">
+                        <span className="tabular-nums">
+                          {c.deal_value !== null && Number(c.deal_value) > 0
+                            ? formatMoney(Number(c.deal_value))
+                            : ""}
+                        </span>
+                        {c.nextFollowUp ? (
+                          <span
+                            className={
+                              c.nextFollowUp <= today ? "font-medium text-foreground" : undefined
+                            }
+                          >
+                            {t("next", { date: formatDay(c.nextFollowUp, today) })}
+                          </span>
+                        ) : null}
+                      </div>
+                      <StageSelect contactId={c.id} stage={s} compact />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          );
+        })}
+      </div>
     </div>
   );
 }

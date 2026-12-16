@@ -5,11 +5,17 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 
 import { type ActionResult, failure, success } from "@/lib/action-result";
+import { isStage, parseMoney } from "@/lib/contacts/pipeline";
 import { contactSchema, followUpSchema, noteSchema } from "@/lib/contacts/validation";
 import {
   addOwnFollowUp,
   addOwnNote,
   createOwnContact,
+  createOwnTemplate,
+  deleteOwnTemplate,
+  recordOwnOpened,
+  setOwnContactStage,
+  setOwnDealValue,
   deleteOwnContact,
   deleteOwnFollowUp,
   deleteOwnNote,
@@ -139,5 +145,78 @@ export async function deleteFollowUpAction(
   if (!ok) return failure("contacts.errors.saveFailed");
   revalidatePath(routes.contact(contactId));
   revalidatePath(routes.contacts);
+  return success();
+}
+
+export async function setStageAction(contactId: string, stage: string): Promise<ActionResult> {
+  if (!id.safeParse(contactId).success || !isStage(stage)) {
+    return failure("contacts.errors.saveFailed");
+  }
+  const ok = await setOwnContactStage(contactId, stage);
+  if (!ok) return failure("contacts.errors.saveFailed");
+  revalidatePath(routes.contact(contactId));
+  revalidatePath(routes.contacts);
+  return success();
+}
+
+export async function setDealValueAction(contactId: string, raw: string): Promise<ActionResult> {
+  if (!id.safeParse(contactId).success) return failure("contacts.errors.saveFailed");
+  const value = parseMoney(String(raw ?? ""));
+  if (value === "invalid") return failure("contacts.errors.money");
+  const ok = await setOwnDealValue(contactId, value);
+  if (!ok) return failure("contacts.errors.saveFailed");
+  revalidatePath(routes.contact(contactId));
+  revalidatePath(routes.contacts);
+  return success();
+}
+
+const openedSchema = z.object({
+  kind: z.enum(["whatsapp_opened", "phone_opened", "email_opened"]),
+  template: z.string().trim().max(60).optional(),
+});
+
+/** Records that the owner opened a WhatsApp/phone/email link. Best effort, never blocks the link. */
+export async function recordOpenedAction(
+  contactId: string,
+  kind: string,
+  template?: string,
+): Promise<ActionResult> {
+  const parsed = openedSchema.safeParse({ kind, template });
+  if (!id.safeParse(contactId).success || !parsed.success) {
+    return failure("contacts.errors.saveFailed");
+  }
+  const ok = await recordOwnOpened(
+    contactId,
+    parsed.data.kind,
+    parsed.data.template ? { template: parsed.data.template } : {},
+  );
+  if (!ok) return failure("contacts.errors.saveFailed");
+  revalidatePath(routes.contact(contactId));
+  return success();
+}
+
+const templateSchema = z.object({
+  name: z.string().trim().min(1, "contacts.errors.templateName").max(60, "contacts.errors.tooLong"),
+  body: z
+    .string()
+    .trim()
+    .min(1, "contacts.errors.templateBody")
+    .max(1000, "contacts.errors.tooLong"),
+});
+
+export async function createTemplateAction(name: string, body: string): Promise<ActionResult> {
+  const parsed = templateSchema.safeParse({ name, body });
+  if (!parsed.success) return failure(parsed.error.issues[0]?.message ?? "contacts.errors.form");
+  const ok = await createOwnTemplate(parsed.data);
+  if (!ok) return failure("contacts.errors.templateLimit");
+  revalidatePath(routes.messageTemplates);
+  return success();
+}
+
+export async function deleteTemplateAction(templateId: string): Promise<ActionResult> {
+  if (!id.safeParse(templateId).success) return failure("contacts.errors.saveFailed");
+  const ok = await deleteOwnTemplate(templateId);
+  if (!ok) return failure("contacts.errors.saveFailed");
+  revalidatePath(routes.messageTemplates);
   return success();
 }

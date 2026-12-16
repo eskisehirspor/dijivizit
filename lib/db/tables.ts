@@ -41,3 +41,6 @@ export type FollowUpRow = Tables<"follow_ups">;
 export type CardRow = Tables<"cards">;
 export type OrganizationRow = Tables<"organizations">;
 export type OrganizationInviteRow = Tables<"organization_invites">;
+
+export type ContactInteractionRow = Tables<"contact_interactions">;
+export type MessageTemplateRow = Tables<"message_templates">;

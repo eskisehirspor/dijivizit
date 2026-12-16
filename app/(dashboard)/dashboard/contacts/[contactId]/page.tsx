@@ -1,4 +1,3 @@
-import { Mail, MessageCircle, Phone } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
@@ -10,10 +9,18 @@ import {
   NotesPanel,
 } from "@/components/contacts/contact-activity";
 import { ContactForm } from "@/components/contacts/contact-form";
+import { ContactTimeline } from "@/components/contacts/contact-timeline";
+import {
+  DealValueForm,
+  StageSelect,
+  TrackedContactLink,
+  WhatsAppComposer,
+} from "@/components/contacts/pipeline-controls";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { displayPhone, followUpMessage, istanbulToday, whatsappHref } from "@/lib/contacts/format";
-import { getOwnContact } from "@/lib/dal/contacts";
+import { displayPhone, istanbulToday } from "@/lib/contacts/format";
+import { isStage } from "@/lib/contacts/pipeline";
+import { DEFAULT_TEMPLATES } from "@/lib/contacts/templates";
+import { getOwnContact, listOwnInteractions, listOwnTemplates } from "@/lib/dal/contacts";
 import { getOwnProfile } from "@/lib/dal/profile";
 import { clientEnv } from "@/lib/env/client";
 import { routes } from "@/lib/routes";
@@ -30,10 +37,12 @@ export default async function ContactPage({ params }: Props) {
   const { contactId } = await params;
   if (!z.uuid().safeParse(contactId).success) notFound();
 
-  const [t, contact, profile] = await Promise.all([
+  const [t, contact, profile, interactions, ownTemplates] = await Promise.all([
     getTranslations("contacts"),
     getOwnContact(contactId),
     getOwnProfile(),
+    listOwnInteractions(contactId),
+    listOwnTemplates(),
   ]);
   if (!contact) notFound();
 
@@ -41,14 +50,11 @@ export default async function ContactPage({ params }: Props) {
   const cardUrl = profile
     ? `${clientEnv.NEXT_PUBLIC_SITE_URL}${routes.publicCard(profile.public_id)}`
     : clientEnv.NEXT_PUBLIC_SITE_URL;
-  const wa = whatsappHref(
-    contact.phone,
-    followUpMessage({
-      contactName: contact.full_name,
-      ownerName: profile?.full_name ?? null,
-      cardUrl,
-    }),
-  );
+  const templates =
+    ownTemplates.length > 0
+      ? ownTemplates.map((tpl) => ({ key: tpl.id, name: tpl.name, body: tpl.body }))
+      : DEFAULT_TEMPLATES;
+  const stage = isStage(contact.stage) ? contact.stage : "new";
   const sub = [contact.title, contact.company].filter(Boolean).join(" · ");
 
   return (
@@ -85,32 +91,58 @@ export default async function ContactPage({ params }: Props) {
         </div>
 
         <div className="flex flex-wrap gap-2 pt-4">
-          {wa ? (
-            <Button asChild className="h-10">
-              <a href={wa} target="_blank" rel="noreferrer">
-                <MessageCircle aria-hidden="true" className="size-4" />
-                {t("actions.whatsapp")}
-              </a>
-            </Button>
-          ) : null}
           {contact.phone ? (
-            <Button asChild variant="outline" className="h-10">
-              <a href={`tel:${contact.phone}`}>
-                <Phone aria-hidden="true" className="size-4" />
-                {displayPhone(contact.phone)}
-              </a>
-            </Button>
+            <TrackedContactLink
+              contactId={contact.id}
+              kind="phone_opened"
+              href={`tel:${contact.phone}`}
+              label={displayPhone(contact.phone)}
+            />
           ) : null}
           {contact.email ? (
-            <Button asChild variant="outline" className="h-10">
-              <a href={`mailto:${contact.email}`}>
-                <Mail aria-hidden="true" className="size-4" />
-                {contact.email}
-              </a>
-            </Button>
+            <TrackedContactLink
+              contactId={contact.id}
+              kind="email_opened"
+              href={`mailto:${contact.email}`}
+              label={contact.email}
+            />
           ) : null}
         </div>
       </div>
+
+      <section className="grid gap-6 rounded-lg border border-border/60 p-6 sm:grid-cols-2">
+        <div className="flex flex-col gap-1.5">
+          <span className="text-xs text-muted-foreground">{t("pipeline.stage")}</span>
+          <StageSelect contactId={contact.id} stage={stage} />
+        </div>
+        <DealValueForm
+          contactId={contact.id}
+          value={contact.deal_value === null ? null : Number(contact.deal_value)}
+        />
+      </section>
+
+      <section className="flex flex-col gap-4 rounded-lg border border-border/60 p-6">
+        <div className="flex items-baseline justify-between gap-4">
+          <h2 className="text-sm font-medium">{t("whatsapp.title")}</h2>
+          <Link
+            href={routes.messageTemplates}
+            className="text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground"
+          >
+            {t("whatsapp.manage")}
+          </Link>
+        </div>
+        <WhatsAppComposer
+          contactId={contact.id}
+          phone={contact.phone}
+          templates={templates}
+          context={{
+            contactName: contact.full_name,
+            company: contact.company,
+            ownerName: profile?.full_name ?? null,
+            cardUrl,
+          }}
+        />
+      </section>
 
       {contact.message ? (
         <section className="flex flex-col gap-2 rounded-lg bg-muted/40 p-6">
@@ -121,6 +153,7 @@ export default async function ContactPage({ params }: Props) {
 
       <FollowUpsPanel contactId={contact.id} followUps={contact.followUps} today={today} />
       <NotesPanel contactId={contact.id} notes={contact.notes} />
+      <ContactTimeline items={interactions} />
 
       <details className="group rounded-lg border border-border/60 p-6">
         <summary className="cursor-pointer text-sm font-medium">{t("edit")}</summary>

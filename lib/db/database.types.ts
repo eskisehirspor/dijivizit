@@ -12,33 +12,137 @@ export type Database = {
   __InternalSupabase: {
     PostgrestVersion: "14.5"
   }
-  graphql_public: {
-    Tables: {
-      [_ in never]: never
-    }
-    Views: {
-      [_ in never]: never
-    }
-    Functions: {
-      graphql: {
-        Args: {
-          extensions?: Json
-          operationName?: string
-          query?: string
-          variables?: Json
-        }
-        Returns: Json
-      }
-    }
-    Enums: {
-      [_ in never]: never
-    }
-    CompositeTypes: {
-      [_ in never]: never
-    }
-  }
   public: {
     Tables: {
+      analytics_events: {
+        Row: {
+          card_id: string | null
+          city: string | null
+          country: string | null
+          created_at: string
+          device: string | null
+          event_type: string
+          id: string
+          ip_hash: string | null
+          profile_id: string
+          referrer: string | null
+          visitor_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          card_id?: string | null
+          city?: string | null
+          country?: string | null
+          created_at?: string
+          device?: string | null
+          event_type: string
+          id?: string
+          ip_hash?: string | null
+          profile_id: string
+          referrer?: string | null
+          visitor_id?: string | null
+        }
+        Update: {
+          card_id?: string | null
+          city?: string | null
+          country?: string | null
+          created_at?: string
+          device?: string | null
+          event_type?: string
+          id?: string
+          ip_hash?: string | null
+          profile_id?: string
+          referrer?: string | null
+          visitor_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "analytics_events_card_id_fkey"
+            columns: ["card_id"]
+            isOneToOne: false
+            referencedRelation: "cards"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "analytics_events_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      bank_accounts: {
+        Row: {
+          account_holder: string
+          bank_name: string
+          created_at: string
+          iban: string
+          id: string
+          is_visible: boolean
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          account_holder: string
+          bank_name: string
+          created_at?: string
+          iban: string
+          id?: string
+          is_visible?: boolean
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          account_holder?: string
+          bank_name?: string
+          created_at?: string
+          iban?: string
+          id?: string
+          is_visible?: boolean
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      billing_infos: {
+        Row: {
+          company_address: string
+          company_title: string
+          created_at: string
+          id: string
+          is_visible: boolean
+          tax_number: string
+          tax_office: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          company_address: string
+          company_title: string
+          created_at?: string
+          id?: string
+          is_visible?: boolean
+          tax_number: string
+          tax_office: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          company_address?: string
+          company_title?: string
+          created_at?: string
+          id?: string
+          is_visible?: boolean
+          tax_number?: string
+          tax_office?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       cards: {
         Row: {
           assigned_to: string | null
@@ -51,6 +155,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           created_at?: string
@@ -97,12 +202,286 @@ export type Database = {
           },
         ]
       }
+      contact_interactions: {
+        Row: {
+          contact_id: string
+          created_at: string
+          detail: NonNullable<Json>
+          id: string
+          kind: string
+          profile_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          contact_id: string
+          created_at?: string
+          detail?: NonNullable<Json>
+          id?: string
+          kind: string
+          profile_id: string
+        }
+        Update: {
+          contact_id?: string
+          created_at?: string
+          detail?: NonNullable<Json>
+          id?: string
+          kind?: string
+          profile_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "contact_interactions_contact_id_fkey"
+            columns: ["contact_id"]
+            isOneToOne: false
+            referencedRelation: "contacts"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "contact_interactions_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      contact_notes: {
+        Row: {
+          body: string
+          contact_id: string
+          created_at: string
+          id: string
+          profile_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          body: string
+          contact_id: string
+          created_at?: string
+          id?: string
+          profile_id: string
+        }
+        Update: {
+          body?: string
+          contact_id?: string
+          created_at?: string
+          id?: string
+          profile_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "contact_notes_contact_id_fkey"
+            columns: ["contact_id"]
+            isOneToOne: false
+            referencedRelation: "contacts"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "contact_notes_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      contacts: {
+        Row: {
+          card_id: string | null
+          company: string | null
+          consent_at: string | null
+          created_at: string
+          deal_value: number | null
+          email: string | null
+          full_name: string
+          id: string
+          last_interaction_at: string | null
+          message: string | null
+          met_where: string | null
+          org_id: string | null
+          phone: string | null
+          profile_id: string
+          source: string
+          stage: string
+          stage_changed_at: string | null
+          tags: string[]
+          title: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          card_id?: string | null
+          company?: string | null
+          consent_at?: string | null
+          created_at?: string
+          deal_value?: number | null
+          email?: string | null
+          full_name: string
+          id?: string
+          last_interaction_at?: string | null
+          message?: string | null
+          met_where?: string | null
+          org_id?: string | null
+          phone?: string | null
+          profile_id: string
+          source?: string
+          stage?: string
+          stage_changed_at?: string | null
+          tags?: string[]
+          title?: string | null
+          updated_at?: string
+        }
+        Update: {
+          card_id?: string | null
+          company?: string | null
+          consent_at?: string | null
+          created_at?: string
+          deal_value?: number | null
+          email?: string | null
+          full_name?: string
+          id?: string
+          last_interaction_at?: string | null
+          message?: string | null
+          met_where?: string | null
+          org_id?: string | null
+          phone?: string | null
+          profile_id?: string
+          source?: string
+          stage?: string
+          stage_changed_at?: string | null
+          tags?: string[]
+          title?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "contacts_card_id_fkey"
+            columns: ["card_id"]
+            isOneToOne: false
+            referencedRelation: "cards"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "contacts_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "contacts_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      documents: {
+        Row: {
+          created_at: string
+          description: string | null
+          display_order: number
+          file_name: string
+          file_size: number
+          id: string
+          is_visible: boolean
+          mime_type: string
+          storage_path: string
+          title: string
+          type: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          description?: string | null
+          display_order?: number
+          file_name: string
+          file_size: number
+          id?: string
+          is_visible?: boolean
+          mime_type: string
+          storage_path: string
+          title: string
+          type: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          description?: string | null
+          display_order?: number
+          file_name?: string
+          file_size?: number
+          id?: string
+          is_visible?: boolean
+          mime_type?: string
+          storage_path?: string
+          title?: string
+          type?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      follow_ups: {
+        Row: {
+          contact_id: string
+          created_at: string
+          done_at: string | null
+          due_on: string
+          id: string
+          note: string | null
+          profile_id: string
+          reminded_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          contact_id: string
+          created_at?: string
+          done_at?: string | null
+          due_on: string
+          id?: string
+          note?: string | null
+          profile_id: string
+          reminded_at?: string | null
+        }
+        Update: {
+          contact_id?: string
+          created_at?: string
+          done_at?: string | null
+          due_on?: string
+          id?: string
+          note?: string | null
+          profile_id?: string
+          reminded_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "follow_ups_contact_id_fkey"
+            columns: ["contact_id"]
+            isOneToOne: false
+            referencedRelation: "contacts"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "follow_ups_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       integration_tokens: {
         Row: {
           name: string
           refreshed_at: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           name: string
           refreshed_at?: string
@@ -112,6 +491,158 @@ export type Database = {
           name?: string
           refreshed_at?: string
           token?: string
+        }
+        Relationships: []
+      }
+      invitation_codes: {
+        Row: {
+          code_hash: string
+          created_at: string
+          created_by: string | null
+          email: string | null
+          expires_at: string | null
+          id: string
+          max_uses: number
+          revoked_at: string | null
+          use_count: number
+        }
+        ComputedFields: never
+        Insert: {
+          code_hash: string
+          created_at?: string
+          created_by?: string | null
+          email?: string | null
+          expires_at?: string | null
+          id?: string
+          max_uses?: number
+          revoked_at?: string | null
+          use_count?: number
+        }
+        Update: {
+          code_hash?: string
+          created_at?: string
+          created_by?: string | null
+          email?: string | null
+          expires_at?: string | null
+          id?: string
+          max_uses?: number
+          revoked_at?: string | null
+          use_count?: number
+        }
+        Relationships: []
+      }
+      invitation_redemptions: {
+        Row: {
+          code_id: string
+          redeemed_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          code_id: string
+          redeemed_at?: string
+          user_id: string
+        }
+        Update: {
+          code_id?: string
+          redeemed_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "invitation_redemptions_code_id_fkey"
+            columns: ["code_id"]
+            isOneToOne: false
+            referencedRelation: "invitation_codes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      message_templates: {
+        Row: {
+          body: string
+          created_at: string
+          id: string
+          name: string
+          profile_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          body: string
+          created_at?: string
+          id?: string
+          name: string
+          profile_id: string
+        }
+        Update: {
+          body?: string
+          created_at?: string
+          id?: string
+          name?: string
+          profile_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "message_templates_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      order_requests: {
+        Row: {
+          consent_at: string
+          created_at: string
+          email: string
+          finish: string
+          full_name: string
+          id: string
+          note: string | null
+          paid_at: string | null
+          paid_total: number | null
+          phone: string
+          quantity: number
+          review_requested_at: string | null
+          shopier_order_id: string | null
+          source: string
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          consent_at: string
+          created_at?: string
+          email: string
+          finish: string
+          full_name: string
+          id?: string
+          note?: string | null
+          paid_at?: string | null
+          paid_total?: number | null
+          phone: string
+          quantity: number
+          review_requested_at?: string | null
+          shopier_order_id?: string | null
+          source?: string
+          status?: string
+        }
+        Update: {
+          consent_at?: string
+          created_at?: string
+          email?: string
+          finish?: string
+          full_name?: string
+          id?: string
+          note?: string | null
+          paid_at?: string | null
+          paid_total?: number | null
+          phone?: string
+          quantity?: number
+          review_requested_at?: string | null
+          shopier_order_id?: string | null
+          source?: string
+          status?: string
         }
         Relationships: []
       }
@@ -127,6 +658,7 @@ export type Database = {
           revoked_at: string | null
           role: string
         }
+        ComputedFields: never
         Insert: {
           accepted_at?: string | null
           created_at?: string
@@ -173,6 +705,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           joined_at?: string
           org_id: string
@@ -210,6 +743,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -234,495 +768,6 @@ export type Database = {
           },
         ]
       }
-      contact_notes: {
-        Row: {
-          body: string
-          contact_id: string
-          created_at: string
-          id: string
-          profile_id: string
-        }
-        Insert: {
-          body: string
-          contact_id: string
-          created_at?: string
-          id?: string
-          profile_id: string
-        }
-        Update: {
-          body?: string
-          contact_id?: string
-          created_at?: string
-          id?: string
-          profile_id?: string
-        }
-        Relationships: [
-          {
-            foreignKeyName: "contact_notes_contact_id_fkey"
-            columns: ["contact_id"]
-            isOneToOne: false
-            referencedRelation: "contacts"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "contact_notes_profile_id_fkey"
-            columns: ["profile_id"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
-      contacts: {
-        Row: {
-          org_id: string | null
-          card_id: string | null
-          company: string | null
-          consent_at: string | null
-          created_at: string
-          email: string | null
-          full_name: string
-          id: string
-          message: string | null
-          met_where: string | null
-          phone: string | null
-          profile_id: string
-          source: string
-          tags: string[]
-          title: string | null
-          updated_at: string
-        }
-        Insert: {
-          org_id?: string | null
-          card_id?: string | null
-          company?: string | null
-          consent_at?: string | null
-          created_at?: string
-          email?: string | null
-          full_name: string
-          id?: string
-          message?: string | null
-          met_where?: string | null
-          phone?: string | null
-          profile_id: string
-          source?: string
-          tags?: string[]
-          title?: string | null
-          updated_at?: string
-        }
-        Update: {
-          org_id?: string | null
-          card_id?: string | null
-          company?: string | null
-          consent_at?: string | null
-          created_at?: string
-          email?: string | null
-          full_name?: string
-          id?: string
-          message?: string | null
-          met_where?: string | null
-          phone?: string | null
-          profile_id?: string
-          source?: string
-          tags?: string[]
-          title?: string | null
-          updated_at?: string
-        }
-        Relationships: [
-          {
-            foreignKeyName: "contacts_card_id_fkey"
-            columns: ["card_id"]
-            isOneToOne: false
-            referencedRelation: "cards"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "contacts_org_id_fkey"
-            columns: ["org_id"]
-            isOneToOne: false
-            referencedRelation: "organizations"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "contacts_profile_id_fkey"
-            columns: ["profile_id"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
-      follow_ups: {
-        Row: {
-          contact_id: string
-          created_at: string
-          done_at: string | null
-          due_on: string
-          id: string
-          note: string | null
-          profile_id: string
-          reminded_at: string | null
-        }
-        Insert: {
-          contact_id: string
-          created_at?: string
-          done_at?: string | null
-          due_on: string
-          id?: string
-          note?: string | null
-          profile_id: string
-          reminded_at?: string | null
-        }
-        Update: {
-          contact_id?: string
-          created_at?: string
-          done_at?: string | null
-          due_on?: string
-          id?: string
-          note?: string | null
-          profile_id?: string
-          reminded_at?: string | null
-        }
-        Relationships: [
-          {
-            foreignKeyName: "follow_ups_contact_id_fkey"
-            columns: ["contact_id"]
-            isOneToOne: false
-            referencedRelation: "contacts"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "follow_ups_profile_id_fkey"
-            columns: ["profile_id"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
-      site_events: {
-        Row: {
-          country: string | null
-          created_at: string
-          device: string | null
-          id: number
-          item: string | null
-          path: string
-          ref_host: string | null
-          session: string | null
-          type: string
-        }
-        Insert: {
-          country?: string | null
-          created_at?: string
-          device?: string | null
-          id?: never
-          item?: string | null
-          path: string
-          ref_host?: string | null
-          session?: string | null
-          type: string
-        }
-        Update: {
-          country?: string | null
-          created_at?: string
-          device?: string | null
-          id?: never
-          item?: string | null
-          path?: string
-          ref_host?: string | null
-          session?: string | null
-          type?: string
-        }
-        Relationships: []
-      }
-      order_requests: {
-        Row: {
-          consent_at: string
-          created_at: string
-          email: string
-          finish: string
-          full_name: string
-          id: string
-          note: string | null
-          paid_at: string | null
-          paid_total: number | null
-          phone: string
-          quantity: number
-          shopier_order_id: string | null
-          source: string
-          status: string
-        }
-        Insert: {
-          consent_at: string
-          created_at?: string
-          email: string
-          finish: string
-          full_name: string
-          id?: string
-          note?: string | null
-          paid_at?: string | null
-          paid_total?: number | null
-          phone: string
-          quantity: number
-          shopier_order_id?: string | null
-          source?: string
-          status?: string
-        }
-        Update: {
-          consent_at?: string
-          created_at?: string
-          email?: string
-          finish?: string
-          full_name?: string
-          id?: string
-          note?: string | null
-          paid_at?: string | null
-          paid_total?: number | null
-          phone?: string
-          quantity?: number
-          shopier_order_id?: string | null
-          source?: string
-          status?: string
-        }
-        Relationships: []
-      }
-      analytics_events: {
-        Row: {
-          card_id: string | null
-          city: string | null
-          country: string | null
-          created_at: string
-          device: string | null
-          event_type: string
-          id: string
-          ip_hash: string | null
-          profile_id: string
-          referrer: string | null
-          visitor_id: string | null
-        }
-        Insert: {
-          card_id?: string | null
-          city?: string | null
-          country?: string | null
-          created_at?: string
-          device?: string | null
-          event_type: string
-          id?: string
-          ip_hash?: string | null
-          profile_id: string
-          referrer?: string | null
-          visitor_id?: string | null
-        }
-        Update: {
-          card_id?: string | null
-          city?: string | null
-          country?: string | null
-          created_at?: string
-          device?: string | null
-          event_type?: string
-          id?: string
-          ip_hash?: string | null
-          profile_id?: string
-          referrer?: string | null
-          visitor_id?: string | null
-        }
-        Relationships: [
-          {
-            foreignKeyName: "analytics_events_card_id_fkey"
-            columns: ["card_id"]
-            isOneToOne: false
-            referencedRelation: "cards"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "analytics_events_profile_id_fkey"
-            columns: ["profile_id"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
-      bank_accounts: {
-        Row: {
-          is_visible: boolean
-          account_holder: string
-          bank_name: string
-          created_at: string
-          iban: string
-          id: string
-          updated_at: string
-          user_id: string
-        }
-        Insert: {
-          is_visible?: boolean
-          account_holder: string
-          bank_name: string
-          created_at?: string
-          iban: string
-          id?: string
-          updated_at?: string
-          user_id: string
-        }
-        Update: {
-          is_visible?: boolean
-          account_holder?: string
-          bank_name?: string
-          created_at?: string
-          iban?: string
-          id?: string
-          updated_at?: string
-          user_id?: string
-        }
-        Relationships: []
-      }
-      billing_infos: {
-        Row: {
-          is_visible: boolean
-          company_address: string
-          company_title: string
-          created_at: string
-          id: string
-          tax_number: string
-          tax_office: string
-          updated_at: string
-          user_id: string
-        }
-        Insert: {
-          is_visible?: boolean
-          company_address: string
-          company_title: string
-          created_at?: string
-          id?: string
-          tax_number: string
-          tax_office: string
-          updated_at?: string
-          user_id: string
-        }
-        Update: {
-          is_visible?: boolean
-          company_address?: string
-          company_title?: string
-          created_at?: string
-          id?: string
-          tax_number?: string
-          tax_office?: string
-          updated_at?: string
-          user_id?: string
-        }
-        Relationships: []
-      }
-      documents: {
-        Row: {
-          created_at: string
-          description: string | null
-          display_order: number
-          file_name: string
-          file_size: number
-          id: string
-          is_visible: boolean
-          mime_type: string
-          storage_path: string
-          title: string
-          type: string
-          updated_at: string
-          user_id: string
-        }
-        Insert: {
-          created_at?: string
-          description?: string | null
-          display_order?: number
-          file_name: string
-          file_size: number
-          id?: string
-          is_visible?: boolean
-          mime_type: string
-          storage_path: string
-          title: string
-          type: string
-          updated_at?: string
-          user_id: string
-        }
-        Update: {
-          created_at?: string
-          description?: string | null
-          display_order?: number
-          file_name?: string
-          file_size?: number
-          id?: string
-          is_visible?: boolean
-          mime_type?: string
-          storage_path?: string
-          title?: string
-          type?: string
-          updated_at?: string
-          user_id?: string
-        }
-        Relationships: []
-      }
-      invitation_codes: {
-        Row: {
-          code_hash: string
-          created_at: string
-          created_by: string | null
-          email: string | null
-          expires_at: string | null
-          id: string
-          max_uses: number
-          revoked_at: string | null
-          use_count: number
-        }
-        Insert: {
-          code_hash: string
-          created_at?: string
-          created_by?: string | null
-          email?: string | null
-          expires_at?: string | null
-          id?: string
-          max_uses?: number
-          revoked_at?: string | null
-          use_count?: number
-        }
-        Update: {
-          code_hash?: string
-          created_at?: string
-          created_by?: string | null
-          email?: string | null
-          expires_at?: string | null
-          id?: string
-          max_uses?: number
-          revoked_at?: string | null
-          use_count?: number
-        }
-        Relationships: []
-      }
-      invitation_redemptions: {
-        Row: {
-          code_id: string
-          redeemed_at: string
-          user_id: string
-        }
-        Insert: {
-          code_id: string
-          redeemed_at?: string
-          user_id: string
-        }
-        Update: {
-          code_id?: string
-          redeemed_at?: string
-          user_id?: string
-        }
-        Relationships: [
-          {
-            foreignKeyName: "invitation_redemptions_code_id_fkey"
-            columns: ["code_id"]
-            isOneToOne: false
-            referencedRelation: "invitation_codes"
-            referencedColumns: ["id"]
-          },
-        ]
-      }
       profile_links: {
         Row: {
           created_at: string
@@ -735,6 +780,7 @@ export type Database = {
           updated_at: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -781,6 +827,7 @@ export type Database = {
           updated_at: string
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -827,6 +874,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -874,6 +922,7 @@ export type Database = {
           updated_at: string
           vanity_slug: string | null
         }
+        ComputedFields: never
         Insert: {
           about?: string | null
           address?: string | null
@@ -912,13 +961,54 @@ export type Database = {
         }
         Relationships: []
       }
+      site_events: {
+        Row: {
+          country: string | null
+          created_at: string
+          device: string | null
+          id: number
+          item: string | null
+          path: string
+          ref_host: string | null
+          session: string | null
+          type: string
+        }
+        ComputedFields: never
+        Insert: {
+          country?: string | null
+          created_at?: string
+          device?: string | null
+          id?: never
+          item?: string | null
+          path: string
+          ref_host?: string | null
+          session?: string | null
+          type: string
+        }
+        Update: {
+          country?: string | null
+          created_at?: string
+          device?: string | null
+          id?: never
+          item?: string | null
+          path?: string
+          ref_host?: string | null
+          session?: string | null
+          type?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
+      accept_org_invite: { Args: { p_invite_id: string }; Returns: string }
+      admin_site_summary: { Args: { p_days: number }; Returns: Json }
+      email_has_account: { Args: { p_email: string }; Returns: boolean }
+      generate_public_id: { Args: { id_length?: number }; Returns: string }
       get_my_org_invites: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           id: string
@@ -927,8 +1017,6 @@ export type Database = {
           role: string
         }[]
       }
-      accept_org_invite: { Args: { p_invite_id: string }; Returns: string }
-      email_has_account: { Args: { p_email: string }; Returns: boolean }
       get_org_members: {
         Args: { p_org: string }
         Returns: {
@@ -942,20 +1030,14 @@ export type Database = {
           user_id: string
         }[]
       }
+      get_own_analytics_detail: { Args: { p_days?: number }; Returns: Json }
+      get_own_analytics_summary: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      get_public_card: { Args: { p_public_id: string }; Returns: Json }
       is_org_admin: { Args: { p_org: string }; Returns: boolean }
       is_org_member: { Args: { p_org: string }; Returns: boolean }
-      resolve_card: {
-        Args: { p_slug: string }
-        Returns: {
-          card_id: string
-          org_id: string
-          profile_id: string
-        }[]
-      }
-      generate_public_id: { Args: { id_length?: number }; Returns: string }
-      get_own_analytics_detail: { Args: { p_days?: number }; Returns: Json }
-      get_own_analytics_summary: { Args: never; Returns: Json }
-      get_public_card: { Args: { p_public_id: string }; Returns: Json }
       public_id_for_slug: { Args: { p_slug: string }; Returns: string }
       record_card_event: {
         Args: {
@@ -978,9 +1060,13 @@ export type Database = {
         }
         Returns: undefined
       }
-      admin_site_summary: {
-        Args: { p_days: number }
-        Returns: Json
+      resolve_card: {
+        Args: { p_slug: string }
+        Returns: {
+          card_id: string
+          org_id: string
+          profile_id: string
+        }[]
       }
       submit_card_contact: {
         Args: {
@@ -1011,12 +1097,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1040,11 +1126,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1065,11 +1151,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1090,11 +1176,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1107,11 +1193,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1121,10 +1207,8 @@ export type CompositeTypes<
     : never
 
 export const Constants = {
-  graphql_public: {
-    Enums: {},
-  },
   public: {
     Enums: {},
   },
 } as const
+

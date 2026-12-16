@@ -1,6 +1,13 @@
 import "server-only";
 
-import type { ContactNoteRow, ContactRow, FollowUpRow } from "@/lib/db/tables";
+import type {
+  ContactInteractionRow,
+  ContactNoteRow,
+  ContactRow,
+  FollowUpRow,
+  MessageTemplateRow,
+} from "@/lib/db/tables";
+import type { Stage } from "@/lib/contacts/pipeline";
 import type { ContactInput } from "@/lib/contacts/validation";
 import { createClient } from "@/lib/supabase/server";
 
@@ -8,7 +15,18 @@ import { requireUser } from "./auth";
 
 export type ContactListItem = Pick<
   ContactRow,
-  "id" | "full_name" | "company" | "title" | "phone" | "email" | "tags" | "source" | "created_at"
+  | "id"
+  | "full_name"
+  | "company"
+  | "title"
+  | "phone"
+  | "email"
+  | "tags"
+  | "source"
+  | "created_at"
+  | "stage"
+  | "deal_value"
+  | "last_interaction_at"
 > & { nextFollowUp: string | null };
 
 export type ContactDetail = ContactRow & {
@@ -16,7 +34,8 @@ export type ContactDetail = ContactRow & {
   followUps: Pick<FollowUpRow, "id" | "due_on" | "note" | "done_at">[];
 };
 
-const LIST_COLUMNS = "id, full_name, company, title, phone, email, tags, source, created_at";
+const LIST_COLUMNS =
+  "id, full_name, company, title, phone, email, tags, source, created_at, stage, deal_value, last_interaction_at";
 
 /** PostgREST `or` filters are comma separated; strip anything that could break the syntax. */
 function searchTerm(raw: string): string {
@@ -29,6 +48,7 @@ function searchTerm(raw: string): string {
 export async function listOwnContacts(filter: {
   q?: string;
   tag?: string;
+  stage?: Stage;
 }): Promise<ContactListItem[]> {
   const user = await requireUser();
   const supabase = await createClient();
@@ -47,6 +67,7 @@ export async function listOwnContacts(filter: {
     );
   }
   if (filter.tag) query = query.contains("tags", [filter.tag]);
+  if (filter.stage) query = query.eq("stage", filter.stage);
 
   const [{ data, error }, { data: due }] = await Promise.all([
     query,
@@ -229,6 +250,106 @@ export async function deleteOwnFollowUp(id: string): Promise<boolean> {
   const supabase = await createClient();
   const { error } = await supabase
     .from("follow_ups")
+    .delete()
+    .eq("id", id)
+    .eq("profile_id", user.id);
+  return !error;
+}
+
+/** Stage and value of every own contact, for the pipeline summary. */
+export async function listOwnPipeline(): Promise<{ stage: string; deal_value: number | null }[]> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("contacts")
+    .select("stage, deal_value")
+    .eq("profile_id", user.id)
+    .limit(5000);
+  return data ?? [];
+}
+
+export async function setOwnContactStage(id: string, stage: Stage): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("contacts")
+    .update({ stage })
+    .eq("id", id)
+    .eq("profile_id", user.id);
+  return !error;
+}
+
+export async function setOwnDealValue(id: string, value: number | null): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("contacts")
+    .update({ deal_value: value })
+    .eq("id", id)
+    .eq("profile_id", user.id);
+  return !error;
+}
+
+export type Interaction = Pick<ContactInteractionRow, "id" | "kind" | "detail" | "created_at">;
+
+export async function listOwnInteractions(contactId: string): Promise<Interaction[]> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("contact_interactions")
+    .select("id, kind, detail, created_at")
+    .eq("contact_id", contactId)
+    .eq("profile_id", user.id)
+    .order("created_at", { ascending: false })
+    .limit(200);
+  return data ?? [];
+}
+
+export type OpenedKind = "whatsapp_opened" | "phone_opened" | "email_opened";
+
+/** The owner opened a WhatsApp/phone/email link for this contact (not a delivery receipt). */
+export async function recordOwnOpened(
+  contactId: string,
+  kind: OpenedKind,
+  detail: { template?: string } = {},
+): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("contact_interactions")
+    .insert({ contact_id: contactId, profile_id: user.id, kind, detail });
+  if (error) console.error("recordOwnOpened failed:", error.message);
+  return !error;
+}
+
+export type MessageTemplate = Pick<MessageTemplateRow, "id" | "name" | "body">;
+
+export async function listOwnTemplates(): Promise<MessageTemplate[]> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("message_templates")
+    .select("id, name, body")
+    .eq("profile_id", user.id)
+    .order("created_at", { ascending: true });
+  return data ?? [];
+}
+
+export async function createOwnTemplate(input: { name: string; body: string }): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("message_templates")
+    .insert({ profile_id: user.id, name: input.name, body: input.body });
+  if (error) console.error("createOwnTemplate failed:", error.message);
+  return !error;
+}
+
+export async function deleteOwnTemplate(id: string): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("message_templates")
     .delete()
     .eq("id", id)
     .eq("profile_id", user.id);
