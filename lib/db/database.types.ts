@@ -143,12 +143,63 @@ export type Database = {
         }
         Relationships: []
       }
+      campaigns: {
+        Row: {
+          created_at: string
+          ends_on: string | null
+          id: string
+          location: string | null
+          name: string
+          org_id: string | null
+          owner_id: string | null
+          starts_on: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          ends_on?: string | null
+          id?: string
+          location?: string | null
+          name: string
+          org_id?: string | null
+          owner_id?: string | null
+          starts_on?: string | null
+        }
+        Update: {
+          created_at?: string
+          ends_on?: string | null
+          id?: string
+          location?: string | null
+          name?: string
+          org_id?: string | null
+          owner_id?: string | null
+          starts_on?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "campaigns_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "campaigns_owner_id_fkey"
+            columns: ["owner_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       cards: {
         Row: {
           assigned_to: string | null
+          campaign_id: string | null
           created_at: string
           id: string
           is_active: boolean
+          kind: string
           label: string | null
           org_id: string | null
           owner_id: string | null
@@ -158,9 +209,11 @@ export type Database = {
         ComputedFields: never
         Insert: {
           assigned_to?: string | null
+          campaign_id?: string | null
           created_at?: string
           id?: string
           is_active?: boolean
+          kind?: string
           label?: string | null
           org_id?: string | null
           owner_id?: string | null
@@ -169,9 +222,11 @@ export type Database = {
         }
         Update: {
           assigned_to?: string | null
+          campaign_id?: string | null
           created_at?: string
           id?: string
           is_active?: boolean
+          kind?: string
           label?: string | null
           org_id?: string | null
           owner_id?: string | null
@@ -184,6 +239,13 @@ export type Database = {
             columns: ["assigned_to"]
             isOneToOne: false
             referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "cards_campaign_id_fkey"
+            columns: ["campaign_id"]
+            isOneToOne: false
+            referencedRelation: "campaigns"
             referencedColumns: ["id"]
           },
           {

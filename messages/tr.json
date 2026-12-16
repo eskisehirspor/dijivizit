@@ -195,7 +195,9 @@
       "manageAppearance": "Görünüm ve özel link",
       "manageAppearanceDescription": "Renk teması, kapak görseli ve dijivizit.com/p/adınız bağlantısı.",
       "manageProducts": "Ürün ve hizmetler",
-      "manageProductsDescription": "Fotoğraf, fiyat ve bağlantıyla ürün veya hizmet ekleyin."
+      "manageProductsDescription": "Fotoğraf, fiyat ve bağlantıyla ürün veya hizmet ekleyin.",
+      "campaigns": "Kampanyalar",
+      "campaignsDescription": "Fuar, broşür, reklam: her biri için QR, kim nereden geldi görün."
     },
     "invites": {
       "nav": "Davet kodları",
@@ -1361,6 +1363,64 @@
     "errors": {
       "proRequired": "Bu özellik Pro planda. Pro'ya geçerek açabilirsiniz.",
       "contactLimit": "Ücretsiz plandaki 25 kişi sınırı doldu. Pro'ya geçin."
+    }
+  },
+  "campaigns": {
+    "title": "Kampanyalar",
+    "subtitle": "Fuar, etkinlik, broşür ya da reklam: her biri için ayrı QR kodu oluşturun, kim nereden geldi görün.",
+    "new": "Yeni kampanya",
+    "name": "Kampanya adı",
+    "namePlaceholder": "İstanbul Mobilya Fuarı 2027",
+    "location": "Yer (isteğe bağlı)",
+    "locationPlaceholder": "İstanbul, TÜYAP",
+    "startsOn": "Başlangıç",
+    "endsOn": "Bitiş",
+    "create": "Kampanyayı oluştur",
+    "empty": "Henüz kampanya yok. İlk fuarınız ya da broşürünüz için bir kampanya açın.",
+    "back": "Tüm kampanyalar",
+    "sourcesCount": "{count} kaynak",
+    "contactsCount": "{count} kişi",
+    "report": {
+      "title": "Sonuç",
+      "hint": "Rakamlar yalnızca bu kampanyanın QR kodları ve kartları üzerinden kaydedilenlerdir. NFC dokunuşu ile kartın arkasındaki QR aynı bağlantıyı açtığı için ayrı sayılamaz.",
+      "views": "Profil açılışı",
+      "visitors": "Tekil ziyaretçi",
+      "saves": "Rehbere kaydeden",
+      "contacts": "Bilgi bırakan / eklenen",
+      "qualified": "Nitelikli",
+      "meetings": "Görüşmeye geçen",
+      "won": "Kazanılan",
+      "wonValue": "Kazanılan tutar",
+      "captureRate": "Ziyaretçiden kişiye",
+      "none": "—"
+    },
+    "sources": {
+      "title": "Kaynaklar",
+      "hint": "Her kaynak ayrı bir bağlantı ve QR kodudur. Standa, broşüre, reklama farklı kod koyun; hangisinin işe yaradığını görün.",
+      "add": "Kaynak ekle",
+      "label": "Kaynak adı",
+      "labelPlaceholder": "Stand masası, Broşür, Instagram reklamı",
+      "kind": "Tür",
+      "kindQr": "QR kod",
+      "kindNfc": "NFC kart",
+      "attach": "Var olan kartımı bu kampanyaya bağla",
+      "attachButton": "Bağla",
+      "detach": "Kampanyadan çıkar",
+      "views": "{count} açılış",
+      "visitors": "{count} tekil",
+      "contacts": "{count} kişi",
+      "empty": "Henüz kaynak yok."
+    },
+    "delete": "Kampanyayı sil",
+    "deleteConfirm": "Kampanya silinsin mi? Kaynakları ve gelen kişiler silinmez, yalnızca gruplama kalkar.",
+    "errors": {
+      "name": "Kampanya adı 2-80 karakter olmalı.",
+      "location": "Yer çok uzun.",
+      "date": "Geçerli bir tarih seçin.",
+      "dates": "Bitiş başlangıçtan önce olamaz.",
+      "failed": "İşlem yapılamadı. Lütfen tekrar deneyin.",
+      "label": "Kaynağa 1-60 karakterlik bir ad verin.",
+      "sourceLimit": "Kaynak eklenemedi. Kart/QR sınırına ulaşmış olabilirsiniz (Pro: 50)."
     }
   }
 }

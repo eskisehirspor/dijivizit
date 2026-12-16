@@ -44,3 +44,4 @@ export type OrganizationInviteRow = Tables<"organization_invites">;
 
 export type ContactInteractionRow = Tables<"contact_interactions">;
 export type MessageTemplateRow = Tables<"message_templates">;
+export type CampaignRow = Tables<"campaigns">;

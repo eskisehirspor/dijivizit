@@ -51,7 +51,7 @@ function useRun() {
   return { run, isPending };
 }
 
-async function downloadQr(url: string, name: string) {
+export async function downloadQr(url: string, name: string) {
   const dataUrl = await QRCode.toDataURL(url, {
     errorCorrectionLevel: "H",
     margin: 2,

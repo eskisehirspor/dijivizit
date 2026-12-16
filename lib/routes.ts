@@ -11,6 +11,8 @@ export const routes = {
   cardPreview: "/dashboard/preview",
   invites: "/dashboard/invites",
   cards: "/dashboard/cards",
+  campaigns: "/dashboard/campaigns",
+  campaign: (campaignId: string) => `/dashboard/campaigns/${campaignId}`,
   appleWallet: (slug: string) => `/dashboard/wallet/${slug}`,
   team: "/dashboard/team",
   scanCard: "/dashboard/contacts/scan",

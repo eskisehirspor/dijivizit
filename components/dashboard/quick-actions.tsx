@@ -6,6 +6,7 @@ import {
   Eye,
   FileText,
   Link2,
+  Megaphone,
   Package,
   Palette,
   Pencil,
@@ -67,6 +68,13 @@ export async function QuickActions({
       description: t("contactsDescription"),
       icon: <Users aria-hidden="true" className="size-4" />,
       href: contactsHref,
+    },
+    {
+      key: "campaigns",
+      title: t("campaigns"),
+      description: t("campaignsDescription"),
+      icon: <Megaphone aria-hidden="true" className="size-4" />,
+      href: routes.campaigns,
     },
     {
       key: "cards",
