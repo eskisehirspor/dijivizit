@@ -3,6 +3,7 @@
 import { type ActionResult, failure, success } from "@/lib/action-result";
 import { parseScanResponse, SCAN_PROMPT, type ScannedCard } from "@/lib/contacts/scan";
 import { requireUser } from "@/lib/dal/auth";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { serverEnv } from "@/lib/env/server";
 import { allowRequest } from "@/lib/security/rate-limit";
 
@@ -14,6 +15,7 @@ const MAX_BASE64 = 950_000; // server actions accept ~1 MB; the client downsizes
 export async function scanCardAction(dataUrl: string): Promise<ActionResult<ScannedCard>> {
   const user = await requireUser();
   if (!serverEnv.ANTHROPIC_API_KEY) return failure("scan.errors.unavailable");
+  if (!(await getOwnPlan()).isPro) return failure("plan.errors.proRequired");
   if (!(await allowRequest("FORM_LIMITER", `scan:${user.id}`))) {
     return failure("scan.errors.rateLimited");
   }

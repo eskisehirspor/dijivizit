@@ -16,11 +16,13 @@ import {
   TrackedContactLink,
   WhatsAppComposer,
 } from "@/components/contacts/pipeline-controls";
+import { ProBadge } from "@/components/plan/plan-banner";
 import { Badge } from "@/components/ui/badge";
 import { displayPhone, istanbulToday } from "@/lib/contacts/format";
 import { isStage } from "@/lib/contacts/pipeline";
 import { DEFAULT_TEMPLATES } from "@/lib/contacts/templates";
 import { getOwnContact, listOwnInteractions, listOwnTemplates } from "@/lib/dal/contacts";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { getOwnProfile } from "@/lib/dal/profile";
 import { clientEnv } from "@/lib/env/client";
 import { routes } from "@/lib/routes";
@@ -37,12 +39,13 @@ export default async function ContactPage({ params }: Props) {
   const { contactId } = await params;
   if (!z.uuid().safeParse(contactId).success) notFound();
 
-  const [t, contact, profile, interactions, ownTemplates] = await Promise.all([
+  const [t, contact, profile, interactions, ownTemplates, plan] = await Promise.all([
     getTranslations("contacts"),
     getOwnContact(contactId),
     getOwnProfile(),
     listOwnInteractions(contactId),
     listOwnTemplates(),
+    getOwnPlan(),
   ]);
   if (!contact) notFound();
 
@@ -112,12 +115,16 @@ export default async function ContactPage({ params }: Props) {
 
       <section className="grid gap-6 rounded-lg border border-border/60 p-6 sm:grid-cols-2">
         <div className="flex flex-col gap-1.5">
-          <span className="text-xs text-muted-foreground">{t("pipeline.stage")}</span>
-          <StageSelect contactId={contact.id} stage={stage} />
+          <span className="flex items-center gap-2 text-xs text-muted-foreground">
+            {t("pipeline.stage")}
+            {plan.isPro ? null : <ProBadge />}
+          </span>
+          <StageSelect contactId={contact.id} stage={stage} locked={!plan.isPro} />
         </div>
         <DealValueForm
           contactId={contact.id}
           value={contact.deal_value === null ? null : Number(contact.deal_value)}
+          locked={!plan.isPro}
         />
       </section>
 

@@ -53,15 +53,15 @@
     },
     "register": {
       "title": "Dijivizit hesabı oluşturun",
-      "subtitle": "Dijital kartvizitinizi dakikalar içinde hazırlayın.",
-      "inviteHint": "Kayıt için geçerli bir davet kodu gerekir. Google ile yeni hesap yalnızca o Google e-postasına özel davet varsa açılır.",
-      "googleHint": "Google ile yeni hesap, davet kodunuz o Google e-postasına bağlıysa oluşur.",
+      "subtitle": "Ücretsiz dijital kartvizit profilinizi dakikalar içinde hazırlayın. Kart gerekmez.",
+      "inviteHint": "Kart ya da Pro satın aldıysanız e-postanızdaki davet kodunu yazın: hesabınız 1 yıl Pro olarak açılır. Kodunuz yoksa boş bırakın, ücretsiz başlarsınız.",
+      "googleHint": "Google ile de ücretsiz hesap açabilirsiniz. Satın alma e-postanız bu Google adresiyse hesabınız Pro olarak açılır.",
       "submit": "Hesap oluştur",
       "hasAccount": "Zaten hesabınız var mı?",
       "loginLink": "Giriş yapın",
       "checkEmailTitle": "E-postanızı kontrol edin",
       "checkEmailBody": "Hesabınızı doğrulamak için size bir bağlantı gönderdik.",
-      "noInvite": "Davet kodun yok mu? <link>merhaba@dijivizit.com</link> adresine yaz, sana bir kod gönderelim."
+      "noInvite": "Sorunuz mu var? <link>merhaba@dijivizit.com</link> adresine yazın."
     },
     "verify": {
       "title": "E-posta adresinizi doğrulamanız gerekiyor.",
@@ -89,7 +89,7 @@
       "confirmPassword": "Parolayı doğrula",
       "fullNamePlaceholder": "Görkem Sönmez",
       "emailPlaceholder": "ornek@sirket.com",
-      "invitationCode": "Davet kodu",
+      "invitationCode": "Davet kodu (varsa)",
       "invitationCodePlaceholder": "DIJI-XXXX-XXXX-XXXX",
       "showPassword": "Parolayı göster",
       "hidePassword": "Parolayı gizle"
@@ -1192,7 +1192,8 @@
       "emptyColumn": "Boş",
       "lastTouch": "Son temas: {date}",
       "movedTo": "Aşama: {stage}",
-      "valueSaved": "Tutar kaydedildi"
+      "valueSaved": "Tutar kaydedildi",
+      "locked": "Satış aşamaları Pro planda."
     },
     "timeline": {
       "title": "Geçmiş",
@@ -1345,6 +1346,21 @@
       "image": "Fotoğraf okunamadı. Başka bir fotoğraf deneyin.",
       "nothing": "Bu fotoğrafta kartvizit bilgisi bulunamadı. Daha yakından ve net çekmeyi deneyin.",
       "failed": "Kart şu an okunamadı. Lütfen tekrar deneyin."
+    }
+  },
+  "plan": {
+    "free": "Ücretsiz plan",
+    "pro": "Pro",
+    "proUntil": "Pro · {date} tarihine kadar",
+    "contacts": "{count} / {limit} kişi",
+    "upgrade": "Pro'ya geç",
+    "upgradeHint": "Pro: sınırsız kişi, satış aşamaları ve kanban, kendi mesaj şablonlarınız, AI kartvizit okuma. Yıllık 718,80 TL (aylık 59,90 TL). Satın alırken Dijivizit e-postanızı kullanın; hesabınız otomatik Pro olur.",
+    "proFeature": "Pro özelliği",
+    "freeBanner": "Ücretsiz plandasınız: {count} / {limit} kişi kullanıldı.",
+    "limitReached": "Ücretsiz plandaki 25 kişi doldu. Yeni kişi eklemek ve kartınızdan gelen bilgileri almaya devam etmek için Pro'ya geçin.",
+    "errors": {
+      "proRequired": "Bu özellik Pro planda. Pro'ya geçerek açabilirsiniz.",
+      "contactLimit": "Ücretsiz plandaki 25 kişi sınırı doldu. Pro'ya geçin."
     }
   }
 }

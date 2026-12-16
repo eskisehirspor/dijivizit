@@ -2,8 +2,10 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
 import { TemplatesManager } from "@/components/contacts/templates-manager";
+import { PlanBanner } from "@/components/plan/plan-banner";
 import { DEFAULT_TEMPLATES } from "@/lib/contacts/templates";
 import { listOwnTemplates } from "@/lib/dal/contacts";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { routes } from "@/lib/routes";
 
 export async function generateMetadata() {
@@ -12,10 +14,11 @@ export async function generateMetadata() {
 }
 
 export default async function TemplatesPage() {
-  const [t, tc, templates] = await Promise.all([
+  const [t, tc, templates, plan] = await Promise.all([
     getTranslations("contacts.templates"),
     getTranslations("contacts"),
     listOwnTemplates(),
+    getOwnPlan(),
   ]);
 
   return (
@@ -34,7 +37,8 @@ export default async function TemplatesPage() {
         <p className="text-xs text-pretty text-muted-foreground">{t("variables")}</p>
       </div>
 
-      <TemplatesManager templates={templates} />
+      <PlanBanner plan={plan} />
+      <TemplatesManager templates={templates} locked={!plan.isPro} />
 
       <section className="flex flex-col gap-3">
         <div className="flex flex-col gap-1">

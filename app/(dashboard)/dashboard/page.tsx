@@ -4,10 +4,12 @@ import { getTranslations } from "next-intl/server";
 import { CopyUrlButton } from "@/components/dashboard/copy-url-button";
 import { PublishToggle } from "@/components/dashboard/publish-toggle";
 import { QuickActions } from "@/components/dashboard/quick-actions";
+import { PlanBanner } from "@/components/plan/plan-banner";
 import { Badge } from "@/components/ui/badge";
 import { formatDay, istanbulToday } from "@/lib/contacts/format";
 import { getAuthenticatedUser } from "@/lib/dal/auth";
 import { listOwnDueFollowUps } from "@/lib/dal/contacts";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { viewerIsInviteOwner } from "@/lib/dal/invitations";
 import { getOwnAppearance } from "@/lib/dal/profile-appearance";
 import { getOwnProfile } from "@/lib/dal/profile";
@@ -21,11 +23,12 @@ export async function generateMetadata() {
 
 export default async function DashboardPage() {
   const today = istanbulToday();
-  const [t, profile, user, due] = await Promise.all([
+  const [t, profile, user, due, plan] = await Promise.all([
     getTranslations(),
     getOwnProfile(),
     getAuthenticatedUser(),
     listOwnDueFollowUps(today),
+    getOwnPlan(),
   ]);
 
   const vanity = profile ? (await getOwnAppearance())?.vanitySlug : null;
@@ -59,6 +62,8 @@ export default async function DashboardPage() {
           </p>
         ) : null}
       </div>
+
+      <PlanBanner plan={plan} />
 
       <section className="flex flex-col gap-6 rounded-lg border border-border/60 p-6">
         <div className="flex items-center justify-between gap-4">

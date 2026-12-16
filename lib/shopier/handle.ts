@@ -171,7 +171,14 @@ export async function handleShopierOrder(
   const resend = new Resend(serverEnv.RESEND_API_KEY);
 
   let registerUrl: string | null = null;
-  if (order.hasDigital && order.email) {
+  // Every paid order includes a year of Pro. An existing account is upgraded
+  // in place; a new buyer gets an invitation that opens the account as Pro.
+  let upgraded = false;
+  if (order.email) {
+    const { data } = await createAdminClient().rpc("grant_pro_by_email", { p_email: order.email });
+    upgraded = data === true;
+  }
+  if (!upgraded && order.email) {
     const code = await createInvite(order.email);
     if (code) {
       const url = new URL(routes.register, APP_ORIGIN);

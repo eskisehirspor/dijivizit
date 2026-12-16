@@ -41,10 +41,13 @@ export function StageSelect({
   contactId,
   stage,
   compact = false,
+  locked = false,
 }: {
   contactId: string;
   stage: Stage;
   compact?: boolean;
+  /** Free plan: shown but not changeable (the server refuses it too). */
+  locked?: boolean;
 }) {
   const t = useTranslations("contacts");
   const { run, isPending } = useAction();
@@ -55,7 +58,8 @@ export function StageSelect({
       aria-label={t("pipeline.moveTo")}
       className={cn(SELECT_CLASS, compact && "h-8 w-full text-xs")}
       value={value}
-      disabled={isPending}
+      disabled={isPending || locked}
+      title={locked ? t("pipeline.locked") : undefined}
       onChange={(event) => {
         const next = event.target.value as Stage;
         const prev = value;
@@ -79,7 +83,15 @@ export function StageSelect({
   );
 }
 
-export function DealValueForm({ contactId, value }: { contactId: string; value: number | null }) {
+export function DealValueForm({
+  contactId,
+  value,
+  locked = false,
+}: {
+  contactId: string;
+  value: number | null;
+  locked?: boolean;
+}) {
   const t = useTranslations("contacts.pipeline");
   const { run, isPending } = useAction();
   const [raw, setRaw] = useState(
@@ -111,8 +123,9 @@ export function DealValueForm({ contactId, value }: { contactId: string; value: 
           placeholder={t("valuePlaceholder")}
           className="h-9 w-36"
           maxLength={20}
+          disabled={locked}
         />
-        <Button type="submit" variant="outline" className="h-9" disabled={isPending}>
+        <Button type="submit" variant="outline" className="h-9" disabled={isPending || locked}>
           {t("saveValue")}
         </Button>
       </div>

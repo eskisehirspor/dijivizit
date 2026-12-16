@@ -22,7 +22,13 @@ import {
   setOwnFollowUpDone,
   updateOwnContact,
 } from "@/lib/dal/contacts";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { routes } from "@/lib/routes";
+
+async function proOnly(): Promise<ActionResult | null> {
+  const plan = await getOwnPlan();
+  return plan.isPro ? null : failure("plan.errors.proRequired");
+}
 
 const id = z.uuid();
 
@@ -53,6 +59,11 @@ export async function createContactAction(
 ): Promise<ActionResult> {
   const parsed = readContact(formData);
   if (!parsed.success) return failure("contacts.errors.form", fieldErrorsOf(parsed.error));
+
+  const plan = await getOwnPlan();
+  if (plan.contactLimit !== null && plan.contactCount >= plan.contactLimit) {
+    return failure("plan.errors.contactLimit");
+  }
 
   const newId = await createOwnContact(parsed.data);
   if (!newId) return failure("contacts.errors.saveFailed");
@@ -152,6 +163,8 @@ export async function setStageAction(contactId: string, stage: string): Promise<
   if (!id.safeParse(contactId).success || !isStage(stage)) {
     return failure("contacts.errors.saveFailed");
   }
+  const locked = await proOnly();
+  if (locked) return locked;
   const ok = await setOwnContactStage(contactId, stage);
   if (!ok) return failure("contacts.errors.saveFailed");
   revalidatePath(routes.contact(contactId));
@@ -163,6 +176,8 @@ export async function setDealValueAction(contactId: string, raw: string): Promis
   if (!id.safeParse(contactId).success) return failure("contacts.errors.saveFailed");
   const value = parseMoney(String(raw ?? ""));
   if (value === "invalid") return failure("contacts.errors.money");
+  const locked = await proOnly();
+  if (locked) return locked;
   const ok = await setOwnDealValue(contactId, value);
   if (!ok) return failure("contacts.errors.saveFailed");
   revalidatePath(routes.contact(contactId));
@@ -207,6 +222,8 @@ const templateSchema = z.object({
 export async function createTemplateAction(name: string, body: string): Promise<ActionResult> {
   const parsed = templateSchema.safeParse({ name, body });
   if (!parsed.success) return failure(parsed.error.issues[0]?.message ?? "contacts.errors.form");
+  const locked = await proOnly();
+  if (locked) return locked;
   const ok = await createOwnTemplate(parsed.data);
   if (!ok) return failure("contacts.errors.templateLimit");
   revalidatePath(routes.messageTemplates);

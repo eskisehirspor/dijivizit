@@ -90,13 +90,16 @@ export async function registerAction(
     return failure("auth.errors.unknown", fieldErrorsOf(parsed.error));
   }
 
-  const invitation = await lookupInvitationByCode(parsed.data.invitationCode);
-  const invitationDecision = evaluateEmailSignupInvitation(invitation, parsed.data.email);
+  // No code = free plan. A code that was typed must be valid (it unlocks Pro).
+  if (parsed.data.invitationCode) {
+    const invitation = await lookupInvitationByCode(parsed.data.invitationCode);
+    const invitationDecision = evaluateEmailSignupInvitation(invitation, parsed.data.email);
 
-  if (!invitationDecision.ok) {
-    return failure(`auth.invite.errors.${invitationDecision.reason}`, {
-      invitationCode: `auth.invite.errors.${invitationDecision.reason}`,
-    });
+    if (!invitationDecision.ok) {
+      return failure(`auth.invite.errors.${invitationDecision.reason}`, {
+        invitationCode: `auth.invite.errors.${invitationDecision.reason}`,
+      });
+    }
   }
 
   const supabase = await createClient();

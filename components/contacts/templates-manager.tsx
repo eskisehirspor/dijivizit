@@ -15,7 +15,13 @@ import type { ActionResult } from "@/lib/action-result";
 
 type Template = { id: string; name: string; body: string };
 
-export function TemplatesManager({ templates }: { templates: Template[] }) {
+export function TemplatesManager({
+  templates,
+  locked = false,
+}: {
+  templates: Template[];
+  locked?: boolean;
+}) {
   const t = useTranslations("contacts.templates");
   const tRoot = useTranslations();
   const router = useRouter();
@@ -62,7 +68,13 @@ export function TemplatesManager({ templates }: { templates: Template[] }) {
           ))}
         </ul>
       )}
+      {locked ? (
+        <p className="border-t border-border/60 pt-4 text-xs text-muted-foreground">
+          {tRoot("plan.errors.proRequired")}
+        </p>
+      ) : null}
       <form
+        hidden={locked}
         className="flex flex-col gap-3 border-t border-border/60 pt-4"
         onSubmit={(event) => {
           event.preventDefault();

@@ -915,6 +915,8 @@ export type Database = {
           id: string
           is_published: boolean
           locale: string
+          plan: string
+          pro_until: string | null
           public_id: string
           skills_section_title: string
           theme: string
@@ -934,6 +936,8 @@ export type Database = {
           id: string
           is_published?: boolean
           locale?: string
+          plan?: string
+          pro_until?: string | null
           public_id: string
           skills_section_title?: string
           theme?: string
@@ -952,6 +956,8 @@ export type Database = {
           id?: string
           is_published?: boolean
           locale?: string
+          plan?: string
+          pro_until?: string | null
           public_id?: string
           skills_section_title?: string
           theme?: string
@@ -1036,8 +1042,13 @@ export type Database = {
         Returns: Json
       }
       get_public_card: { Args: { p_public_id: string }; Returns: Json }
+      grant_pro_by_email: {
+        Args: { p_days?: number; p_email: string }
+        Returns: boolean
+      }
       is_org_admin: { Args: { p_org: string }; Returns: boolean }
       is_org_member: { Args: { p_org: string }; Returns: boolean }
+      is_pro: { Args: { p_profile: string }; Returns: boolean }
       public_id_for_slug: { Args: { p_slug: string }; Returns: string }
       record_card_event: {
         Args: {

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
 import { StageSelect } from "@/components/contacts/pipeline-controls";
+import { PlanBanner } from "@/components/plan/plan-banner";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -21,6 +22,7 @@ import {
   listOwnPipeline,
   listOwnTags,
 } from "@/lib/dal/contacts";
+import { getOwnPlan } from "@/lib/dal/plan";
 import { routes } from "@/lib/routes";
 import { cn } from "@/lib/utils";
 
@@ -39,11 +41,12 @@ export default async function ContactsPage({
   const tag = etiket.slice(0, 30);
   const stage = isStage(asama) ? asama : undefined;
   const board = gorunum === "kanban";
-  const [t, contacts, tags, pipelineRows] = await Promise.all([
+  const [t, contacts, tags, pipelineRows, plan] = await Promise.all([
     getTranslations("contacts"),
     listOwnContacts({ q: query, tag: tag || undefined, stage: board ? undefined : stage }),
     listOwnTags(),
     listOwnPipeline(),
+    getOwnPlan(),
   ]);
   const summary = summarizePipeline(pipelineRows);
   const today = istanbulToday();
@@ -96,6 +99,8 @@ export default async function ContactsPage({
           </Button>
         </div>
       </div>
+
+      <PlanBanner plan={plan} />
 
       {summary.total > 0 ? (
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border/60 bg-border/60 sm:grid-cols-4">
@@ -198,7 +203,7 @@ export default async function ContactsPage({
           {query || tag || stage ? t("emptySearch") : t("empty")}
         </p>
       ) : board ? (
-        <Board contacts={contacts} today={today} t={t} />
+        <Board contacts={contacts} today={today} t={t} locked={!plan.isPro} />
       ) : (
         <section className="flex flex-col gap-3">
           <p className="text-xs text-muted-foreground">{t("count", { count: contacts.length })}</p>
@@ -258,7 +263,17 @@ export default async function ContactsPage({
 type T = Awaited<ReturnType<typeof getTranslations<"contacts">>>;
 
 /** Kanban: one column per stage, a stage picker on every card (works on touch screens too). */
-function Board({ contacts, today, t }: { contacts: ContactListItem[]; today: string; t: T }) {
+function Board({
+  contacts,
+  today,
+  t,
+  locked,
+}: {
+  contacts: ContactListItem[];
+  today: string;
+  t: T;
+  locked: boolean;
+}) {
   const byStage = new Map<Stage, ContactListItem[]>(STAGES.map((s) => [s, []]));
   for (const c of contacts) byStage.get(isStage(c.stage) ? c.stage : "new")!.push(c);
 
@@ -318,7 +333,7 @@ function Board({ contacts, today, t }: { contacts: ContactListItem[]; today: str
                           </span>
                         ) : null}
                       </div>
-                      <StageSelect contactId={c.id} stage={s} compact />
+                      <StageSelect contactId={c.id} stage={s} compact locked={locked} />
                     </li>
                   ))}
                 </ul>

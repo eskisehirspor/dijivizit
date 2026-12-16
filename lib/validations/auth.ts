@@ -31,12 +31,14 @@ export const loginSchema = z.object({
   password: z.string().min(1, { error: "validation.password.required" }),
 });
 
+/** Optional since the free plan: empty means a free account, a code means Pro for a year. */
 export const invitationCodeSchema = z
-  .string({ error: "auth.invite.errors.required" })
+  .string()
   .trim()
-  .min(1, { error: "auth.invite.errors.required" })
   .max(32, { error: "auth.invite.errors.invalid" })
-  .transform((value) => value.toUpperCase());
+  .transform((value) => value.toUpperCase())
+  .optional()
+  .transform((value) => value ?? "");
 
 export const registerSchema = z.object({
   fullName: fullNameSchema,

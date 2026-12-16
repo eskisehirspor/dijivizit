@@ -54,7 +54,6 @@ export function RegisterForm({ invitationCode = "" }: { invitationCode?: string 
         autoCapitalize="characters"
         spellCheck={false}
         placeholder={t("auth.fields.invitationCodePlaceholder")}
-        required
         error={
           failed?.fieldErrors?.invitationCode ? t(failed.fieldErrors.invitationCode) : undefined
         }
