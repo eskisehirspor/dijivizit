@@ -81,19 +81,19 @@ export const TOOLS: Tool[] = [
   },
   {
     slug: "dijital-kartvizit-olustur",
-    term: "Dijital kartvizit oluştur",
-    title: "Dijital Kartvizit Oluştur: Online, Uygulamasız | Dijivizit",
+    term: "Ücretsiz dijital kartvizit oluştur",
+    title: "Ücretsiz Dijital Kartvizit Oluştur: Link + QR, Uygulamasız | Dijivizit",
     description:
-      "Dijital kartvizit oluştur: bilgilerini yaz, profilinin telefonda nasıl görüneceğini anında gör, QR kodunu ücretsiz indir. Link + QR dijital kartvizit aylık 59,90 TL.",
-    h1: "Dijital kartvizit oluştur",
-    lead: "Bilgilerini yaz, dijital kartvizitinin telefonda nasıl görüneceğini hemen gör. Rehbere kaydeden QR kodu ücretsiz indir; hazır olduğunda profilini link ve QR koduyla yayına al.",
+      "Ücretsiz dijital kartvizit oluştur: profilin, linkin ve QR kodun dakikalar içinde hazır. Kart gerekmez, uygulama gerekmez. NFC kart ve Pro özellikleri isteğe bağlı.",
+    h1: "Ücretsiz dijital kartvizit oluştur",
+    lead: "Bilgilerini yaz, dijital kartvizitinin telefonda nasıl göründüğünü hemen gör. Ücretsiz hesap aç; profilin, linkin ve QR kodun aynı anda hazır olsun. Kart ya da uygulama gerekmez.",
     sections: [
       {
         heading: "Üç adımda dijital kartvizit",
         list: [
           "Bilgilerini yaz: ad, unvan, şirket, telefon, e-posta ve web sitesi.",
           "Önizlemede profilinin nasıl göründüğüne bak; QR kodu okutup dene.",
-          "Yayına al: link ve QR kodun 2 saat içinde e-postanda olur.",
+          "Ücretsiz hesap aç: profilin, linkin ve QR kodun hemen hazır.",
         ],
       },
       {
@@ -110,7 +110,7 @@ export const TOOLS: Tool[] = [
       {
         heading: "Ne kadar?",
         paragraphs: [
-          "Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık 718,80 TL olarak peşin ödenir. Kart, kargo ya da kurulum ücreti yoktur. İstediğin zaman PVC, metal ya da ahşap NFC karta geçebilirsin; link ve QR kodun aynı kalır.",
+          "Ücretsiz plan süresizdir: profil, link, QR kod, temel istatistik ve 25 kişiye kadar kişi listesi. Pro yıllık 718,80 TL'dir (aylık 59,90 TL): sınırsız kişi, satış aşamaları, fuar kampanyaları, sesli not ve kendi WhatsApp şablonların. NFC kart alanlara 1 yıl Pro dahildir; link ve QR kodun hiç değişmez.",
         ],
       },
     ],
@@ -121,11 +121,11 @@ export const TOOLS: Tool[] = [
       },
       {
         q: "Ücretsiz dijital kartvizit var mı?",
-        a: "Bu sayfada rehbere kaydeden QR kodunu ücretsiz indirebilirsin. Güncellenebilen profil, link, analitik ve bilgi bırakma formu dijital kartvizitte aylık 59,90 TL'dir.",
+        a: "Evet. Ücretsiz planda güncellenebilen profil, paylaşım linki, QR kod, bilgi bırakma formu ve 25 kişilik kişi listesi süresiz ücretsizdir. Sınırsız kişi, satış aşamaları ve kampanyalar Pro'dadır.",
       },
       {
         q: "Dijital kartvizitim ne zaman hazır olur?",
-        a: "Siparişten sonra link ve QR kodun 2 saat içinde e-postana gönderilir.",
+        a: "Hemen. Ücretsiz hesap açıp bilgilerini doldurduğunda profilin, linkin ve QR kodun hazırdır.",
       },
       {
         q: "Profil linkim adımı içerir mi?",

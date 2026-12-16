@@ -1,5 +1,6 @@
 "use client";
 
+import { APP_ORIGIN } from "@/lib/hosts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
@@ -7,7 +8,7 @@ import { ArrowRight, Download, Globe, Mail, Phone } from "lucide-react";
 
 import { trackTool } from "@/lib/analytics";
 import { savePrefill } from "@/lib/marketing/prefill";
-import { PRICING, PROMISES, formatTry } from "@/lib/orders/finishes";
+import { PRICING, formatTry } from "@/lib/orders/finishes";
 import { buildVcard30 } from "@/lib/share/vcard";
 import { cn } from "@/lib/utils";
 
@@ -166,7 +167,7 @@ export function CardBuilder({ tool }: { tool: string }) {
       email: fields.email,
       note: details,
     });
-    router.push("/siparis?kaplama=digital#siparis-formu");
+    router.push(`${APP_ORIGIN}/register`);
   }
 
   const subtitle = [fields.title, fields.company].filter((v) => v.trim()).join(" · ");
@@ -303,20 +304,16 @@ export function CardBuilder({ tool }: { tool: string }) {
           </ul>
         </div>
         <div className="flex flex-col items-start gap-3 lg:items-end">
-          <p className="text-4xl font-semibold tracking-tight">
-            {formatTry(PRICING.profileMonthlyFee)}
-            <span className="text-lg font-normal text-white/60">/ay</span>
-          </p>
+          <p className="text-4xl font-semibold tracking-tight">Ücretsiz</p>
           <p className="text-sm text-white/60">
-            Yıllık {formatTry(PRICING.digitalYearlyFee)} · {PROMISES.digitalDeliveryHours} saatte
-            e-postanda
+            Kart gerekmez · Pro {formatTry(PRICING.profileMonthlyFee)}/ay, isteğe bağlı
           </p>
           <button
             type="button"
             onClick={offer}
             className="mt-2 inline-flex h-12 items-center gap-2 rounded-full bg-white px-7 text-base font-medium text-neutral-950 transition-colors hover:bg-white/90"
           >
-            Dijital kartvizitimi al
+            Ücretsiz hesap aç
             <ArrowRight className="size-4" aria-hidden="true" />
           </button>
         </div>

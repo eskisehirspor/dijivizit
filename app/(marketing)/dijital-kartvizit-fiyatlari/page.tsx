@@ -65,6 +65,10 @@ const EXAMPLES = [
 
 const FAQ = [
   {
+    q: "Ücretsiz dijital kartvizit var mı?",
+    a: `Evet. Ücretsiz planda profil, link, QR kod, bilgi bırakma formu ve 25 kişiye kadar kişi listesi süresiz ücretsizdir; kart gerekmez. Pro yıllık ${formatTry(PRICING.digitalYearlyFee)} (aylık ${fee}): sınırsız kişi, satış aşamaları, kampanya QR takibi ve AI sesli not. NFC kart alanlara 1 yıl Pro dahildir.`,
+  },
+  {
     q: "Dijital kartvizit fiyatları ne kadar?",
     a: `Mat siyah PVC NFC kartvizit ${formatTry(PVC.price)}, ahşap ${formatTry(WOOD.price)}, metal NFC kartvizit ${formatTry(METAL.price)}. Kart istemeyenler için kartsız dijital kartvizit aylık ${fee}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak ödenir. Fiyatlara KDV dahildir.`,
   },

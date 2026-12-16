@@ -4,7 +4,7 @@
  * line, so all three always agree. Bump when landing, product or price copy
  * changes.
  */
-export const CONTENT_UPDATED = "2026-11-30";
+export const CONTENT_UPDATED = "2026-12-17";
 
 /** "13 Kasım 2026" */
 export function formatContentUpdated(iso: string = CONTENT_UPDATED): string {

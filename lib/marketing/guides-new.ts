@@ -88,9 +88,9 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "ucretsiz-dijital-kartvizit",
     label: "Ücretsiz dijital kartvizit",
-    title: "Ücretsiz Dijital Kartvizit: Ne Alırsınız, Sınırı Ne?",
+    title: "Ücretsiz Dijital Kartvizit (2026): Süresiz Ücretsiz Plan ve Sınırları",
     description:
-      "Ücretsiz dijital kartvizit mümkün mü? Ücretsiz QR kartvizitin size neler verdiği, sınırları ve ücretli dijital kartvizitin ne zaman gerçekten değdiği.",
+      "Ücretsiz dijital kartvizit: Dijivizit'te profil, link, QR kod ve 25 kişilik kişi listesi süresiz ücretsiz. Neler dahil, sınırı ne, Pro ne zaman değer?",
     image: "/dijital-kartvizit-olustur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-03",
@@ -98,8 +98,8 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "Evet, ücretsiz bir dijital kartvizitle başlayabilirsiniz. Bilgilerinizi bir QR koda yazdırıp kâğıt kartvizitinize, sunumunuza ya da e-posta imzanıza eklemek hiçbir ücret gerektirmez. Okutan kişi sizi doğrudan rehberine kaydeder.",
-          "Ücretsiz seçeneğin sınırı, bilgilerin kodun içine sabitlenmesidir. Güncellenebilen bir profil, paylaşılabilir bir bağlantı, kimlerin açtığını gösteren analitik ve size geri dönüş sağlayan bir form istiyorsanız ücretli bir dijital kartvizite ihtiyaç duyarsınız.",
+          "Evet. Dijivizit'te ücretsiz plan süresizdir: güncellenebilen profil, paylaşım linki, QR kod, temel istatistik, ziyaretçinin bilgi bırakma formu ve 25 kişiye kadar kişi listesi. Kart ya da uygulama gerekmez; kayıt olduğunuz anda profiliniz hazırdır.",
+          "Pro (yıllık 718,80 TL) sınırsız kişi, satış aşamaları ve kanban, fuar/kampanya QR takibi, AI sesli not ve kendi WhatsApp şablonlarınızı açar. NFC kart alanlara 1 yıl Pro dahildir.",
         ],
         link: { href: "/dijital-kartvizit", label: "Dijital kartvizit" },
       },
