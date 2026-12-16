@@ -76,7 +76,7 @@ const CAPTIONS: SequenceCaption[] = [
     kicker: "Dijital kartvizit · NFC kartvizit",
     title: "Tanıştığın her kişi, bir iş fırsatı.",
     heading: "h1",
-    body: "Kartın bir dokunuşla profilini açar. Dijivizit gerisini yönetir: kim bilgisini bıraktı, kimi ne zaman arayacaksın, hangi fuar müşteri getirdi.",
+    body: "Kartın bir dokunuşla profilini açar. Gerisini Dijivizit takip eder.",
     place: "hero",
     actions: [
       { label: "Ücretsiz başla", href: `${APP_ORIGIN}/register`, primary: true },
