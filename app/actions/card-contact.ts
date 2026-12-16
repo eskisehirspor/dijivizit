@@ -4,7 +4,11 @@ import { Resend } from "resend";
 
 import { resolvePublicSlug } from "@/lib/dal/resolve-card";
 import { cardContactSchema } from "@/lib/contacts/validation";
-import { buildNewContactEmail, CONTACT_EMAIL_FROM } from "@/lib/email/contact";
+import {
+  buildNewContactEmail,
+  buildVisitorReceiptEmail,
+  CONTACT_EMAIL_FROM,
+} from "@/lib/email/contact";
 import { serverEnv } from "@/lib/env/server";
 import { APP_ORIGIN, MARKETING_ORIGIN } from "@/lib/hosts";
 import { routes } from "@/lib/routes";
@@ -79,7 +83,7 @@ export async function submitCardContactAction(
       const { data: profile } = resolved
         ? await admin
             .from("profiles")
-            .select("id, full_name")
+            .select("id, full_name, title")
             .eq("id", resolved.profileId)
             .maybeSingle()
         : { data: null };
@@ -98,6 +102,27 @@ export async function submitCardContactAction(
           subject: mail.subject,
           html: mail.html,
           text: mail.text,
+        });
+      }
+      // A receipt to the visitor with the owner's card (Popl-style follow-up).
+      // Replies go to the owner, so the conversation continues between them.
+      if (c.email && profile?.full_name) {
+        const slug = String(publicId).slice(0, 64);
+        const receipt = buildVisitorReceiptEmail({
+          visitorFirstName: c.fullName.trim().split(/\s+/)[0] ?? c.fullName,
+          ownerName: profile.full_name,
+          ownerTitle: profile.title ?? null,
+          cardUrl: `${MARKETING_ORIGIN}${routes.publicCard(slug)}`,
+          vcardUrl: `${MARKETING_ORIGIN}${routes.publicVcard(slug)}`,
+          assetOrigin: MARKETING_ORIGIN,
+        });
+        await new Resend(serverEnv.RESEND_API_KEY).emails.send({
+          from: CONTACT_EMAIL_FROM,
+          to: c.email,
+          ...(owner?.email ? { replyTo: owner.email } : {}),
+          subject: receipt.subject,
+          html: receipt.html,
+          text: receipt.text,
         });
       }
     }

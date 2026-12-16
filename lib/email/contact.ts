@@ -64,3 +64,41 @@ export function buildNewContactEmail(input: {
   ].join("\n");
   return { subject, html, text };
 }
+
+/**
+ * Sent once to a visitor who left an email on a card: a receipt that their
+ * details reached the owner, with the owner's card and contact file. It is the
+ * reply they asked for, not marketing; it carries nothing else.
+ */
+export function buildVisitorReceiptEmail(input: {
+  visitorFirstName: string;
+  ownerName: string;
+  ownerTitle: string | null;
+  cardUrl: string;
+  vcardUrl: string;
+  assetOrigin: string;
+}): Built {
+  const owner = escapeHtml(input.ownerName);
+  const subject = `${input.ownerName} ile bilgileriniz paylaşıldı`;
+  const html = layout({
+    title: escapeHtml(subject),
+    preheader: escapeHtml(
+      `${input.ownerName} bilgilerinizi aldı; kartvizitini rehberinize kaydedebilirsiniz.`,
+    ),
+    logoUrl: escapeHtml(`${input.assetOrigin}/email/logomark.png`),
+    body: `<h1 style="margin:0 0 6px 0;font-family:${FONT};font-size:22px;font-weight:600;letter-spacing:-0.02em;color:${COLORS.foreground};">Merhaba ${escapeHtml(input.visitorFirstName)},</h1>
+      <p style="margin:0 0 24px 0;font-family:${FONT};font-size:15px;line-height:1.6;color:${COLORS.muted};">Bilgileriniz ${owner}${input.ownerTitle ? ` (${escapeHtml(input.ownerTitle)})` : ""} ile paylaşıldı. Size kendisi dönüş yapacak. Onun iletişim bilgilerini de rehberinize kaydedebilirsiniz.</p>
+      <p style="margin:0 0 12px 0;">${button(input.vcardUrl, "Rehbere kaydet")}</p>
+      <p style="margin:0;font-family:${FONT};font-size:14px;"><a href="${escapeHtml(input.cardUrl)}" style="color:${COLORS.foreground};">${owner} dijital kartvizitini aç</a></p>
+      <p style="margin:28px 0 0 0;font-family:${FONT};font-size:12px;line-height:1.6;color:${COLORS.muted};">Bu e-postayı, ${owner} kartında bilgilerinizi bıraktığınız için aldınız. Size başka e-posta gönderilmez. Bilgilerinizin silinmesini isterseniz bu e-postayı yanıtlayın.</p>`,
+  });
+  const text = [
+    `Merhaba ${input.visitorFirstName},`,
+    `Bilgileriniz ${input.ownerName} ile paylaşıldı. Size kendisi dönüş yapacak.`,
+    `Rehbere kaydet: ${input.vcardUrl}`,
+    `Dijital kartvizit: ${input.cardUrl}`,
+    "",
+    "Bu e-postayı kartta bilgilerinizi bıraktığınız için aldınız. Size başka e-posta gönderilmez.",
+  ].join("\n");
+  return { subject, html, text };
+}
