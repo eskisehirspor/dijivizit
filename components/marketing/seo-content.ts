@@ -27,7 +27,7 @@ const priceOf = (material: Finish["material"]) =>
 /** Column headers for the homepage comparison table. */
 export const COMPARISON_COLUMNS = [
   "Kâğıt kartvizit",
-  "Kartsız dijital kartvizit (link + QR)",
+  "Dijivizit dijital kartvizit (link + QR)",
   "Dijivizit NFC kartvizit",
 ] as const;
 
@@ -36,8 +36,8 @@ export const COMPARISON: readonly (readonly [string, string, string, string])[] 
   [
     "İlk maliyet",
     "Baskı başına ödenir; her değişiklikte yeniden basılır.",
-    `${formatTry(priceOf("digital"))}/ay; yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin ödenir. Kart ve kargo ücreti yok.`,
-    `PVC ${formatTry(priceOf("pvc"))}, ahşap ${formatTry(priceOf("wood"))}, metal ${formatTry(priceOf("metal"))}; tek seferlik. Profil ilk ${PRICING.profileFreeYears === 1 ? "" : `${PRICING.profileFreeYears} `}yıl ücretsiz, sonra ${formatTry(PRICING.profileMonthlyFee)}/ay.`,
+    `Ücretsiz plan: profil, link, QR ve 25 kişi. Pro ${formatTry(PRICING.digitalYearlyFee)}/yıl (aylık ${formatTry(priceOf("digital"))}). Kart ve kargo ücreti yok.`,
+    `PVC ${formatTry(priceOf("pvc"))}, ahşap ${formatTry(priceOf("wood"))}, metal ${formatTry(priceOf("metal"))}; tek seferlik, 1 yıl Pro dahil. Sonra ücretsiz planda devam ya da Pro ${formatTry(PRICING.profileMonthlyFee)}/ay.`,
   ],
   [
     "Bilgi değişince",
@@ -93,7 +93,7 @@ export const FAQ = [
   },
   {
     q: "Dijital kartvizit ücretsiz mi?",
-    a: "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir; KDV ve kargo dahildir.",
+    a: "Evet. Dijivizit'te ücretsiz plan süresizdir: profil, link, QR kod, bilgi bırakma formu ve 25 kişiye kadar kişi listesi. Sınırsız kişi, satış aşamaları, kampanyalar ve AI sesli not Pro'dadır (yıllık 718,80 TL). NFC kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir ve 1 yıl Pro dahildir.",
   },
   {
     q: "Dijivizit güvenilir mi?",
@@ -105,7 +105,7 @@ export const FAQ = [
   },
   {
     q: "Kart olmadan dijital kartvizit alabilir miyim?",
-    a: "Evet. Kartsız dijital kartvizitte profil linkini ve QR kodunu alırsın; aylık 59,90 TL'dir ve yıllık 718,80 TL olarak peşin ödenir. Link ve QR kodun 2 saat içinde e-postanda olur. İstediğin zaman NFC karta geçebilirsin, link ve QR aynı kalır.",
+    a: "Evet. Ücretsiz hesap açtığında profil linkin ve QR kodun hemen hazırdır. Pro'ya (yıllık 718,80 TL) ya da NFC karta istediğin zaman geçebilirsin; link ve QR aynı kalır.",
   },
   {
     q: "NFC kartvizit nedir?",
@@ -177,7 +177,7 @@ export const GUIDE_BLOCKS = [
   },
   {
     title: "Fiyatlar neye göre değişir?",
-    body: "Fark kartın malzemesindedir: mat siyah PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL. Profil ilk yıl ücretsiz, sonra aylık 59,90 TL; içinde analitik, kişi listesi, hatırlatmalar ve sınırsız güncelleme var.",
+    body: "Fark kartın malzemesindedir: mat siyah PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL. Her karta 1 yıl Pro dahil; sonra ücretsiz planda devam edebilir ya da Pro'yu (aylık 59,90 TL) sürdürebilirsin.",
     href: "/dijital-kartvizit-fiyatlari",
   },
   {

@@ -1,10 +1,10 @@
 import {
   BellRing,
-  ChartColumn,
-  LockKeyhole,
+  KanbanSquare,
+  Mic,
   PackageCheck,
+  QrCode,
   RefreshCw,
-  ScanLine,
   Smartphone,
   Truck,
   UserPlus,
@@ -17,34 +17,34 @@ import { cn } from "@/lib/utils";
 /** What Dijivizit does that the usual NFC card services do not, all live in the panel. */
 const FEATURES = [
   {
-    icon: ScanLine,
-    title: "Kartvizit tarama",
-    body: "Size verilen kâğıt kartvizitin fotoğrafını çekin; yapay zekâ ad, unvan, şirket ve telefonu kendisi doldursun.",
+    icon: KanbanSquare,
+    title: "Satış hattı",
+    body: "Tanıştığınız her kişi bir aşamada: yeni, görüşme, teklif, kazanıldı. Kanban ya da liste, beklenen tutarla.",
+  },
+  {
+    icon: Mic,
+    title: "AI sesli not",
+    body: "Görüşmeden sonra konuşarak anlatın; not, etiket, hatırlatma ve WhatsApp mesajı hazırlanır, siz onaylarsınız.",
+  },
+  {
+    icon: QrCode,
+    title: "Fuar ve kampanya takibi",
+    body: "Her stand, broşür ve reklama ayrı QR. Hangisinin kişi ve satış getirdiğini rakamla görün.",
   },
   {
     icon: UserPlus,
     title: "Karşılıklı tanışma",
-    body: 'Kartınızı okutan kişi "Bilgilerimi bırak" ile adını ve numarasını anında size iletir.',
-  },
-  {
-    icon: ChartColumn,
-    title: "Şehir şehir analitik",
-    body: "Profiliniz kaç kez açıldı, hangi şehirlerden, hangi cihazlardan ve nereden gelindi; hepsi grafiklerle panelde.",
+    body: 'Kartınızı okutan kişi "Bilgilerimi bırak" ile adını ve numarasını iletir; ona da kartvizitiniz e-postayla gider.',
   },
   {
     icon: BellRing,
     title: "Takip hatırlatma",
-    body: '"Bir hafta sonra hatırlat" deyin; günü gelince e-postanıza düşer, WhatsApp mesajı hazır yazılmış olur.',
+    body: "Günü gelince sabah e-postanıza düşer; WhatsApp mesajı, kişinin adıyla hazır şablondan açılır.",
   },
   {
     icon: Users,
     title: "Kart şirkette kalır",
     body: "Ekip panelinden kartları dağıtın; çalışan ayrılınca kartı yenisine atayın, fiziksel kart aynı kalır.",
-  },
-  {
-    icon: LockKeyhole,
-    title: "Gizli link, kapatılabilir kart",
-    body: "Profil adresiniz isminizi değil rastgele bir kodu içerir. Kaybolan kartı panelden tek tıkla kapatırsınız.",
   },
 ] as const;
 

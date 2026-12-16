@@ -22,6 +22,8 @@ export type SequenceCaption = {
   place: "top" | "bottom" | "left" | "right" | "hero";
   /** The page's main heading; its kicker becomes part of the h1. */
   heading?: "h1" | "h2";
+  /** Buttons under the copy (clickable only while the caption is visible). */
+  actions?: { label: string; href: string; primary?: boolean }[];
 };
 
 const pad = (n: number) => String(n).padStart(4, "0");
@@ -275,6 +277,30 @@ export function ScrollSequence({
                 <p className="max-w-md text-base leading-relaxed text-pretty text-neutral-700 sm:text-lg [@media(max-height:640px)]:text-sm">
                   {caption.body}
                 </p>
+              ) : null}
+              {caption.actions ? (
+                <div
+                  className={cn(
+                    "mt-2 flex flex-wrap gap-2.5",
+                    opacity > 0.5 ? "pointer-events-auto" : "pointer-events-none",
+                  )}
+                >
+                  {caption.actions.map((a) => (
+                    <a
+                      key={a.href}
+                      href={a.href}
+                      tabIndex={opacity > 0.5 ? 0 : -1}
+                      className={cn(
+                        "inline-flex h-11 items-center rounded-full px-5 text-sm font-medium transition-transform active:scale-[0.98]",
+                        a.primary
+                          ? "bg-neutral-950 text-white hover:bg-neutral-800"
+                          : "border border-neutral-300 bg-white/70 text-neutral-950 backdrop-blur hover:bg-white",
+                      )}
+                    >
+                      {a.label}
+                    </a>
+                  ))}
+                </div>
               ) : null}
             </div>
           );

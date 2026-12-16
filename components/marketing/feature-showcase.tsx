@@ -1,7 +1,7 @@
 import QRCode from "qrcode";
 import type { ReactNode } from "react";
 
-/* Small, static recreations of the real screens. Names and numbers are fictional. */
+/* Small, static recreations of the real screens. Names, numbers and bar lengths are fictional. */
 
 function Frame({ children }: { children: ReactNode; dark?: boolean }) {
   return (
@@ -316,6 +316,105 @@ function TeamMock() {
   );
 }
 
+function PipelineMock() {
+  const cols: [string, string[]][] = [
+    ["Yeni", ["Mert Aydın", "Zeynep Arslan"]],
+    ["Görüşme", ["Can Özdemir"]],
+    ["Teklif", ["Aydın Yapı"]],
+    ["Kazanıldı", []],
+  ];
+  return (
+    <Frame>
+      <div className="grid w-full max-w-[30rem] grid-cols-4 gap-2">
+        {cols.map(([title, items]) => (
+          <div key={title} className="flex flex-col gap-1.5 rounded-xl bg-white/70 p-2">
+            <p className="text-[10px] font-medium text-neutral-500">
+              {title} · {items.length}
+            </p>
+            {items.map((name) => (
+              <div
+                key={name}
+                className={`rounded-lg bg-white px-2 py-1.5 text-[10px] font-medium shadow-[0_6px_14px_-10px_rgba(0,0,0,0.4)] ${
+                  name === "Can Özdemir" ? "ring-1 ring-neutral-900" : ""
+                }`}
+              >
+                {name}
+              </div>
+            ))}
+            {title === "Kazanıldı" ? (
+              <div className="rounded-lg border border-dashed border-neutral-300 px-2 py-1.5 text-[10px] text-neutral-400">
+                Sıradaki
+              </div>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </Frame>
+  );
+}
+
+function VoiceMock() {
+  return (
+    <Frame>
+      <div className="w-full max-w-[16rem] rounded-2xl bg-white p-4 shadow-[0_20px_40px_-24px_rgba(0,0,0,0.35)]">
+        <div className="flex items-center gap-2">
+          <span className="flex size-7 items-center justify-center rounded-full bg-neutral-950">
+            <span className="size-2.5 rounded-full bg-red-500" />
+          </span>
+          <p className="text-[11px] leading-snug text-neutral-600">
+            &ldquo;Fuarda tanıştık, katalog istedi, cuma arayacağım.&rdquo;
+          </p>
+        </div>
+        <div className="mt-3 flex flex-wrap gap-1">
+          {["#katalog", "#fuar"].map((t) => (
+            <span key={t} className="rounded-full bg-neutral-100 px-2 py-0.5 text-[10px]">
+              {t}
+            </span>
+          ))}
+        </div>
+        <p className="mt-2 text-[11px]">
+          <span className="text-neutral-500">Hatırlatma:</span>{" "}
+          <span className="font-medium">Cuma · Ara, katalog</span>
+        </p>
+        <div className="mt-3 rounded-lg bg-neutral-950 py-2 text-center text-[11px] font-medium text-white">
+          Onayla ve kaydet
+        </div>
+      </div>
+    </Frame>
+  );
+}
+
+function CampaignMock() {
+  const rows: [string, number][] = [
+    ["Profil açılışı", 100],
+    ["Bilgi bırakan", 46],
+    ["Görüşme", 22],
+    ["Kazanılan", 9],
+  ];
+  return (
+    <Frame>
+      <div className="w-full max-w-[28rem] rounded-2xl bg-white p-5 shadow-[0_20px_40px_-24px_rgba(0,0,0,0.35)]">
+        <p className="text-[12px] font-semibold">Mobilya Fuarı · 3 QR kaynağı</p>
+        <div className="mt-3 flex flex-col gap-2">
+          {rows.map(([label, w]) => (
+            <div key={label} className="grid grid-cols-[6.5rem_1fr] items-center gap-2">
+              <span className="text-[10px] text-neutral-500">{label}</span>
+              <span className="h-2 rounded-full bg-neutral-900" style={{ width: `${w}%` }} />
+            </div>
+          ))}
+        </div>
+        <div className="mt-3 flex gap-1.5 text-[10px]">
+          {["Stand masası", "Broşür", "Ekip kartları"].map((t) => (
+            <span key={t} className="rounded-full border border-neutral-200 px-2 py-0.5">
+              {t}
+            </span>
+          ))}
+        </div>
+      </div>
+    </Frame>
+  );
+}
+
 type Feature = {
   eyebrow: string;
   title: string;
@@ -365,6 +464,26 @@ const FEATURES: Feature[] = [
     title: "Kart şirkette kalır.",
     body: "Çalışan ayrılınca kartı yenisine atayın; fiziksel kart aynı kalır.",
     mock: <TeamMock />,
+  },
+  {
+    eyebrow: "Satış hattı",
+    title: "Tanışmadan satışa, aşama aşama.",
+    body: "Yeni, görüşme, teklif, kazanıldı. Kanban ya da liste; beklenen tutar ve kazanma oranı panelde.",
+    mock: <PipelineMock />,
+    className: "lg:col-span-2",
+  },
+  {
+    eyebrow: "AI sesli not",
+    title: "Anlat, not düşsün.",
+    body: "Görüşmeden sonra konuş; etiket, hatırlatma ve WhatsApp taslağı önerilir, sen onaylarsın.",
+    mock: <VoiceMock />,
+  },
+  {
+    eyebrow: "Kampanyalar",
+    title: "Hangi fuar, hangi broşür satış getirdi?",
+    body: "Her stand, broşür ve reklama ayrı QR. Açılıştan kazanılan satışa kadar tek hunide; yalnızca gerçekten kaydedilen rakamlar.",
+    mock: <CampaignMock />,
+    className: "lg:col-span-3",
   },
 ];
 

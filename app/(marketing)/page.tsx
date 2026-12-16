@@ -5,6 +5,7 @@ import { AppScreens } from "@/components/marketing/app-screens";
 import { FeatureShowcase } from "@/components/marketing/feature-showcase";
 import { ContactDetails } from "@/components/marketing/contact-details";
 import { FinishPicker } from "@/components/marketing/finish-picker";
+import { PlanCards } from "@/components/marketing/plan-cards";
 import { WhyDijivizit } from "@/components/marketing/why-dijivizit";
 import { LifestyleImage } from "@/components/marketing/lifestyle-image";
 import { ScrollSequence, type SequenceCaption } from "@/components/marketing/scroll-sequence";
@@ -23,7 +24,7 @@ import { routes } from "@/lib/routes";
 
 const TITLE = "Dijivizit | NFC Kartvizit ve Dijital Kartvizit";
 const DESCRIPTION =
-  "Dijital kartvizit ve NFC kartvizit: telefona dokundur, profilin açılsın. Metal, ahşap ve PVC kart, QR kod, rehbere tek dokunuşla kayıt. 72 saatte kargoda.";
+  "Dijital kartvizit ve NFC kartvizit: telefona dokundur, profilin açılsın; tanıştığın kişileri satış hattında takip et. Ücretsiz başla. Metal, ahşap ve PVC kart, 72 saatte kargoda.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -73,10 +74,14 @@ const CAPTIONS: SequenceCaption[] = [
     start: 0,
     end: 0.14,
     kicker: "Dijital kartvizit · NFC kartvizit",
-    title: "Tanışmanın yeni hali.",
+    title: "Tanıştığın her kişi, bir iş fırsatı.",
     heading: "h1",
-    body: "Kartvizitini bir kez tasarla. Bir dokunuşla paylaş, sonsuza dek güncel kalsın.",
+    body: "Kartın bir dokunuşla profilini açar. Dijivizit gerisini yönetir: kim bilgisini bıraktı, kimi ne zaman arayacaksın, hangi fuar müşteri getirdi.",
     place: "hero",
+    actions: [
+      { label: "Ücretsiz başla", href: `${APP_ORIGIN}/register`, primary: true },
+      { label: "Kartları gör", href: "#kaplamalar" },
+    ],
   },
   {
     start: 0.3,
@@ -164,7 +169,10 @@ export default function HomePage() {
         <WhyDijivizit />
       </div>
 
-      <section className="mx-auto w-full max-w-6xl px-6 pt-28 sm:pt-36">
+      <section
+        id="kaplamalar"
+        className="mx-auto w-full max-w-6xl scroll-mt-24 px-6 pt-28 sm:pt-36"
+      >
         <div className="mb-12 flex max-w-2xl flex-col gap-4">
           <p className="text-sm font-medium tracking-wide text-muted-foreground">Kaplamalar</p>
           <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
@@ -172,23 +180,7 @@ export default function HomePage() {
           </h2>
         </div>
         <FinishPicker />
-        <p className="mt-10 text-center text-sm text-muted-foreground">
-          Kart istemiyor musun?{" "}
-          <Link
-            href="/kartvizit/dijital-kartvizit-qr"
-            className="font-medium text-foreground underline underline-offset-4"
-          >
-            Kartsız dijital kartvizit: link + QR, aylık 59,90 TL (yıllık 718,80 TL)
-          </Link>
-          <br />
-          Önce denemek mi istiyorsun?{" "}
-          <Link
-            href="/dijital-kartvizit-olustur"
-            className="font-medium text-foreground underline underline-offset-4"
-          >
-            Ücretsiz dijital kartvizit oluştur
-          </Link>
-        </p>
+        <PlanCards registerHref={registerHref} />
       </section>
 
       <section className="mx-auto grid w-full max-w-6xl gap-14 px-6 py-28 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
@@ -237,14 +229,15 @@ export default function HomePage() {
         <div className="mx-auto w-full max-w-6xl px-6 py-28 sm:py-36">
           <div className="flex max-w-2xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">
-              Kart verildikten sonra
+              Dahili CRM · kart verildikten sonra
             </p>
             <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
-              Tanışma kartla bitmez.
+              Tanışma kartla bitmez. Satışla biter.
             </h2>
             <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
-              Dijivizit yalnızca bilginizi vermez. Karşınızdakinin bilgisini de alır, hatırlatır ve
-              ekibinizle birlikte yönetmenizi sağlar.
+              Dijivizit yalnızca bilginizi vermez. Karşınızdakinin bilgisini alır, satış hattına
+              koyar, ne zaman arayacağınızı hatırlatır ve hangi fuarın müşteri getirdiğini gösterir.
+              Ayrı bir CRM programına gerek kalmaz.
             </p>
           </div>
           <FeatureShowcase />
