@@ -355,3 +355,14 @@ export async function deleteOwnTemplate(id: string): Promise<boolean> {
     .eq("profile_id", user.id);
   return !error;
 }
+
+export async function updateOwnContactTags(id: string, tags: string[]): Promise<boolean> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase
+    .from("contacts")
+    .update({ tags })
+    .eq("id", id)
+    .eq("profile_id", user.id);
+  return !error;
+}

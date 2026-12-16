@@ -1422,5 +1422,36 @@
       "label": "Kaynağa 1-60 karakterlik bir ad verin.",
       "sourceLimit": "Kaynak eklenemedi. Kart/QR sınırına ulaşmış olabilirsiniz (Pro: 50)."
     }
+  },
+  "voice": {
+    "title": "Sesli not",
+    "intro": "Görüşmeden sonra konuşarak anlatın: ne konuştunuz, ne söz verdiniz, ne zaman arayacaksınız. Yapay zekâ notu düzenler, etiket, hatırlatma ve WhatsApp mesajı önerir; siz onaylamadan hiçbir şey kaydedilmez.",
+    "placeholder": "Örn: Mehmet Bey ile fuarda tanıştım, mobilya üreticisi. Katalog istedi, cuma günü arayacağım.",
+    "record": "Konuşarak yaz",
+    "stop": "Durdur",
+    "analyze": "Düzenle ve öner",
+    "analyzing": "Hazırlanıyor…",
+    "keyboardHint": "Bu tarayıcı sesli yazmayı desteklemiyor; telefon klavyenizdeki mikrofon tuşuyla da yazabilirsiniz.",
+    "privacy": "Ses kaydedilmez ve saklanmaz. Yalnızca yazıya dönen metin ve kişinin adı işlenir; telefon ve e-posta gönderilmez.",
+    "review": "Önerileri kontrol edin, istemediğinizi kaldırın, sonra kaydedin.",
+    "note": "Not",
+    "tags": "Etiket önerileri",
+    "followUp": "Hatırlatma kur",
+    "followUpDate": "Hatırlatma tarihi",
+    "followUpTask": "Ne yapılacak",
+    "stage": "Aşamayı \"{stage}\" yap",
+    "whatsapp": "WhatsApp mesaj taslağı",
+    "openWhatsapp": "WhatsApp'ta aç",
+    "save": "Onayla ve kaydet",
+    "back": "Metne dön",
+    "saved": "Not kaydedildi",
+    "errors": {
+      "short": "Biraz daha anlatın (en az birkaç kelime).",
+      "long": "Not çok uzun; 4000 karakteri geçmesin.",
+      "failed": "Not hazırlanamadı. Lütfen tekrar deneyin ya da notu elle ekleyin.",
+      "unavailable": "Sesli not şu an kullanılamıyor.",
+      "rateLimited": "Çok hızlı denediniz, bir dakika sonra tekrar deneyin.",
+      "mic": "Mikrofon başlatılamadı. Tarayıcıya mikrofon izni verin ya da klavyeyle yazın."
+    }
   }
 }

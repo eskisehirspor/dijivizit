@@ -10,6 +10,7 @@ import {
 } from "@/components/contacts/contact-activity";
 import { ContactForm } from "@/components/contacts/contact-form";
 import { ContactTimeline } from "@/components/contacts/contact-timeline";
+import { VoiceNotePanel } from "@/components/contacts/voice-note-panel";
 import {
   DealValueForm,
   StageSelect,
@@ -159,6 +160,7 @@ export default async function ContactPage({ params }: Props) {
       ) : null}
 
       <FollowUpsPanel contactId={contact.id} followUps={contact.followUps} today={today} />
+      <VoiceNotePanel contactId={contact.id} phone={contact.phone} locked={!plan.isPro} />
       <NotesPanel contactId={contact.id} notes={contact.notes} />
       <ContactTimeline items={interactions} />
 

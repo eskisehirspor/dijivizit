@@ -73,3 +73,30 @@ describe("fillTemplate", () => {
     }
   });
 });
+
+import { parseVoiceNote } from "@/lib/contacts/voice-note";
+
+describe("parseVoiceNote", () => {
+  const today = "2026-12-17";
+  it("reads a well-formed answer and normalises tags", () => {
+    const v = parseVoiceNote(
+      `Sure:\n{"summary":"Mehmet Bey ile fuarda tanışıldı.","details":["Katalog istedi"],"tags":["#Mobilya","Fuar Ziyareti"],"followUp":{"dueOn":"2026-12-19","task":"Ara"},"stage":"qualified","whatsappDraft":"Merhaba Mehmet Bey"}`,
+      today,
+    );
+    expect(v?.tags).toEqual(["mobilya", "fuar-ziyareti"]);
+    expect(v?.followUp).toEqual({ dueOn: "2026-12-19", task: "Ara" });
+    expect(v?.stage).toBe("qualified");
+  });
+  it("drops past follow-ups and unknown stages", () => {
+    const v = parseVoiceNote(
+      `{"summary":"x","details":[],"tags":[],"followUp":{"dueOn":"2026-12-01","task":"Ara"},"stage":"bogus","whatsappDraft":""}`,
+      today,
+    );
+    expect(v?.followUp).toBeNull();
+    expect(v?.stage).toBeNull();
+  });
+  it("returns null for garbage", () => {
+    expect(parseVoiceNote("no json here", today)).toBeNull();
+    expect(parseVoiceNote(`{"summary":""}`, today)).toBeNull();
+  });
+});
