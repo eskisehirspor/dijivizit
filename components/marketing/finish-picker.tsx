@@ -47,7 +47,7 @@ export function FinishPicker() {
           <div className="absolute inset-x-[18%] bottom-[10%] h-[22%] rounded-[50%] bg-black/35 blur-2xl" />
         </div>
         <div
-          className="absolute top-1/2 left-1/2 w-[92%] transition-transform duration-300 ease-out [transform-style:preserve-3d] sm:w-[70%]"
+          className="absolute top-1/2 left-1/2 w-[92%] transition-transform duration-300 ease-out [transform-style:preserve-3d] sm:w-[72%] lg:w-[62%]"
           style={{
             transform:
               "translate(-50%, -50%) rotateX(var(--rx, 10deg)) rotateY(var(--ry, -12deg)) translateZ(40px)",
