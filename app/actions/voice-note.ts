@@ -72,7 +72,8 @@ export async function analyzeVoiceNoteAction(
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 1600,
+        max_tokens: 2000,
+        thinking: { type: "disabled" },
         messages: [
           {
             role: "user",

@@ -33,7 +33,8 @@ export async function scanCardAction(dataUrl: string): Promise<ActionResult<Scan
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 800,
+        max_tokens: 2000,
+        thinking: { type: "disabled" },
         messages: [
           {
             role: "user",
