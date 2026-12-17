@@ -10,6 +10,7 @@ import {
   PROMISES,
   formatPrice,
   formatTry,
+  isDigital,
   unitPrice,
   type Finish,
 } from "@/lib/orders/finishes";
@@ -186,7 +187,9 @@ export default function PricesPage() {
                     {formatPrice(f)}
                   </td>
                   <td className="px-3 py-4 text-right whitespace-nowrap text-muted-foreground sm:px-5">
-                    {formatPrice(f, unitPrice(f, PRICING.bulkMinQuantity))}
+                    {isDigital(f)
+                      ? `Pro ${formatTry(f.price)}/ay`
+                      : formatPrice(f, unitPrice(f, PRICING.bulkMinQuantity))}
                   </td>
                 </tr>
               ))}

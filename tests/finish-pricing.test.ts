@@ -46,18 +46,20 @@ describe("finish pricing", () => {
 describe("digital product", () => {
   const digital = FINISHES.find((f) => f.id === "digital")!;
 
-  it("is a monthly price and stays out of the card picker", () => {
-    expect(formatPrice(digital)).toBe("59,90 TL/ay");
+  it("is free, Pro is monthly, and it stays out of the card picker", () => {
+    expect(formatPrice(digital)).toBe("Ücretsiz");
+    expect(formatPrice(digital, digital.price)).toBe("59,90 TL/ay");
     expect(formatPrice(black)).toBe("2.799 TL");
     expect(isDigital(digital)).toBe(true);
     expect(CARD_FINISHES.some((f) => (f.id as string) === "digital")).toBe(false);
   });
 
-  it("puts a monthly price specification and no shipping in the structured data", () => {
+  it("is a free offer with no shipping in the structured data", () => {
     const ld = productJsonLd(digital) as Record<string, unknown> & {
       offers: Record<string, unknown>;
     };
-    expect(ld.offers.priceSpecification).toMatchObject({ billingDuration: "P1Y", price: "718.80" });
+    expect(ld.offers.price).toBe("0.00");
+    expect(ld.offers.priceSpecification).toBeUndefined();
     expect(ld.offers.shippingDetails).toBeUndefined();
     expect(ld.material).toBeUndefined();
   });

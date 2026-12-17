@@ -1,6 +1,9 @@
 import { ProductGallery } from "@/components/marketing/product-gallery";
 import type { Metadata } from "next";
 import Link from "next/link";
+
+import { APP_ORIGIN } from "@/lib/hosts";
+import { routes } from "@/lib/routes";
 import { notFound } from "next/navigation";
 
 import { MARKETING_ORIGIN } from "@/lib/hosts";
@@ -116,49 +119,93 @@ export default async function ProductPage({ params }: Params) {
           <h1 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
             {finish.name}
           </h1>
-          {previousPrice(finish) ? <SaleBanner /> : null}
-          <p className="text-3xl font-semibold tracking-tight">
-            <SalePrice finish={finish} />{" "}
-            <span className="text-base font-normal text-muted-foreground">KDV dahil</span>
-          </p>
-          <p className="text-muted-foreground">
-            {PRICING.bulkMinQuantity} ve üzeri{" "}
-            {digital ? "kişilik ekipte kişi başı" : "adette tanesi"}{" "}
-            {formatPrice(finish, bulkPrice)} (%{PRICING.bulkDiscountPercent} indirim).{" "}
-            {digital
-              ? `Ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin alınır. Kart yok, kargo yok; hemen teslim: link ve QR kodunuz ${PROMISES.digitalDeliveryHours} saat içinde e-postanızda.`
-              : `Kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim.`}
-          </p>
-          <p className="leading-relaxed text-foreground/85">{finish.note}</p>
-          {buyUrl ? (
-            <div className="flex flex-col gap-3">
-              <BuyButton
-                href={buyUrl}
-                item={analyticsItem(finish)}
-                label={`Satın al · ${formatTry(chargePerUnit(finish))}${digital ? "/yıl" : ""}`}
-              />
-              <p className="text-sm text-muted-foreground">
-                Güvenli kartla ödeme Shopier üzerinden.{" "}
-                <Link
-                  href={`/siparis?kaplama=${finish.id}`}
-                  className="text-foreground underline underline-offset-4"
-                >
-                  10 ve üzeri adet ya da kurumsal talep
-                </Link>
+          {digital ? (
+            <>
+              <p className="text-3xl font-semibold tracking-tight">
+                Ücretsiz{" "}
+                <span className="text-base font-normal text-muted-foreground">
+                  süresiz, kart gerekmez
+                </span>
               </p>
-            </div>
+              <p className="leading-relaxed text-foreground/85">{finish.note}</p>
+              <div className="flex flex-col gap-3">
+                <a
+                  href={`${APP_ORIGIN}${routes.register}`}
+                  className="inline-flex h-12 w-fit items-center rounded-full bg-neutral-950 px-8 text-base font-medium text-white transition-transform hover:bg-neutral-800 active:scale-[0.98]"
+                >
+                  Ücretsiz başla
+                </a>
+                <p className="text-sm text-muted-foreground">
+                  Hesabını aç, profilini kur; linkin ve QR kodun hemen hazır.
+                </p>
+              </div>
+              <div className="flex flex-col gap-3 rounded-2xl border border-border/60 p-5">
+                <p className="font-medium">
+                  Dijivizit Pro · {formatTry(PRICING.digitalYearlyFee)}/yıl{" "}
+                  <span className="font-normal text-muted-foreground">
+                    (aylık {formatTry(finish.price)} karşılığı)
+                  </span>
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  Sınırsız kişi, satış aşamaları, fuar ve kampanya QR takibi, AI sesli not ve
+                  kartvizit tarama. Otomatik yenileme yok; NFC kart alanlara 1 yıl Pro dahil.
+                </p>
+                {buyUrl ? (
+                  <BuyButton
+                    href={buyUrl}
+                    item={analyticsItem(finish)}
+                    label={`Pro satın al · ${formatTry(chargePerUnit(finish))}/yıl`}
+                  />
+                ) : null}
+              </div>
+            </>
           ) : (
             <>
-              <Link
-                href={`/siparis?kaplama=${finish.id}`}
-                className="inline-flex h-12 w-fit items-center rounded-full bg-neutral-950 px-8 text-base font-medium text-white transition-colors hover:bg-neutral-800"
-              >
-                Sipariş talebi oluştur
-              </Link>
-              <p className="text-sm text-muted-foreground">
-                Talebini aldıktan sonra seni arayıp {digital ? "profilini" : "kart tasarımını"}{" "}
-                birlikte netleştiririz.
+              {previousPrice(finish) ? <SaleBanner /> : null}
+              <p className="text-3xl font-semibold tracking-tight">
+                <SalePrice finish={finish} />{" "}
+                <span className="text-base font-normal text-muted-foreground">KDV dahil</span>
               </p>
+              <p className="text-muted-foreground">
+                {PRICING.bulkMinQuantity} ve üzeri{" "}
+                {digital ? "kişilik ekipte kişi başı" : "adette tanesi"}{" "}
+                {formatPrice(finish, bulkPrice)} (%{PRICING.bulkDiscountPercent} indirim).{" "}
+                {digital
+                  ? `Ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin alınır. Kart yok, kargo yok; hemen teslim: link ve QR kodunuz ${PROMISES.digitalDeliveryHours} saat içinde e-postanızda.`
+                  : `Kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim.`}
+              </p>
+              <p className="leading-relaxed text-foreground/85">{finish.note}</p>
+              {buyUrl ? (
+                <div className="flex flex-col gap-3">
+                  <BuyButton
+                    href={buyUrl}
+                    item={analyticsItem(finish)}
+                    label={`Satın al · ${formatTry(chargePerUnit(finish))}${digital ? "/yıl" : ""}`}
+                  />
+                  <p className="text-sm text-muted-foreground">
+                    Güvenli kartla ödeme Shopier üzerinden.{" "}
+                    <Link
+                      href={`/siparis?kaplama=${finish.id}`}
+                      className="text-foreground underline underline-offset-4"
+                    >
+                      10 ve üzeri adet ya da kurumsal talep
+                    </Link>
+                  </p>
+                </div>
+              ) : (
+                <>
+                  <Link
+                    href={`/siparis?kaplama=${finish.id}`}
+                    className="inline-flex h-12 w-fit items-center rounded-full bg-neutral-950 px-8 text-base font-medium text-white transition-colors hover:bg-neutral-800"
+                  >
+                    Sipariş talebi oluştur
+                  </Link>
+                  <p className="text-sm text-muted-foreground">
+                    Talebini aldıktan sonra seni arayıp {digital ? "profilini" : "kart tasarımını"}{" "}
+                    birlikte netleştiririz.
+                  </p>
+                </>
+              )}
             </>
           )}
         </div>

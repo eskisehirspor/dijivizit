@@ -9,7 +9,7 @@ import { TOOLS } from "@/lib/marketing/tools";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
 import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
-import { CARD_FINISHES, FINISHES, formatPrice, formatTry } from "@/lib/orders/finishes";
+import { CARD_FINISHES, FINISHES, formatTry } from "@/lib/orders/finishes";
 
 export function landingMetadata(l: Landing): Metadata {
   const url = `/${l.slug}`;
@@ -95,7 +95,6 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
   };
 
   const minPrice = Math.min(...CARD_FINISHES.map((f) => f.price));
-  const digital = FINISHES.find((f) => f.material === "digital")!;
 
   return (
     <article className="mx-auto w-full max-w-6xl px-6 pt-32 pb-28 sm:pt-40">
@@ -140,8 +139,8 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
             Fiyatlar
           </Link>
           <span className="text-sm text-muted-foreground">
-            Kartlar {formatTry(minPrice)}’den başlar · kartsız dijital kartvizit{" "}
-            {formatPrice(digital)} · KDV dahil
+            Kartlar {formatTry(minPrice)}’den başlar · dijital kartvizit (link + QR) ücretsiz · KDV
+            dahil
           </span>
         </div>
         <PromiseStrip className="pt-4" />

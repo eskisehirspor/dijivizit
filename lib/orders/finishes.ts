@@ -59,7 +59,7 @@ export const FINISHES = [
     label: "Dijital (kartsız)",
     note: "Fiziksel kart yok: profil linki ve QR kod. Mesajla, e-posta imzasında, sosyal medyada paylaşırsın.",
     slug: "dijital-kartvizit-qr",
-    name: "Kartsız Dijital Kartvizit (Link + QR)",
+    name: "Dijital Kartvizit (Link + QR)",
     material: "digital",
     price: 59.9,
   },
@@ -82,9 +82,11 @@ export function isDigital(finish: Finish): boolean {
 /** Physical cards only, for pickers and renders that show a card. */
 export const CARD_FINISHES = FINISHES.filter((f) => f.material !== "digital");
 
-/** "2.799 TL" for cards, "59,90 TL/ay" for the monthly digital product. */
-export function formatPrice(finish: Finish, amount: number = finish.price): string {
-  return isDigital(finish) ? `${formatTry(amount)}/ay` : formatTry(amount);
+/** "2.799 TL" for cards; the card-less profile is free ("Ücretsiz"), and an
+ * explicit amount for it is the monthly Pro price ("59,90 TL/ay"). */
+export function formatPrice(finish: Finish, amount?: number): string {
+  if (isDigital(finish)) return amount === undefined ? "Ücretsiz" : `${formatTry(amount)}/ay`;
+  return formatTry(amount ?? finish.price);
 }
 
 /** Amount actually charged for one unit: the card price, or a year up front for digital. */

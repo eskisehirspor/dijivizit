@@ -318,7 +318,9 @@ export function CostCalculator() {
           </ul>
         </div>
         <div className="flex flex-col items-start gap-3 lg:items-end">
-          <p className="text-4xl font-semibold tracking-tight">{formatPrice(finish)}</p>
+          <p className="text-4xl font-semibold tracking-tight">
+            {finish.material === "digital" ? `${formatTry(finish.price)}/ay` : formatPrice(finish)}
+          </p>
           <p className="text-sm text-white/60">{finish.name}</p>
           <Link
             href={`/kartvizit/${finish.slug}`}

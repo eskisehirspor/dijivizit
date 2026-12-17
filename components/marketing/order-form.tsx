@@ -10,6 +10,7 @@ import { shopierUrl } from "@/lib/shopier/products";
 import { BuyButton } from "@/components/marketing/buy-button";
 import { submitOrderRequestAction, type OrderFormState } from "@/app/actions/order-request";
 import { CONTACT } from "@/lib/contact";
+import { APP_ORIGIN } from "@/lib/hosts";
 import {
   FINISHES,
   PRICING,
@@ -184,7 +185,7 @@ export function OrderForm({
                   <span className="flex flex-col">
                     {f.label}
                     <span className="text-xs font-normal text-muted-foreground">
-                      {formatPrice(f)}
+                      {isDigital(f) ? `Pro · ${formatTry(f.price)}/ay` : formatPrice(f)}
                     </span>
                   </span>
                   {selected ? <Check className="size-4" aria-hidden="true" /> : null}
@@ -195,6 +196,19 @@ export function OrderForm({
         </div>
         <p className="text-sm text-muted-foreground">
           {FINISHES.find((f) => f.id === finish)?.note}
+          {digital ? (
+            <>
+              {" "}
+              Sadece link ve QR istiyorsan Pro almana gerek yok:{" "}
+              <a
+                href={`${APP_ORIGIN}/register`}
+                className="font-medium text-foreground underline underline-offset-4"
+              >
+                ücretsiz hesap aç
+              </a>
+              .
+            </>
+          ) : null}
         </p>
         {errors.finish ? <p className="text-sm text-destructive">{errors.finish}</p> : null}
 
@@ -224,7 +238,7 @@ export function OrderForm({
               ? `Tanesi ${formatPrice(selectedFinish, pricePerCard)} (%${PRICING.bulkDiscountPercent} adet indirimi uygulandı).`
               : `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim.`}{" "}
             {digital
-              ? `Aylık ${formatTry(selectedFinish.price)}, ödeme yıllık peşin alınır. KDV dahil. Kart yok; hemen teslim: link ve QR kodun ${PROMISES.digitalDeliveryHours} saat içinde e-postanda.`
+              ? `Dijivizit Pro: aylık ${formatTry(selectedFinish.price)} karşılığı, ödeme yıllık peşin alınır. KDV dahil. Kart yok; ödemeden sonra Pro hesabın ${PROMISES.digitalDeliveryHours} saat içinde açılır.`
               : `KDV dahil, kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim. ${PRICING.profileFreeYears} yıl Pro dahil; sonra ücretsiz planda devam ya da Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`}
           </p>
         </div>

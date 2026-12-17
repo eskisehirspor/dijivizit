@@ -4,18 +4,15 @@
  * Prices and terms come from lib/orders/finishes.ts so the order form, the
  * product pages and the structured data always agree.
  */
+import { FREE_CONTACT_LIMIT } from "@/lib/plan";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
 import {
-  FINISHES,
   PRICING,
   PROMISES,
-  formatPrice,
   formatTry,
   isDigital,
   type Finish,
 } from "@/lib/orders/finishes";
-
-const DIGITAL = FINISHES.find((f) => f.material === "digital")!;
 
 export function productUrl(finish: Finish): string {
   return `${MARKETING_ORIGIN}/kartvizit/${finish.slug}`;
@@ -54,14 +51,14 @@ export function productGallery(finish: Finish): { src: string; alt: string }[] {
 /** Short version for the meta description (Google shows ~155 characters). */
 export function productMetaDescription(finish: Finish): string {
   if (isDigital(finish)) {
-    return `Kartsız dijital kartvizit: profil linki ve QR kod, ücretsiz başla. Pro ile sınırsız kişi, satış aşamaları ve kampanya takibi; aylık ${formatTry(finish.price)}, KDV dahil.`;
+    return `Ücretsiz dijital kartvizit: profil linki ve QR kod, uygulama gerekmez. Pro ile sınırsız kişi, satış aşamaları ve kampanya takibi; aylık ${formatTry(finish.price)} karşılığı.`;
   }
   return `${finish.name}: telefona dokundur, dijital profilin açılsın; link ve QR kod da sizde. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
 }
 
 export function productDescription(finish: Finish): string {
   if (isDigital(finish)) {
-    return `Kartsız dijital kartvizit: profil linkiniz ve QR kodunuz. Mesajla, e-posta imzasında ya da sosyal medyada paylaşın; QR kodu sunumlara, broşürlere, vitrine koyun. Rehbere kayıt, bilgi bırakma formu ve 25 kişilik kişi listesi ücretsiz planda süresiz ücretsizdir. Pro (sınırsız kişi, satış aşamaları, kampanya QR takibi, AI sesli not) aylık ${formatTry(finish.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir, KDV dahil.`;
+    return `Dijital kartvizit: profil linkiniz ve QR kodunuz, ücretsiz. Mesajla, e-posta imzasında ya da sosyal medyada paylaşın; QR kodu sunumlara, broşürlere, vitrine koyun. Rehbere kayıt, bilgi bırakma formu ve 25 kişilik kişi listesi ücretsiz planda süresiz ücretsizdir. Pro (sınırsız kişi, satış aşamaları, kampanya QR takibi, AI sesli not) aylık ${formatTry(finish.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir, KDV dahil.`;
   }
   const base =
     finish.material === "metal"
@@ -81,6 +78,7 @@ export function productFeatures(finish: Finish): string[] {
       "Karşı taraf tek dokunuşla rehberine kaydeder; uygulama gerekmez.",
       'Ziyaretçi "Bilgilerimi bırak" ile kendi bilgisini size iletir.',
       "Kaç kez açıldığını, hangi şehir ve cihazlardan görüntülendiğini görürsünüz.",
+      `Ücretsiz planda ${FREE_CONTACT_LIMIT} kişiye kadar kişi listesi; Pro'da sınırsız kişi, satış aşamaları, kampanyalar ve AI sesli not.`,
       "İstediğiniz zaman NFC karta geçebilirsiniz; link ve QR aynı kalır.",
     ];
   }
@@ -102,11 +100,10 @@ export function productFeatures(finish: Finish): string[] {
 export function pricingTerms(finish?: Finish): string[] {
   if (finish && isDigital(finish)) {
     return [
-      "Fiyata KDV dahildir.",
-      `Aylık ${formatTry(finish.price)}; ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak tek seferde alınır.`,
-      "Kart, kargo ya da kurulum ücreti yoktur.",
-      `${PRICING.bulkMinQuantity} ve üzeri kişilik ekiplerde %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
-      `Hemen teslim: link ve QR kodunuz ${PROMISES.digitalDeliveryHours} saat içinde e-postanızda.`,
+      "Profil, link, QR kod ve bilgi bırakma formu ücretsiz planda süresiz ücretsizdir.",
+      `Pro: aylık ${formatTry(finish.price)} karşılığı, ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak tek seferde alınır. KDV dahildir.`,
+      "Kart, kargo ya da kurulum ücreti yoktur; otomatik yenileme yapılmaz.",
+      `${PRICING.bulkMinQuantity} ve üzeri kişilik ekiplerde Pro'da %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
     ];
   }
   return [
@@ -116,7 +113,7 @@ export function pricingTerms(finish?: Finish): string[] {
     "Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
     `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
     `Kartla ${PRICING.profileFreeYears} yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
-    `Kart istemeyenlere kartsız dijital kartvizit: ${formatPrice(DIGITAL)}.`,
+    "Kart istemeyenler için dijital kartvizit (link + QR) ücretsizdir.",
   ].filter(Boolean);
 }
 
@@ -141,7 +138,7 @@ export function productJsonLd(finish: Finish) {
       "@type": "Offer",
       url: productUrl(finish),
       priceCurrency: "TRY",
-      price: (isDigital(finish) ? PRICING.digitalYearlyFee : finish.price).toFixed(2),
+      price: (isDigital(finish) ? 0 : finish.price).toFixed(2),
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@id": `${MARKETING_ORIGIN}/#organization` },
@@ -160,15 +157,7 @@ export function productJsonLd(finish: Finish) {
         merchantReturnLink: `${MARKETING_ORIGIN}/yasal/teslimat-ve-iade`,
       },
       ...(isDigital(finish)
-        ? {
-            priceSpecification: {
-              "@type": "UnitPriceSpecification",
-              price: PRICING.digitalYearlyFee.toFixed(2),
-              priceCurrency: "TRY",
-              billingDuration: "P1Y",
-              unitText: "yıl",
-            },
-          }
+        ? {}
         : PRICING.freeShipping
           ? {
               shippingDetails: {
