@@ -59,7 +59,8 @@ export function DijiAi() {
 
   useEffect(() => {
     if (!open) return;
-    inputRef.current?.focus();
+    // On phones focusing would pop the keyboard over the suggestions.
+    if (window.matchMedia("(min-width: 640px)").matches) inputRef.current?.focus();
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
