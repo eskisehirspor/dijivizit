@@ -88,6 +88,8 @@ export async function POST(request: Request) {
   const decoder = new TextDecoder();
   const encoder = new TextEncoder();
   const reader = upstream.body.getReader();
+  const debug = new URL(request.url).searchParams.has("debug");
+  let stopReason = "none";
   const stream = new ReadableStream<Uint8Array>({
     async pull(ctrl) {
       let buffer = "";
@@ -104,10 +106,16 @@ export async function POST(request: Request) {
             try {
               const evt = JSON.parse(line.slice(5)) as {
                 type?: string;
-                delta?: { type?: string; text?: string };
+                delta?: { type?: string; text?: string; stop_reason?: string };
+                usage?: { output_tokens?: number };
+                error?: { type?: string };
               };
               if (evt.type === "content_block_delta" && evt.delta?.type === "text_delta") {
                 ctrl.enqueue(encoder.encode(evt.delta.text ?? ""));
+              } else if (evt.type === "message_delta" && evt.delta?.stop_reason) {
+                stopReason = `${evt.delta.stop_reason}/${evt.usage?.output_tokens ?? "?"}`;
+              } else if (evt.type === "error") {
+                stopReason = `error/${evt.error?.type ?? "?"}`;
               }
             } catch {
               /* partial or non-JSON line */
@@ -116,6 +124,10 @@ export async function POST(request: Request) {
         }
       } finally {
         clearTimeout(timer);
+        if (stopReason !== "none" && !stopReason.startsWith("end_turn")) {
+          console.error("Diji AI stopped:", stopReason);
+        }
+        if (debug) ctrl.enqueue(encoder.encode(`\n[${stopReason}]`));
         ctrl.close();
       }
     },
