@@ -1130,7 +1130,8 @@
     "message": "Bıraktığı not",
     "source": {
       "card_form": "Kartınızdan bilgi bıraktı",
-      "manual": "Elle eklendi"
+      "manual": "Elle eklendi",
+      "import": "İçe aktarıldı"
     },
     "actions": {
       "call": "Ara",
@@ -1251,6 +1252,50 @@
       "add": "Şablonu ekle",
       "delete": "Sil",
       "empty": "Henüz kendi şablonunuz yok."
+    },
+    "importButton": "İçe aktar",
+    "import": {
+      "title": "Kişileri içe aktar",
+      "subtitle": "Telefon rehberinden (vCard), Google Kişiler, Outlook, Excel ya da başka bir uygulamadan aldığınız CSV dosyasını yükleyin. Aynı e-posta ya da telefon zaten listenizdeyse o kişi atlanır.",
+      "how": "Nasıl dosya alırım?",
+      "howIphone": "iPhone: Kişiler uygulamasında kişileri seçip Paylaş → vCard (.vcf).",
+      "howAndroid": "Android: Kişiler → Ayarlar → Dışa aktar → .vcf dosyası.",
+      "howGoogle": "Google Kişiler: contacts.google.com → Dışa aktar → Google CSV.",
+      "howExcel": "Excel: Ad soyad, Telefon, E-posta, Şirket, Unvan sütunlarıyla CSV olarak kaydedin.",
+      "pick": "Dosya seç (.csv ya da .vcf)",
+      "parsing": "Dosya okunuyor…",
+      "found": "{count} kişi bulundu. Sütunları kontrol edin:",
+      "column": "Sütun",
+      "none": "— yok —",
+      "fields": {
+        "fullName": "Ad soyad",
+        "firstName": "Ad",
+        "lastName": "Soyad",
+        "phone": "Telefon",
+        "email": "E-posta",
+        "company": "Şirket",
+        "title": "Unvan"
+      },
+      "preview": "İlk 5 kişi",
+      "tag": "Etiket (isteğe bağlı)",
+      "tagPlaceholder": "ör. fuar-2026",
+      "submit": "{count} kişiyi içe aktar",
+      "importing": "Aktarılıyor…",
+      "done": "{added} kişi eklendi.",
+      "doneDetails": "Zaten listede olduğu için atlanan: {duplicates}. Adı ya da iletişim bilgisi eksik olduğu için atlanan: {invalid}.",
+      "overLimit": "Ücretsiz planda 25 kişi sınırı dolduğu için {overLimit} kişi eklenmedi. Pro ile sınırsız kişi ekleyebilirsiniz.",
+      "goToContacts": "Kişilere git",
+      "again": "Başka dosya yükle",
+      "privacy": "Dosya tarayıcınızda okunur; yalnızca ad, telefon, e-posta, şirket ve unvan kaydedilir. Bu kişilere bir şey gönderilmez. İçe aktardığınız kişilerin bilgilerini işlemek için KVKK açısından meşru bir dayanağınız olmalı.",
+      "errors": {
+        "file": "Dosya okunamadı. .csv ya da .vcf olmalı ve 2 MB'yi geçmemeli.",
+        "empty": "Dosyada kişi bulunamadı.",
+        "tooMany": "Tek seferde en fazla 1.000 kişi aktarılabilir; dosyayı bölün.",
+        "noName": "Ad ya da Ad soyad sütununu seçin.",
+        "invalid": "Veriler okunamadı. Dosyayı kontrol edip tekrar deneyin.",
+        "rateLimited": "Çok sık denediniz. Birkaç dakika sonra tekrar deneyin.",
+        "saveFailed": "Kişiler kaydedilemedi. Lütfen tekrar deneyin."
+      }
     }
   },
   "cards": {

@@ -9,6 +9,7 @@ import type {
 } from "@/lib/db/tables";
 import type { Stage } from "@/lib/contacts/pipeline";
 import type { ContactInput } from "@/lib/contacts/validation";
+import { dedupeKeys } from "@/lib/contacts/import";
 import { createClient } from "@/lib/supabase/server";
 
 import { requireUser } from "./auth";
@@ -365,4 +366,42 @@ export async function updateOwnContactTags(id: string, tags: string[]): Promise<
     .eq("id", id)
     .eq("profile_id", user.id);
   return !error;
+}
+
+/** Dedupe keys (e-mail, last 10 phone digits) of every contact the user owns. */
+export async function listOwnContactKeys(): Promise<Set<string>> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { data } = await supabase.from("contacts").select("email, phone").eq("profile_id", user.id);
+  const keys = new Set<string>();
+  for (const row of data ?? []) dedupeKeys(row).forEach((k) => keys.add(k));
+  return keys;
+}
+
+/** Bulk insert for the CSV / vCard import, in chunks; returns rows added or null. */
+export async function importOwnContacts(
+  rows: {
+    full_name: string;
+    phone: string | null;
+    email: string | null;
+    company: string | null;
+    title: string | null;
+    tags: string[];
+  }[],
+): Promise<number | null> {
+  const user = await requireUser();
+  const supabase = await createClient();
+  let added = 0;
+  for (let i = 0; i < rows.length; i += 200) {
+    const chunk = rows
+      .slice(i, i + 200)
+      .map((r) => ({ ...r, profile_id: user.id, source: "import" }));
+    const { error, count } = await supabase.from("contacts").insert(chunk, { count: "exact" });
+    if (error) {
+      console.error("importOwnContacts failed:", error.message);
+      return added > 0 ? added : null;
+    }
+    added += count ?? chunk.length;
+  }
+  return added;
 }

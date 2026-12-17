@@ -74,7 +74,11 @@ export function contactsToCsv(rows: ContactForExport[]): string {
         r.met_where ?? "",
         r.tags.join(" "),
         r.message ?? "",
-        r.source === "card_form" ? "Kart formu" : "Elle eklendi",
+        r.source === "card_form"
+          ? "Kart formu"
+          : r.source === "import"
+            ? "İçe aktarıldı"
+            : "Elle eklendi",
         r.created_at.slice(0, 10),
       ]
         .map(csvCell)

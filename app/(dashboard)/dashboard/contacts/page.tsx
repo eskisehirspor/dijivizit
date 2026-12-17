@@ -1,4 +1,4 @@
-import { Camera, Download, LayoutList, Plus, Search, SquareKanban } from "lucide-react";
+import { Camera, Download, LayoutList, Plus, Search, SquareKanban, Upload } from "lucide-react";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
@@ -89,6 +89,12 @@ export default async function ContactsPage({
             <Link href={routes.scanCard}>
               <Camera aria-hidden="true" className="size-4" />
               {t("scan")}
+            </Link>
+          </Button>
+          <Button asChild variant="outline" className="h-10">
+            <Link href={routes.contactsImport}>
+              <Upload aria-hidden="true" className="size-4" />
+              {t("importButton")}
             </Link>
           </Button>
           <Button asChild variant="outline" className="h-10">

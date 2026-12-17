@@ -78,7 +78,9 @@ export default async function ContactPage({ params }: Props) {
         {sub ? <p className="text-sm text-muted-foreground">{sub}</p> : null}
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <Badge variant={contact.source === "card_form" ? "secondary" : "outline"}>
-            {t(`source.${contact.source === "card_form" ? "card_form" : "manual"}`)}
+            {t(
+              `source.${contact.source === "card_form" || contact.source === "import" ? contact.source : "manual"}`,
+            )}
           </Badge>
           {contact.met_where ? (
             <span className="text-xs text-muted-foreground">{contact.met_where}</span>
