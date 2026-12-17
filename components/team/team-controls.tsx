@@ -17,9 +17,11 @@ import {
   revokeInviteAction,
   setMemberDepartmentAction,
   setMemberRoleAction,
+  setShowTeamAction,
 } from "@/app/actions/team";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Switch } from "@/components/ui/switch";
 import type { ActionResult } from "@/lib/action-result";
 
 function useRun() {
@@ -328,5 +330,25 @@ export function AssignContactSelect({
         </option>
       ))}
     </select>
+  );
+}
+
+export function ShowTeamToggle({ orgId, on }: { orgId: string; on: boolean }) {
+  const t = useTranslations("team");
+  const { run, isPending } = useRun();
+  return (
+    <div className="flex items-start gap-3">
+      <Switch
+        id="show-team"
+        checked={on}
+        disabled={isPending}
+        onCheckedChange={(next) => run(() => setShowTeamAction(orgId, next))}
+        className="mt-0.5"
+      />
+      <label htmlFor="show-team" className="flex flex-col gap-0.5">
+        <span className="text-sm font-medium">{t("showTeam")}</span>
+        <span className="text-xs text-pretty text-muted-foreground">{t("showTeamHint")}</span>
+      </label>
+    </div>
   );
 }

@@ -286,3 +286,24 @@ export async function assignTeamContact(
     ? "team.errors.assignLimit"
     : "team.errors.failed";
 }
+
+export async function getTeamShowTeam(orgId: string): Promise<boolean> {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("organizations")
+    .select("show_team")
+    .eq("id", orgId)
+    .maybeSingle();
+  return data?.show_team ?? false;
+}
+
+export async function setTeamShowTeam(orgId: string, on: boolean): Promise<boolean> {
+  await requireUser();
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("organizations")
+    .update({ show_team: on })
+    .eq("id", orgId)
+    .select("id");
+  return !error && (data?.length ?? 0) === 1;
+}

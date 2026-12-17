@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { REPORT_PERIODS, type ReportPeriod, TeamReport } from "@/components/team/team-report";
-import { listTeamReportContacts } from "@/lib/dal/team";
+import { getTeamShowTeam, listTeamReportContacts } from "@/lib/dal/team";
 import { buildTeamReport, periodStart } from "@/lib/team/report";
 import { getTranslations } from "next-intl/server";
 
@@ -16,6 +16,7 @@ import {
   MemberControls,
   RenameTeamForm,
   RevokeInviteButton,
+  ShowTeamToggle,
 } from "@/components/team/team-controls";
 import { Badge } from "@/components/ui/badge";
 import { displayPhone, formatDay } from "@/lib/contacts/format";
@@ -49,7 +50,10 @@ export default async function TeamPage({
   const team = teams.find((x) => x.id === ekip) ?? teams[0] ?? null;
   const detail = team ? await getTeamDetail(team) : null;
   const isAdmin = team ? team.role !== "member" : false;
-  const reportContacts = team && isAdmin ? await listTeamReportContacts(team.id) : [];
+  const [reportContacts, showTeam] =
+    team && isAdmin
+      ? await Promise.all([listTeamReportContacts(team.id), getTeamShowTeam(team.id)])
+      : [[], false];
   const since = periodStart(period === "tum" ? null : Number(period));
   const report = detail
     ? buildTeamReport(
@@ -126,6 +130,9 @@ export default async function TeamPage({
             <section className="flex flex-col gap-3 rounded-lg border border-border/60 p-6">
               <h2 className="text-sm font-medium">{t("nameLabel")}</h2>
               <RenameTeamForm orgId={team.id} name={team.name} />
+              <div className="pt-3">
+                <ShowTeamToggle orgId={team.id} on={showTeam} />
+              </div>
             </section>
           ) : null}
 

@@ -21,6 +21,7 @@ import {
   revokeTeamInvite,
   setMemberDepartment,
   setMemberRole,
+  setTeamShowTeam,
 } from "@/lib/dal/team";
 import { buildTeamInviteEmail } from "@/lib/email/team";
 import { CONTACT_EMAIL_FROM } from "@/lib/email/contact";
@@ -216,5 +217,13 @@ export async function assignContactAction(
   if (code) return failure(code);
   refresh();
   revalidatePath(routes.contacts);
+  return success();
+}
+
+export async function setShowTeamAction(orgId: string, on: boolean): Promise<ActionResult> {
+  if (!id.safeParse(orgId).success) return failure("team.errors.failed");
+  if (!(await adminTeam(orgId))) return failure("team.errors.failed");
+  if (!(await setTeamShowTeam(orgId, on === true))) return failure("team.errors.failed");
+  refresh();
   return success();
 }

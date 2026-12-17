@@ -56,3 +56,24 @@ export async function getAvatarUrl(avatarPath: string | null): Promise<string | 
 
   return data.publicUrl;
 }
+
+export type PublicTeam = {
+  name: string;
+  members: {
+    fullName: string;
+    title: string | null;
+    publicId: string;
+    avatarPath: string | null;
+    department: string | null;
+  }[];
+};
+
+/** "Ekibimiz": published teammates, only when the team turned the section on. */
+export const getPublicTeam = cache(async (publicId: string): Promise<PublicTeam | null> => {
+  if (!isValidPublicId(publicId)) return null;
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("get_public_team", { p_public_id: publicId });
+  if (error || !data || typeof data !== "object") return null;
+  const team = data as PublicTeam;
+  return Array.isArray(team.members) && team.members.length > 0 ? team : null;
+});

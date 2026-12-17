@@ -610,6 +610,10 @@
     "products": {
       "title": "Ürün ve Hizmetler",
       "open": "İncele"
+    },
+    "team": {
+      "title": "Ekibimiz",
+      "subtitle": "{team} ekibinden diğer kişiler"
     }
   },
   "profile": {
@@ -1419,7 +1423,9 @@
     "departmentPlaceholder": "Departman (ör. Satış)",
     "assignTo": "Sorumlu",
     "assigned": "Kişi atandı.",
-    "collectedByShort": "Toplayan: {name} · {date}"
+    "collectedByShort": "Toplayan: {name} · {date}",
+    "showTeam": "Profillerde \"Ekibimiz\" bölümünü göster",
+    "showTeamHint": "Açıkken her üyenin herkese açık profilinde, yayında olan diğer üyelerin adı, unvanı ve profil linki görünür."
   },
   "scan": {
     "title": "Kartvizit tara",

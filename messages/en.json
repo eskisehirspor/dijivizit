@@ -84,9 +84,19 @@
       "copyCompanyAddress": "Copy company address",
       "copyTaxNumber": "Copy tax number"
     },
-    "documents": { "title": "Documents" },
-    "products": { "title": "Products & Services", "open": "View" },
-    "skills": { "titles": { "expertise_areas": "Areas of expertise", "skills": "Skills" } },
+    "documents": {
+      "title": "Documents"
+    },
+    "products": {
+      "title": "Products & Services",
+      "open": "View"
+    },
+    "skills": {
+      "titles": {
+        "expertise_areas": "Areas of expertise",
+        "skills": "Skills"
+      }
+    },
     "footer": "<brand>Dijivizit · digital business card</brand> · <create>Create your own digital card</create> · <privacy>Privacy</privacy>",
     "leave": {
       "trigger": "Leave my details",
@@ -112,6 +122,10 @@
         "form": "Please check the highlighted fields.",
         "failed": "Your details couldn't be sent right now. Please try again later."
       }
+    },
+    "team": {
+      "title": "Our team",
+      "subtitle": "More people from {team}"
     }
   }
 }

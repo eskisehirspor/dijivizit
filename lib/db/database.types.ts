@@ -806,6 +806,7 @@ export type Database = {
           created_by: string | null
           id: string
           name: string
+          show_team: boolean
           updated_at: string
         }
         ComputedFields: never
@@ -814,6 +815,7 @@ export type Database = {
           created_by?: string | null
           id?: string
           name: string
+          show_team?: boolean
           updated_at?: string
         }
         Update: {
@@ -821,6 +823,7 @@ export type Database = {
           created_by?: string | null
           id?: string
           name?: string
+          show_team?: boolean
           updated_at?: string
         }
         Relationships: [
@@ -1115,6 +1118,7 @@ export type Database = {
         Returns: Json
       }
       get_public_card: { Args: { p_public_id: string }; Returns: Json }
+      get_public_team: { Args: { p_public_id: string }; Returns: Json }
       grant_pro_by_email: {
         Args: { p_days?: number; p_email: string }
         Returns: boolean

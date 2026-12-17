@@ -8,6 +8,7 @@ import { PublicBankCard } from "@/components/card/public-bank-card";
 import { PublicBillingCard } from "@/components/card/public-billing-card";
 import { PublicDocumentsSection } from "@/components/card/public-documents-section";
 import { PublicProductsSection } from "@/components/card/public-products-section";
+import { PublicTeamSection } from "@/components/card/public-team-section";
 import { PublicShareMenu } from "@/components/card/public-share-menu";
 import { PublicSkillsSection } from "@/components/card/public-skills-section";
 import { TrackProfileView } from "@/components/card/track-profile-view";
@@ -253,6 +254,8 @@ export async function PublicCardView({
         />
 
         <PublicProductsSection locale={locale} products={card.products} />
+
+        {preview ? null : <PublicTeamSection locale={locale} publicId={card.publicId} />}
 
         <PublicSkillsSection
           locale={locale}
