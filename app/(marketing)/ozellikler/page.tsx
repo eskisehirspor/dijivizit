@@ -86,7 +86,7 @@ const SECTIONS: Section[] = [
       `Ücretsiz planda ${FREE_CONTACT_LIMIT} kişi, Pro’da sınırsız`,
     ],
     shots: [
-      s("kanban", "Satış aşamalarına göre kanban görünümü", 800, 500),
+      s("kanban", "Satış aşamalarına göre kanban görünümü", 800, 330),
       s("kisi-listesi", "Aşama ve tutarlarla kişi listesi", 800, 700),
     ],
     pro: true,
@@ -149,7 +149,7 @@ const SECTIONS: Section[] = [
       "Logolu, renkli, noktalı QR kod; PNG ya da SVG indirme",
     ],
     shots: [
-      s("kampanya", "Fuar kampanyasının sonuç hunisi ve QR kaynakları", 800, 680),
+      s("kampanya", "Fuar kampanyasının sonuç hunisi ve QR kaynakları", 800, 575),
       s("logolu-qr", "Renk, nokta stili ve logo seçilen QR kod", 800, 405),
     ],
     pro: true,
