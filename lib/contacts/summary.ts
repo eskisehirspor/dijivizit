@@ -14,6 +14,16 @@ export type SummaryInput = {
   events: { date: string; kind: string }[];
 };
 
+const STAGE_TR: Record<string, string> = {
+  new: "Yeni",
+  contacted: "İletişime geçildi",
+  qualified: "Nitelikli",
+  meeting: "Görüşme",
+  proposal: "Teklif",
+  won: "Kazanıldı",
+  lost: "Kaybedildi",
+};
+
 export function summaryPrompt(input: SummaryInput): string {
   const notes = input.notes
     .slice(0, 20)
@@ -31,7 +41,7 @@ export function summaryPrompt(input: SummaryInput): string {
 Yalnızca bu kayıtlara dayan; kayıtlarda olmayan hiçbir bilgi, tarih ya da söz uydurma.
 
 Kişi: ${input.firstName}${input.title ? `, ${input.title}` : ""}${input.company ? ` (${input.company})` : ""}
-Aşama: ${input.stage}${input.dealValue ? ` · beklenen tutar ${input.dealValue} TL` : ""}${input.metWhere ? ` · tanışılan yer: ${input.metWhere}` : ""}
+Aşama: ${STAGE_TR[input.stage] ?? input.stage}${input.dealValue ? ` · beklenen tutar ${input.dealValue} TL` : ""}${input.metWhere ? ` · tanışılan yer: ${input.metWhere}` : ""}
 
 Notlar (yeniden eskiye):
 ${notes || "- yok"}
@@ -39,11 +49,11 @@ ${notes || "- yok"}
 Hatırlatmalar:
 ${followUps || "- yok"}
 
-Olaylar (yeniden eskiye; created, note_added, stage_changed, whatsapp_opened gibi):
+Olaylar (yeniden eskiye; sistem kodlarıdır, özette Türkçe ifade et):
 ${events || "- yok"}
 
 Yalnızca şu JSON'u döndür, başka metin yazma:
-{"summary": "2-3 cümlelik Türkçe özet: ne konuşuldu, şu an nerede", "nextStep": "tek cümle: kayıtlara göre mantıklı bir sonraki adım", "openQuestions": ["kayıtlarda eksik olan, sorulması gereken en fazla 2 şey"]}`;
+{"summary": "2-3 kısa cümlelik Türkçe özet: ne konuşuldu, şu an nerede (İngilizce kod kullanma)", "nextStep": "tek cümle: kayıtlara göre mantıklı bir sonraki adım", "openQuestions": ["kayıtlarda eksik olan, sorulması gereken en fazla 2 şey"]}`;
 }
 
 const clip = (max: number) =>
