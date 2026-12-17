@@ -1551,5 +1551,21 @@
       "rateLimited": "Çok hızlı denediniz, bir dakika sonra tekrar deneyin.",
       "mic": "Mikrofon başlatılamadı. Tarayıcıya mikrofon izni verin ya da klavyeyle yazın."
     }
+  },
+  "summary": {
+    "title": "AI özet",
+    "hint": "Notlar, hatırlatmalar ve geçmişten kısa bir özet ve sonraki adım önerisi. Telefon, e-posta ve soyad gönderilmez; özet kaydedilmez.",
+    "run": "Özetle",
+    "again": "Yeniden özetle",
+    "working": "Özetleniyor…",
+    "next": "Sonraki adım:",
+    "questions": "Eksik bilgiler:",
+    "disclaimer": "Yapay zekâ önerisidir; yalnızca bu kişinin kayıtlarına dayanır, yine de kontrol edin.",
+    "errors": {
+      "failed": "Özet çıkarılamadı. Biraz sonra tekrar deneyin.",
+      "unavailable": "AI özet şu an kullanılamıyor.",
+      "rateLimited": "Çok sık denediniz. Bir dakika sonra tekrar deneyin.",
+      "empty": "Özetlenecek kayıt yok. Önce bir not ekleyin."
+    }
   }
 }
