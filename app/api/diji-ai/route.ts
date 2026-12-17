@@ -69,12 +69,18 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: 3000,
+        // Short factual answers; thinking only adds latency here.
+        thinking: { type: "disabled" },
         system: dijiAiSystemPrompt(),
         messages: msgs,
       }),
     });
     if (!upstream.ok) {
-      console.error("Diji AI upstream failed:", upstream.status);
+      console.error(
+        "Diji AI upstream failed:",
+        upstream.status,
+        (await upstream.text()).slice(0, 300),
+      );
       return text("Diji AI şu an yanıt veremiyor. Biraz sonra tekrar deneyin.", 502);
     }
     const body = (await upstream.json()) as {
