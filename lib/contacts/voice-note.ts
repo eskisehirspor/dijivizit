@@ -50,8 +50,21 @@ Rules (write all text in Turkish):
 }
 
 const schema = z.object({
-  summary: z.string().trim().min(1).max(600),
-  details: z.array(z.string().trim().min(1).max(160)).max(5).catch([]),
+  summary: z
+    .string()
+    .trim()
+    .min(1)
+    .transform((v) => (v.length > 600 ? `${v.slice(0, 599)}…` : v)),
+  details: z
+    .array(z.string())
+    .catch([])
+    .transform((l) =>
+      l
+        .map((d) => d.trim())
+        .filter(Boolean)
+        .slice(0, 5)
+        .map((d) => d.slice(0, 160)),
+    ),
   tags: z
     .array(
       z
@@ -61,8 +74,8 @@ const schema = z.object({
         )
         .pipe(z.string().min(1).max(30)),
     )
-    .max(4)
-    .catch([]),
+    .catch([])
+    .transform((l) => l.slice(0, 4)),
   followUp: z
     .object({
       dueOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -71,7 +84,11 @@ const schema = z.object({
     .nullable()
     .catch(null),
   stage: z.enum(VOICE_STAGES).nullable().catch(null),
-  whatsappDraft: z.string().trim().max(600).catch(""),
+  whatsappDraft: z
+    .string()
+    .trim()
+    .catch("")
+    .transform((v) => v.slice(0, 600)),
 });
 
 /** Parses the model's answer; null when it is not usable. Follow-ups in the past are dropped. */

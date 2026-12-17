@@ -72,7 +72,7 @@ export async function analyzeVoiceNoteAction(
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 900,
+        max_tokens: 1600,
         messages: [
           {
             role: "user",
@@ -95,7 +95,10 @@ export async function analyzeVoiceNoteAction(
       body.content?.find((c) => c.type === "text")?.text ?? "",
       today,
     );
-    if (!suggestion) return failure("voice.errors.failed");
+    if (!suggestion) {
+      console.error("Voice note unparsable");
+      return failure("voice.errors.failed");
+    }
     return success(suggestion);
   } catch (error) {
     console.error("Voice note failed:", error instanceof Error ? error.name : "unknown");
