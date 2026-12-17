@@ -68,7 +68,7 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 900,
+        max_tokens: 3000,
         system: dijiAiSystemPrompt(),
         messages: msgs,
       }),
@@ -96,7 +96,7 @@ export async function POST(request: Request) {
         "content-type": "text/plain; charset=utf-8",
         "cache-control": "no-store",
         "x-content-type-options": "nosniff",
-        "x-diji-stop": `${body.stop_reason ?? "?"}/${body.usage?.output_tokens ?? "?"}`,
+        "x-diji-stop": `${body.stop_reason ?? "?"}/${body.usage?.output_tokens ?? "?"}/${(body.content ?? []).map((c) => c.type).join("+")}`,
       },
     });
   } catch {
