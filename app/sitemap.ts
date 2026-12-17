@@ -45,6 +45,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${MARKETING_ORIGIN}/ozellikler`,
+      lastModified: CONTENT_UPDATED,
+      changeFrequency: "monthly",
+      priority: 0.9,
+      images: [`${MARKETING_ORIGIN}/ozellikler/kanban.webp`],
+    },
+    {
       url: `${MARKETING_ORIGIN}/hakkimizda`,
       lastModified: CONTENT_UPDATED,
       changeFrequency: "monthly",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { APP_ORIGIN } from "@/lib/hosts";
 import { productImage } from "@/lib/marketing/products";
 import { FINISHES, PRICING, formatPrice } from "@/lib/orders/finishes";
 
@@ -78,7 +79,7 @@ export function SiteHeader() {
         </Link>
         <nav className="flex items-center gap-0.5 sm:gap-1 lg:gap-2">
           <Link
-            href="/#ozellikler"
+            href="/ozellikler"
             className="hidden rounded-full px-4 py-2 text-sm font-medium whitespace-nowrap text-neutral-800 transition-colors hover:bg-white/50 lg:inline-flex"
           >
             Özellikler
@@ -102,6 +103,12 @@ export function SiteHeader() {
           >
             İletişim
           </Link>
+          <a
+            href={`${APP_ORIGIN}/register`}
+            className="hidden rounded-full border border-neutral-300 bg-white/60 px-4 py-2 text-sm font-medium whitespace-nowrap text-neutral-950 transition-colors hover:bg-white md:inline-flex"
+          >
+            Ücretsiz başla
+          </a>
           <Link
             href="/siparis"
             className="rounded-full bg-neutral-950 px-3.5 py-2 text-sm font-medium whitespace-nowrap text-white transition-colors hover:bg-neutral-800 sm:px-4"

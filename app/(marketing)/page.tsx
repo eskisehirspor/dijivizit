@@ -120,18 +120,18 @@ const CAPTIONS: SequenceCaption[] = [
 const STEPS = [
   {
     n: "01",
-    title: "Profilini kur",
-    body: "Ad, unvan, iletişim, sosyal hesaplar, IBAN ve belgeler. Birkaç dakikada hazır.",
+    title: "Ücretsiz profilini kur",
+    body: "Ad, unvan, iletişim, sosyal hesaplar, IBAN ve belgeler. Birkaç dakikada hazır; link ve QR kodun hemen elinde.",
   },
   {
     n: "02",
-    title: "Kartını al",
-    body: "Metal NFC kartın profiline bağlı gelir. Kart hiç değişmez, içeriği sen değiştirirsin.",
+    title: "Dokun ya da okut",
+    body: "NFC kartı telefona dokundur ya da QR'ı okut. Profilin açılır, karşındaki seni tek dokunuşla rehberine kaydeder.",
   },
   {
     n: "03",
-    title: "Dokun ve paylaş",
-    body: "Telefona dokundur ya da QR'ı okut. Profilin anında açılır, uygulama gerekmez.",
+    title: "Panelde takip et",
+    body: "Bilgisini bırakan kişi listene düşer. Not al, aşamasını değiştir, hatırlatma kur; hangi fuarın müşteri getirdiğini gör.",
   },
 ];
 
@@ -241,6 +241,14 @@ export default function HomePage() {
             </p>
           </div>
           <FeatureShowcase />
+          <p className="mt-10">
+            <Link
+              href="/ozellikler"
+              className="inline-flex h-11 items-center rounded-full border border-neutral-300 bg-white px-6 text-sm font-medium transition-transform hover:bg-neutral-50 active:scale-[0.98]"
+            >
+              Tüm özellikler, gerçek ekranlarla
+            </Link>
+          </p>
         </div>
       </section>
 
