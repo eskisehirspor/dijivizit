@@ -1,4 +1,8 @@
 import Link from "next/link";
+
+import { REPORT_PERIODS, type ReportPeriod, TeamReport } from "@/components/team/team-report";
+import { listTeamReportContacts } from "@/lib/dal/team";
+import { buildTeamReport, periodStart } from "@/lib/team/report";
 import { getTranslations } from "next-intl/server";
 
 import { CardList, NewCardForm } from "@/components/cards/card-list";
@@ -30,9 +34,10 @@ const linkClass =
 export default async function TeamPage({
   searchParams,
 }: {
-  searchParams: Promise<{ ekip?: string }>;
+  searchParams: Promise<{ ekip?: string; donem?: string }>;
 }) {
-  const { ekip } = await searchParams;
+  const { ekip, donem } = await searchParams;
+  const period: ReportPeriod = REPORT_PERIODS.find((p) => p === donem) ?? "30";
   const user = await requireUser();
   const [t, teams, invites] = await Promise.all([
     getTranslations("team"),
@@ -42,6 +47,22 @@ export default async function TeamPage({
   const team = teams.find((x) => x.id === ekip) ?? teams[0] ?? null;
   const detail = team ? await getTeamDetail(team) : null;
   const isAdmin = team ? team.role !== "member" : false;
+  const reportContacts = team && isAdmin ? await listTeamReportContacts(team.id) : [];
+  const since = periodStart(period === "tum" ? null : Number(period));
+  const report = detail
+    ? buildTeamReport(
+        reportContacts,
+        detail.members.map((m) => m.userId),
+        since,
+      )
+    : null;
+  const reportHref = (p: ReportPeriod) => {
+    const q = new URLSearchParams();
+    if (team && teams.length > 1) q.set("ekip", team.id);
+    if (p !== "30") q.set("donem", p);
+    const str = q.toString();
+    return `${routes.team}${str ? `?${str}` : ""}#satis-raporu`;
+  };
   const base = clientEnv.NEXT_PUBLIC_SITE_URL;
 
   return (
@@ -195,6 +216,18 @@ export default async function TeamPage({
                 }))}
               />
             </section>
+          ) : null}
+
+          {isAdmin && report ? (
+            <div id="satis-raporu" className="scroll-mt-24">
+              <TeamReport
+                members={report.members}
+                total={report.total}
+                names={new Map(detail.members.map((m) => [m.userId, m.fullName || m.email]))}
+                period={period}
+                hrefFor={reportHref}
+              />
+            </div>
           ) : null}
 
           {isAdmin ? (

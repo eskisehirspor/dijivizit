@@ -1391,6 +1391,26 @@
       "inviteInvalid": "Davet geçersiz veya süresi dolmuş.",
       "lastOwner": "İşlem yapılamadı. Ekipte en az bir sahip kalmalı.",
       "failed": "İşlem yapılamadı. Lütfen tekrar deneyin."
+    },
+    "report": {
+      "title": "Satış raporu",
+      "body": "Ekip kartlarıyla toplanan kişiler, üyeye göre. Aşamalar ve tutarlar üyelerin kişi sayfasında girdiği değerlerdir.",
+      "period": "Dönem",
+      "periods": {
+        "30": "Son 30 gün",
+        "90": "Son 90 gün",
+        "tum": "Tümü"
+      },
+      "member": "Üye",
+      "cols": {
+        "contacts": "Kişi",
+        "open": "Açık",
+        "won": "Kazanılan",
+        "lost": "Kaybedilen",
+        "winRate": "Kazanma oranı"
+      },
+      "total": "Toplam",
+      "former": "Ayrılan üye"
     }
   },
   "scan": {

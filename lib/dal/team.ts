@@ -239,3 +239,14 @@ export async function deleteTeam(orgId: string): Promise<boolean> {
     .select("id");
   return !error && (data?.length ?? 0) === 1;
 }
+
+/** Contacts the team's cards collected, for the sales report (admins only via RLS). */
+export async function listTeamReportContacts(orgId: string) {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("contacts")
+    .select("profile_id, stage, deal_value, created_at")
+    .eq("org_id", orgId)
+    .limit(5000);
+  return data ?? [];
+}
