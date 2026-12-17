@@ -727,10 +727,10 @@ export const NEW_GUIDES: Guide[] = [
           "Fiyatlara KDV dahildir, kargo ücretsizdir. Kartla birlikte gelen 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartsız dijital kartvizit yıllık olarak peşin ödenir. Otomatik yenileme ve otomatik çekim yapılmaz.",
         ],
         list: [
-          `Mat siyah PVC NFC kart: ${formatTry(PVC_PRICE)}, ilk yıl profil dahil`,
-          `Koyu ya da açık ahşap NFC kart: ${formatTry(WOOD_PRICE)}, ilk yıl profil dahil`,
-          `Siyah, gümüş ya da gold metal NFC kart: ${formatTry(METAL_PRICE)}, ilk yıl profil dahil`,
-          `İlk yıldan sonra profil: aylık ${formatTry(PRICING.profileMonthlyFee)}`,
+          `Mat siyah PVC NFC kart: ${formatTry(PVC_PRICE)}, 1 yıl Pro dahil`,
+          `Koyu ya da açık ahşap NFC kart: ${formatTry(WOOD_PRICE)}, 1 yıl Pro dahil`,
+          `Siyah, gümüş ya da gold metal NFC kart: ${formatTry(METAL_PRICE)}, 1 yıl Pro dahil`,
+          `İlk yıldan sonra: profil ücretsiz planda devam eder; Pro isterseniz aylık ${formatTry(PRICING.profileMonthlyFee)}`,
           `Kartsız dijital kartvizit (link + QR): ücretsiz plan süresiz; Pro aylık ${formatTry(DIGITAL_MONTHLY)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin`,
           `${PRICING.bulkMinQuantity} ve üzeri adet: %${PRICING.bulkDiscountPercent} indirim`,
         ],
@@ -739,7 +739,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Örnek hesap: 3 yılda toplam maliyet",
         paragraphs: [
-          "Mat siyah PVC kartla başlayan biri için: kart 1.600 TL, ilk yıl profil dahil; ikinci ve üçüncü yıl 2 × 718,80 = 1.437,60 TL. Üç yılın toplamı 3.037,60 TL olur, yani yılda ortalama yaklaşık 1.013 TL.",
+          "Mat siyah PVC kartla başlayan biri için: kart 1.600 TL, ilk yıl Pro dahil. Sonraki yıllarda ücretsiz planda devam ederseniz ek ödeme yoktur; Pro'yu sürdürürseniz ikinci ve üçüncü yıl 2 × 718,80 = 1.437,60 TL, üç yılın toplamı 3.037,60 TL olur.",
           "Kartsız dijital kartvizitte aynı üç yıl 3 × 718,80 = 2.156,40 TL tutar. Fiziksel kart istemiyorsanız daha düşük maliyetli seçenek budur; yüz yüze tanışmalarınız çoksa kart, karşı tarafın sizi saniyeler içinde kaydetmesini sağlar.",
         ],
       },
@@ -2683,7 +2683,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "NFC etiket mi, NFC kartvizit mi?",
         paragraphs: [
           "Boş bir etiket alıp içine kendi web adresinizi yazmak mümkündür; ancak o zaman adresin açtığı sayfayı, sayfanın güncel kalmasını ve etiket kaybolduğunda ne olacağını da sizin düşünmeniz gerekir. NFC kartvizitte kart, dijital profil ve QR kod birlikte gelir.",
-          `Dijivizit kartları mat siyah PVC, ahşap ve metal olarak üretilir; PVC ${formatTry(PVC_PRICE)}, ahşap ${formatTry(WOOD_PRICE)}, metal ${formatTry(METAL_PRICE)}'dir ve ilk yıl dijital profil ücretsizdir. Profilinizi panelden güncellersiniz, kart kaybolursa panelden kapatırsınız. Dijivizit ayrı NFC çıkartma satmaz.`,
+          `Dijivizit kartları mat siyah PVC, ahşap ve metal olarak üretilir; PVC ${formatTry(PVC_PRICE)}, ahşap ${formatTry(WOOD_PRICE)}, metal ${formatTry(METAL_PRICE)}'dir ve kartla 1 yıl Pro dahildir, sonra profil ücretsiz planda çalışmaya devam eder. Profilinizi panelden güncellersiniz, kart kaybolursa panelden kapatırsınız. Dijivizit ayrı NFC çıkartma satmaz.`,
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },

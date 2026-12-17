@@ -6,13 +6,7 @@
  */
 import { FREE_CONTACT_LIMIT } from "@/lib/plan";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
-import {
-  PRICING,
-  PROMISES,
-  formatTry,
-  isDigital,
-  type Finish,
-} from "@/lib/orders/finishes";
+import { PRICING, PROMISES, formatTry, isDigital, type Finish } from "@/lib/orders/finishes";
 
 export function productUrl(finish: Finish): string {
   return `${MARKETING_ORIGIN}/kartvizit/${finish.slug}`;

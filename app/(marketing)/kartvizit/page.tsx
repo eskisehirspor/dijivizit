@@ -115,7 +115,7 @@ export default function ProductsPage() {
       <section className="mt-20 flex max-w-3xl flex-col gap-4 border-t border-border/60 pt-16">
         <h2 className="text-2xl font-semibold tracking-tight">NFC kartvizit fiyat tablosu</h2>
         <p className="leading-relaxed text-pretty text-foreground/85">
-          Fiyatlar kart başınadır; KDV, kargo ve ilk yıl dijital profil dahildir.{" "}
+          Fiyatlar kart başınadır; KDV, kargo ve 1 yıl Dijivizit Pro dahildir.{" "}
           {PRICING.bulkMinQuantity} ve üzeri adette kart başına %{PRICING.bulkDiscountPercent}{" "}
           indirim uygulanır.
         </p>

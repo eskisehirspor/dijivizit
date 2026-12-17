@@ -118,7 +118,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "NFC kartvizit fiyatları ne kadar?",
-        a: `Mat siyah PVC NFC kartvizit ${formatTry(PVC_PRICE)}, koyu ve açık ahşap ${formatTry(WOOD_PRICE)}, siyah, gümüş ve gold metal NFC kartvizit ${formatTry(METAL_PRICE)}'dir. Fiyatlara KDV, kargo ve ilk yıl dijital profil dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
+        a: `Mat siyah PVC NFC kartvizit ${formatTry(PVC_PRICE)}, koyu ve açık ahşap ${formatTry(WOOD_PRICE)}, siyah, gümüş ve gold metal NFC kartvizit ${formatTry(METAL_PRICE)}'dir. Fiyatlara KDV, kargo ve 1 yıl Dijivizit Pro dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
       },
     ],
     guides: [
