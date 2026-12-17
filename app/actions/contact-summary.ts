@@ -63,7 +63,7 @@ export async function summarizeContactAction(
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 600,
+        max_tokens: 1200,
         messages: [{ role: "user", content: prompt }],
       }),
     }).finally(() => clearTimeout(timer));
@@ -72,7 +72,9 @@ export async function summarizeContactAction(
       return failure("summary.errors.failed");
     }
     const body = (await res.json()) as { content?: { type: string; text?: string }[] };
-    const summary = parseSummary(body.content?.find((c) => c.type === "text")?.text ?? "");
+    const text = body.content?.find((c) => c.type === "text")?.text ?? "";
+    const summary = parseSummary(text);
+    if (!summary) console.error("Contact summary unparsable, length:", text.length);
     return summary ? success(summary) : failure("summary.errors.failed");
   } catch (error) {
     console.error("Contact summary failed:", error instanceof Error ? error.name : "unknown");

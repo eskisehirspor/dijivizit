@@ -46,13 +46,30 @@ Yalnızca şu JSON'u döndür, başka metin yazma:
 {"summary": "2-3 cümlelik Türkçe özet: ne konuşuldu, şu an nerede", "nextStep": "tek cümle: kayıtlara göre mantıklı bir sonraki adım", "openQuestions": ["kayıtlarda eksik olan, sorulması gereken en fazla 2 şey"]}`;
 }
 
+const clip = (max: number) =>
+  z
+    .string()
+    .trim()
+    .min(1)
+    .transform((v) => (v.length > max ? `${v.slice(0, max - 1)}…` : v));
+
+/** Lenient: long answers are clipped rather than thrown away. */
 const schema = z.object({
-  summary: z.string().trim().min(1).max(700),
-  nextStep: z.string().trim().min(1).max(300),
-  openQuestions: z.array(z.string().trim().min(1).max(200)).max(3).default([]),
+  summary: clip(900),
+  nextStep: clip(400),
+  openQuestions: z
+    .array(z.string())
+    .default([])
+    .transform((list) =>
+      list
+        .map((q) => q.trim())
+        .filter(Boolean)
+        .slice(0, 3)
+        .map((q) => q.slice(0, 240)),
+    ),
 });
 
-export type ContactSummary = z.infer<typeof schema>;
+export type ContactSummary = z.output<typeof schema>;
 
 export function parseSummary(text: string): ContactSummary | null {
   const match = text.match(/\{[\s\S]*\}/);

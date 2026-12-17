@@ -5,15 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
-      - name: Tail worker errors for 120s (messages only)
+      - name: Tail worker logs for 150s (AI lines only)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          timeout 120 npx -y wrangler@4 tail dijivizit --format json > /tmp/t.json || true
-          node -e '
-            const lines=require("fs").readFileSync("/tmp/t.json","utf8").split("\n").filter(Boolean);
-            for (const l of lines) { try { const e=JSON.parse(l);
-              for (const log of e.logs||[]) { const m=log.message.join(" "); if (/summary|Voice|scan/i.test(m)) console.log("::notice::"+m.slice(0,300)); }
-              for (const ex of e.exceptions||[]) console.log("::notice::EXC "+(ex.name+": "+ex.message).slice(0,300));
-            } catch {} }'
+          timeout 150 npx -y wrangler@4 tail dijivizit --format pretty > /tmp/t.txt 2>&1 || true
+          grep -iE "summary|voice|anthropic|exception|error" /tmp/t.txt | cut -c1-300 | sed 's/^/::notice::/' | head -40

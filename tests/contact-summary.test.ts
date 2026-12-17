@@ -31,3 +31,14 @@ describe("contact summary", () => {
     expect(parseSummary('{"summary":""}')).toBeNull();
   });
 });
+
+describe("contact summary limits", () => {
+  it("clips long answers instead of failing", () => {
+    const long = "a".repeat(2000);
+    const r = parseSummary(
+      JSON.stringify({ summary: long, nextStep: "x", openQuestions: ["1", "2", "3", "4"] }),
+    );
+    expect(r?.summary.length).toBe(900);
+    expect(r?.openQuestions).toHaveLength(3);
+  });
+});
