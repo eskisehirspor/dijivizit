@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { LegalLinks } from "@/components/legal/legal-links";
 import { Analytics } from "@/components/marketing/analytics";
 import { CONSENT_KEY } from "@/lib/analytics";
+import { DijiAi } from "@/components/marketing/diji-ai";
 import { SiteHeader } from "@/components/marketing/site-header";
 import { CONTACT } from "@/lib/contact";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
@@ -81,6 +82,7 @@ export default async function MarketingLayout({ children }: { children: React.Re
       <Analytics />
       <SiteHeader />
       <main className="flex-1">{children}</main>
+      <DijiAi />
 
       <footer className="border-t border-border/60">
         <div className="mx-auto grid w-full max-w-6xl gap-8 px-6 py-12 text-sm sm:grid-cols-[1fr_auto] sm:items-end">

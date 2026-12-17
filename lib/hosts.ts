@@ -59,7 +59,7 @@ export function shouldPassThroughOnMarketingHost(pathname: string): boolean {
   }
 
   // First-party site analytics beacon and the Shopier webhook.
-  if (pathname === "/api/t") {
+  if (pathname === "/api/t" || pathname === "/api/diji-ai") {
     return true;
   }
 

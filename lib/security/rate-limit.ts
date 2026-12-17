@@ -11,7 +11,7 @@ type Limiter = { limit: (options: { key: string }) => Promise<{ success: boolean
  * the request is allowed, so a limiter outage never blocks real customers.
  */
 export async function allowRequest(
-  binding: "FORM_LIMITER" | "CARD_LIMITER",
+  binding: "FORM_LIMITER" | "CARD_LIMITER" | "AI_LIMITER",
   key: string,
 ): Promise<boolean> {
   try {
