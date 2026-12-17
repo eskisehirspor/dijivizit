@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
 import { StageSelect } from "@/components/contacts/pipeline-controls";
+import { WeeklyDigestToggle } from "@/components/contacts/weekly-digest-toggle";
 import { PlanBanner } from "@/components/plan/plan-banner";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -107,6 +108,7 @@ export default async function ContactsPage({
       </div>
 
       <PlanBanner plan={plan} />
+      <WeeklyDigestToggle on={plan.weeklyDigest} />
 
       {summary.total > 0 ? (
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border/60 bg-border/60 sm:grid-cols-4">

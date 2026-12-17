@@ -985,6 +985,7 @@ export type Database = {
           title: string | null
           updated_at: string
           vanity_slug: string | null
+          weekly_digest: boolean
         }
         ComputedFields: never
         Insert: {
@@ -1006,6 +1007,7 @@ export type Database = {
           title?: string | null
           updated_at?: string
           vanity_slug?: string | null
+          weekly_digest?: boolean
         }
         Update: {
           about?: string | null
@@ -1026,6 +1028,7 @@ export type Database = {
           title?: string | null
           updated_at?: string
           vanity_slug?: string | null
+          weekly_digest?: boolean
         }
         Relationships: []
       }

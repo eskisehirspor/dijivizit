@@ -1296,6 +1296,11 @@
         "rateLimited": "Çok sık denediniz. Birkaç dakika sonra tekrar deneyin.",
         "saveFailed": "Kişiler kaydedilemedi. Lütfen tekrar deneyin."
       }
+    },
+    "digest": {
+      "label": "Haftalık takip özeti",
+      "hint": "Her pazartesi sabahı, 14 gündür dokunmadığın açık kişileri ve geciken hatırlatmaları e-postayla gönderir. Yapılacak bir şey yoksa e-posta gelmez.",
+      "failed": "Ayar kaydedilemedi."
     }
   },
   "cards": {

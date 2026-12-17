@@ -1,0 +1,36 @@
+name: Weekly digest
+
+# Mondays 08:30 Istanbul (05:30 UTC): contacts nobody followed up with.
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only log, send nothing"
+        type: boolean
+        default: true
+
+concurrency:
+  group: weekly-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Send weekly digests
+        env:
+          SUPABASE_URL: https://mtspxgxgtvivkrbvlbuq.supabase.co
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: node scripts/weekly-digest.mjs

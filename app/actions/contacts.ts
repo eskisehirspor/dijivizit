@@ -22,7 +22,7 @@ import {
   setOwnFollowUpDone,
   updateOwnContact,
 } from "@/lib/dal/contacts";
-import { getOwnPlan } from "@/lib/dal/plan";
+import { getOwnPlan, setOwnWeeklyDigest } from "@/lib/dal/plan";
 import { routes } from "@/lib/routes";
 
 async function proOnly(): Promise<ActionResult | null> {
@@ -235,5 +235,12 @@ export async function deleteTemplateAction(templateId: string): Promise<ActionRe
   const ok = await deleteOwnTemplate(templateId);
   if (!ok) return failure("contacts.errors.saveFailed");
   revalidatePath(routes.messageTemplates);
+  return success();
+}
+
+export async function setWeeklyDigestAction(on: boolean): Promise<ActionResult> {
+  const ok = await setOwnWeeklyDigest(on === true);
+  if (!ok) return failure("contacts.digest.failed");
+  revalidatePath(routes.contacts);
   return success();
 }
