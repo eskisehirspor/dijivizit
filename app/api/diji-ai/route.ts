@@ -27,7 +27,7 @@ const text = (msg: string, status: number) =>
 
 /**
  * Diji AI: answers questions about Dijivizit from a fixed knowledge base.
- * Streams plain text. Stores nothing; only the conversation goes to the model.
+ * Returns plain text. Stores nothing; only the conversation goes to the model.
  */
 export async function POST(request: Request) {
   if (!serverEnv.ANTHROPIC_API_KEY) return text("Diji AI şu an kullanılamıyor.", 503);
@@ -57,9 +57,8 @@ export async function POST(request: Request) {
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 30_000);
-  let upstream: Response;
   try {
-    upstream = await fetch("https://api.anthropic.com/v1/messages", {
+    const upstream = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       signal: controller.signal,
       headers: {
@@ -69,79 +68,38 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 700,
-        stream: true,
+        max_tokens: 900,
         system: dijiAiSystemPrompt(),
         messages: msgs,
       }),
     });
+    if (!upstream.ok) {
+      console.error("Diji AI upstream failed:", upstream.status);
+      return text("Diji AI şu an yanıt veremiyor. Biraz sonra tekrar deneyin.", 502);
+    }
+    const body = (await upstream.json()) as {
+      content?: { type: string; text?: string }[];
+      stop_reason?: string;
+    };
+    const answer = (body.content ?? [])
+      .filter((c) => c.type === "text")
+      .map((c) => c.text ?? "")
+      .join("")
+      .trim();
+    if (body.stop_reason && body.stop_reason !== "end_turn") {
+      console.error("Diji AI stopped:", body.stop_reason);
+    }
+    if (!answer) return text("Diji AI şu an yanıt veremiyor. Biraz sonra tekrar deneyin.", 502);
+    return new Response(answer, {
+      headers: {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "no-store",
+        "x-content-type-options": "nosniff",
+      },
+    });
   } catch {
-    clearTimeout(timer);
     return text("Diji AI şu an yanıt veremiyor. Biraz sonra tekrar deneyin.", 502);
-  }
-  if (!upstream.ok || !upstream.body) {
+  } finally {
     clearTimeout(timer);
-    console.error("Diji AI upstream failed:", upstream.status);
-    return text("Diji AI şu an yanıt veremiyor. Biraz sonra tekrar deneyin.", 502);
   }
-
-  const decoder = new TextDecoder();
-  const encoder = new TextEncoder();
-  const reader = upstream.body.getReader();
-  const debug = new URL(request.url).searchParams.has("debug");
-  let stopReason = "none";
-  const stream = new ReadableStream<Uint8Array>({
-    async pull(ctrl) {
-      let buffer = "";
-      try {
-        for (;;) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          buffer += decoder.decode(value, { stream: true });
-          let nl;
-          while ((nl = buffer.indexOf("\n")) !== -1) {
-            const line = buffer.slice(0, nl).trim();
-            buffer = buffer.slice(nl + 1);
-            if (!line.startsWith("data:")) continue;
-            try {
-              const evt = JSON.parse(line.slice(5)) as {
-                type?: string;
-                delta?: { type?: string; text?: string; stop_reason?: string };
-                usage?: { output_tokens?: number };
-                error?: { type?: string };
-              };
-              if (evt.type === "content_block_delta" && evt.delta?.type === "text_delta") {
-                ctrl.enqueue(encoder.encode(evt.delta.text ?? ""));
-              } else if (evt.type === "message_delta" && evt.delta?.stop_reason) {
-                stopReason = `${evt.delta.stop_reason}/${evt.usage?.output_tokens ?? "?"}`;
-              } else if (evt.type === "error") {
-                stopReason = `error/${evt.error?.type ?? "?"}`;
-              }
-            } catch {
-              /* partial or non-JSON line */
-            }
-          }
-        }
-      } finally {
-        clearTimeout(timer);
-        if (stopReason !== "none" && !stopReason.startsWith("end_turn")) {
-          console.error("Diji AI stopped:", stopReason);
-        }
-        if (debug) ctrl.enqueue(encoder.encode(`\n[${stopReason}]`));
-        ctrl.close();
-      }
-    },
-    cancel() {
-      clearTimeout(timer);
-      void reader.cancel();
-    },
-  });
-
-  return new Response(stream, {
-    headers: {
-      "content-type": "text/plain; charset=utf-8",
-      "cache-control": "no-store",
-      "x-content-type-options": "nosniff",
-    },
-  });
 }
