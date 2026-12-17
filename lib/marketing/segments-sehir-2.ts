@@ -45,7 +45,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Adana'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit Eskişehir'dedir; Adana'da şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kart beklemeden başlamak isterseniz kartsız dijital kartvizit 2 saat içinde e-postanıza gelir; link ve QR kodu hemen paylaşırsınız. Saha ekipleri için 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden temsilcilere atanır.",
+          "Kart beklemeden başlamak isterseniz kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; link ve QR kodu hemen paylaşırsınız. Saha ekipleri için 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden temsilcilere atanır.",
         ],
       },
     ],
@@ -120,7 +120,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Mersin'e sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Mersin'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kartlar mat siyah PVC, ahşap ve metal seçenekleriyle gelir; kartsız dijital kartvizit ise 2 saat içinde e-postanıza gelir. Lojistik ve ihracat ekipleri için 10 ve üzeri adette %20 indirim uygulanır; çalışan değiştiğinde kart ekip panelinden yeni kişiye devredilir.",
+          "Kartlar mat siyah PVC, ahşap ve metal seçenekleriyle gelir; kartsız dijital kartvizit ise ücretsiz hesap açınca hemen hazır olur. Lojistik ve ihracat ekipleri için 10 ve üzeri adette %20 indirim uygulanır; çalışan değiştiğinde kart ekip panelinden yeni kişiye devredilir.",
         ],
       },
     ],
@@ -193,7 +193,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Gaziantep'e sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Gaziantep'te şubesi ya da bayisi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır. Fuara yetişmesi gereken durumlarda kartsız dijital kartvizit 2 saat içinde e-postanıza gelir; sonradan karta geçtiğinizde link ve QR kod aynı kalır.",
+          "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır. Fuara yetişmesi gereken durumlarda kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; sonradan karta geçtiğinizde link ve QR kod aynı kalır.",
         ],
       },
     ],
@@ -264,7 +264,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Kayseri'ye sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -340,7 +340,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Samsun'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Samsun'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kart istemeyenler için kartsız dijital kartvizit aylık 59,90 TL'dir; yıllık 718,80 TL olarak peşin ödenir ve 2 saat içinde e-postanıza gelir. 10 ve üzeri adetteki ekip siparişlerinde %20 indirim uygulanır.",
+          "Kart istemeyenler için kartsız dijital kartvizit ücretsiz planla hemen kullanılır; Pro yıllık 718,80 TL'dir. 10 ve üzeri adetteki ekip siparişlerinde %20 indirim uygulanır.",
         ],
       },
     ],
@@ -414,7 +414,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Trabzon'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Trabzon'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir; sezon başında hızlı başlamak isteyen turizm işletmeleri için uygundur. Ekip siparişlerinde 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden yönetilir.",
+          "Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; sezon başında hızlı başlamak isteyen turizm işletmeleri için uygundur. Ekip siparişlerinde 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden yönetilir.",
         ],
       },
     ],
@@ -481,7 +481,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Denizli'ye sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Denizli'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden temsilcilere atanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden temsilcilere atanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -496,7 +496,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -557,7 +557,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Sakarya'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Sakarya'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adette %20 indirim uygulanır. Kart beklemeden başlamak isteyen çalışanlar için kartsız dijital kartvizit 2 saat içinde e-postaya gelir.",
+          "10 ve üzeri adette %20 indirim uygulanır. Kart beklemeden başlamak isteyen çalışanlar için kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -641,7 +641,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Fuara yetişmesi gereken acil bir ihtiyacımız var, ne yapabiliriz?",
-        a: "Kartsız dijital kartvizitle başlayabilirsiniz: link ve QR kod 2 saat içinde e-postanıza gelir. Sonradan karta geçtiğinizde link ve QR kod aynı kalır.",
+        a: "Kartsız dijital kartvizitle başlayabilirsiniz: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Sonradan karta geçtiğinizde link ve QR kod aynı kalır.",
       },
       {
         q: "Çalışan kartını kaybederse ne yaparız?",
@@ -698,7 +698,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Muğla'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Muğla'da şubesi yoktur; siparişler online verilir ve kartlar Bodrum'dan Fethiye'ye ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Sezon açılışına yetişmesi gereken durumlarda kartsız dijital kartvizit 2 saat içinde e-postanıza gelir. 10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır.",
+          "Sezon açılışına yetişmesi gereken durumlarda kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur. 10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır.",
         ],
       },
     ],
@@ -766,7 +766,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Manisa'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Manisa'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Satış ve tedarik ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden çalışanlara atanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Satış ve tedarik ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden çalışanlara atanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -781,7 +781,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -839,7 +839,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Balıkesir'e sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Balıkesir'de şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -854,7 +854,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Fiyat listemiz değişince kartları yeniden bastırmamız gerekir mi?",
@@ -907,7 +907,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Aydın'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Aydın'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -922,7 +922,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -980,7 +980,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Hatay'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Hatay'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -995,7 +995,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -1052,7 +1052,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Diyarbakır'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Diyarbakır'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -1067,7 +1067,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -1123,7 +1123,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Malatya'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Malatya'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -1138,7 +1138,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık ödenir.",
+        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",

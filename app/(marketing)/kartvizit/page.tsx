@@ -16,7 +16,7 @@ const woodPrice = FINISHES.find((f) => f.material === "wood")!.price;
 const pvcPrice = FINISHES.find((f) => f.material === "pvc")!.price;
 
 const TITLE = "NFC Kartvizit: Fiyatlar, Metal, Ahşap ve PVC (2026) | Dijivizit";
-const DESCRIPTION = `NFC kartvizit fiyatları: metal ${formatTry(metalPrice)}, ahşap ${formatTry(woodPrice)}, PVC ${formatTry(pvcPrice)}, kartsız dijital aylık 59,90 TL. KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
+const DESCRIPTION = `NFC kartvizit fiyatları: metal ${formatTry(metalPrice)}, ahşap ${formatTry(woodPrice)}, PVC ${formatTry(pvcPrice)}, kartsız dijital ücretsiz. KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -76,8 +76,8 @@ export default function ProductsPage() {
         </h1>
         <p className="text-lg text-muted-foreground">
           Metal, ahşap ya da mat siyah PVC: altı seçenek. Her kartta NFC çip ve dijital profil;
-          profil linki ve QR kod da sizde. Kart istemeyenler için kartsız dijital kartvizit: link +
-          QR, aylık 59,90 TL (yıllık 718,80 TL).
+          profil linki ve QR kod da sizde. Kart istemeyenler için dijital kartvizit: link + QR,
+          ücretsiz planla süresiz ücretsiz.
         </p>
         <PromiseStrip className="pt-2" />
       </div>

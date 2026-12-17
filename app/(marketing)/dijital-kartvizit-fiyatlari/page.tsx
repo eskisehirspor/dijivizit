@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { MARKETING_ORIGIN } from "@/lib/hosts";
-import { FREE_PERIOD } from "@/lib/marketing/card-cost";
 import { productFeatures } from "@/lib/marketing/products";
 import {
   CARD_FINISHES,
@@ -30,7 +29,7 @@ const minCard = Math.min(...CARD_FINISHES.map((f) => f.price));
 const maxCard = Math.max(...CARD_FINISHES.map((f) => f.price));
 
 const TITLE = "Dijital Kartvizit Fiyatları 2026: NFC, Metal, Ahşap | Dijivizit";
-const DESCRIPTION = `Dijital kartvizit fiyatları: NFC kart ${formatTry(minCard)}–${formatTry(maxCard)}, kartsız aylık ${fee}. Profil ${FREE_PERIOD} ücretsiz, KDV dahil, kargo ücretsiz, ${bulk}.`;
+const DESCRIPTION = `Dijital kartvizit fiyatları: NFC kart ${formatTry(minCard)}–${formatTry(maxCard)}, ücretsiz plan süresiz, Pro aylık ${fee}. Kartla 1 yıl Pro dahil, KDV dahil, kargo ücretsiz, ${bulk}.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -74,7 +73,7 @@ const FAQ = [
   },
   {
     q: "Dijital kartvizitin aylık ücreti var mı?",
-    a: `NFC kartla birlikte dijital profil ${FREE_PERIOD} ücretsizdir. Sonrasında aylık ${fee} ile devam edebilirsin. Otomatik çekim yapılmaz; devam edip etmemeye sen karar verirsin.`,
+    a: `NFC kartla birlikte 1 yıl Pro dahildir. Sonrasında profilin ve kartın ücretsiz planda çalışmaya devam eder; Pro'yu sürdürmek istersen aylık ${fee}. Otomatik çekim yapılmaz.`,
   },
   {
     q: "Toplu siparişte indirim var mı?",
@@ -82,7 +81,7 @@ const FAQ = [
   },
   {
     q: "Kargo ve teslimat ücretli mi?",
-    a: `Kargo ücretsizdir. Kartlar ${PROMISES.deliveryHours} saat içinde teslim edilir; kartsız dijital kartvizitte link ve QR kod ${PROMISES.digitalDeliveryHours} saat içinde e-postana gelir.`,
+    a: `Kargo ücretsizdir. Kartlar ${PROMISES.deliveryHours} saat içinde teslim edilir; kartsız dijital kartvizitte link ve QR kod ücretsiz hesap açınca anında hazırdır.`,
   },
   {
     q: "Kart çalışmazsa ya da vazgeçersem ne olur?",
@@ -145,9 +144,9 @@ export default function PricesPage() {
         <p className="text-lg leading-relaxed text-pretty text-muted-foreground sm:text-xl">
           Dijivizit&apos;te NFC kartvizit {formatTry(PVC.price)} (mat siyah PVC),{" "}
           {formatTry(WOOD.price)} (ahşap) ve {formatTry(METAL.price)} (metal); kartsız dijital
-          kartvizit aylık {fee}. Fiyatlara KDV dahildir, kargo ücretsizdir. Kart bir kez ödenir,
-          dijital profil {FREE_PERIOD} ücretsizdir, sonra aylık {fee}; otomatik çekim yoktur. {bulk}{" "}
-          uygulanır.
+          kartvizitin ücretsiz planı süresizdir, Pro aylık {fee}. Fiyatlara KDV dahildir, kargo
+          ücretsizdir. Kart bir kez ödenir ve 1 yıl Pro dahildir; sonra ücretsiz planda devam eder,
+          otomatik çekim yoktur. {bulk} uygulanır.
         </p>
       </header>
 
@@ -223,13 +222,15 @@ export default function PricesPage() {
         <section className="flex flex-col gap-4">
           <h2 className="text-2xl font-semibold tracking-tight">Abonelik nasıl işliyor?</h2>
           <p className={prose}>
-            NFC kart tek seferlik ödenir. Kartla birlikte gelen dijital profil (rehbere kaydet,
-            bilgi bırakma formu, analitik) {FREE_PERIOD} ücretsizdir. Süre dolunca devam etmek
-            istersen aylık {fee} ödersin. Otomatik çekim yapılmaz.
+            Dijital profil, link, QR kod, bilgi bırakma formu ve 25 kişilik kişi listesi ücretsiz
+            planda süresizdir. NFC kart tek seferlik ödenir ve 1 yıl Pro (sınırsız kişi, satış
+            aşamaları, kampanyalar, AI sesli not) dahildir. Süre dolunca kartın ücretsiz planda
+            çalışmaya devam eder; Pro&apos;yu sürdürmek istersen aylık {fee}. Otomatik çekim
+            yapılmaz.
           </p>
           <p className={prose}>
-            Kart istemiyorsan kartsız dijital kartvizit yıllık {formatTry(PRICING.digitalYearlyFee)}{" "}
-            (aylık {fee}) ile link ve QR kod verir. Daha fazlası için{" "}
+            Kart istemiyorsan ücretsiz planla başlayabilir, Pro&apos;yu yıllık{" "}
+            {formatTry(PRICING.digitalYearlyFee)} (aylık {fee}) ile alabilirsin. Daha fazlası için{" "}
             <Link href="/rehber/dijital-kartvizit-aylik-ucret-var-mi" className={link}>
               dijital kartvizitin aylık ücreti var mı?
             </Link>
@@ -270,10 +271,11 @@ export default function PricesPage() {
           {YEARS} yıllık toplam maliyet örneği
         </h2>
         <p className={`max-w-3xl ${prose}`}>
-          Kart bedeli, ücretsiz{" "}
+          Kart bedeli ve dahil olan{" "}
           {PRICING.profileFreeYears === 1 ? "ilk yıldan" : `ilk ${PRICING.profileFreeYears} yıldan`}{" "}
-          sonraki profil ücretleriyle birlikte. Kartsız seçenekte {YEARS} yıllık ödeme; ekip
-          indirimi yalnızca ilk yıla uygulandı.
+          sonra Pro&apos;ya devam edildiği varsayımıyla. Pro&apos;yu sürdürmezsen kart ücretsiz
+          planda çalışır ve toplam yalnızca kart bedelidir. Kartsız seçenekte {YEARS} yıllık ödeme;
+          ekip indirimi yalnızca ilk yıla uygulandı.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-border/60">
           <table className="w-full text-left tabular-nums sm:min-w-[520px]">

@@ -57,7 +57,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Emlak ofisleri için sipariş",
         paragraphs: [
           "Birkaç danışmanla çalışan ofisler kartları ekip panelinden yönetir. Bir danışman ayrıldığında kart yeniden basılmaz; kartın kimin profilini açacağını değiştirir, kartı yeni danışmana verirsiniz. Ofis kartlarından gelen kişileri de tek listede görürsünüz.",
-          "10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Fiziksel kart istemeyen danışmanlar için kartsız dijital kartvizit var: link ve QR kod 2 saat içinde e-postayla gelir.",
+          "10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Fiziksel kart istemeyen danışmanlar için kartsız dijital kartvizit var: ücretsiz hesap açınca link ve QR kod hemen hazır olur.",
         ],
       },
     ],
@@ -134,7 +134,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Hangi kart, nasıl teslim?",
         paragraphs: [
           "Koyu ve açık ahşap kartlar sıcak bir görünüm verir; mat siyah, gümüş ve gold metal kartlar daha resmîdir; mat siyah PVC ise hafif ve sadedir. Metal ve ahşap kartlarda logo lazerle işlenir, baskı olmadığı için silinmez; adınız ve unvanınız profilde yer alır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Yalnızca online çalışıyorsanız kartsız dijital kartvizit yeterli olabilir: link ve QR kod 2 saat içinde e-postanıza gelir; Instagram biyografinize ve e-posta imzanıza eklersiniz. Aylık 59,90 TL'dir, yıllık 718,80 TL olarak peşin ödenir.",
+          "Yalnızca online çalışıyorsanız kartsız dijital kartvizit yeterli olabilir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur; Instagram biyografinize ve e-posta imzanıza eklersiniz. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
         ],
       },
     ],
@@ -388,7 +388,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Kaç günde teslim edilir?",
-        a: "Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Kartsız dijital kartvizit ise 2 saat içinde e-postayla gelir.",
+        a: "Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Kartsız dijital kartvizit ise ücretsiz hesap açınca hemen hazır olur.",
       },
     ],
     guides: ["kartvizite-ne-yazilir", "qr-kod-kartvizit", "kurumsal-dijital-kartvizit"],
@@ -439,7 +439,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Kart seçimi ve teslimat",
         paragraphs: [
           "Ahşap kartlar sıcak ve sakin bir görünüm verir, mat siyah metal ise sadedir. Kartın üzerinde adınız yazmaz, yalnızca logo ve temassız işareti bulunur; adınız, unvanınız ve geri kalan her şey profilde durur. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Danışmanlık merkezleri psikologların kartlarını ekip panelinden yönetir; 10 ve üzeri adette %20 indirim uygulanır. Yalnızca online çalışıyorsanız kartsız dijital kartvizit (link ve QR kod) 2 saat içinde e-postanıza gelir.",
+          "Danışmanlık merkezleri psikologların kartlarını ekip panelinden yönetir; 10 ve üzeri adette %20 indirim uygulanır. Yalnızca online çalışıyorsanız kartsız dijital kartvizit (link ve QR kod) ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -511,7 +511,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Salon ve ekip için sipariş",
         paragraphs: [
           "Her kuaför, manikürist ya da cilt bakım uzmanı için ayrı kart verip ekip panelinden yönetebilirsiniz. Bir çalışan ayrıldığında kartı yeni çalışana atarsınız; salonun kartlarından gelen kişiler salonun listesinde kalır.",
-          "10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca aynaya ve vitrine koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca aynaya ve vitrine koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -606,7 +606,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Kartsız kullanabilir miyim?",
-        a: "Evet. Kartsız dijital kartvizitte link ve QR kod 2 saat içinde e-postanıza gelir; poliçe e-postalarınızın imzasına eklersiniz. Aylık 59,90 TL'dir, yıllık 718,80 TL olarak peşin ödenir.",
+        a: "Evet. Kartsız dijital kartvizitte ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur; poliçe e-postalarınızın imzasına eklersiniz. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
       },
     ],
     guides: [
@@ -763,7 +763,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Kart olmadan kullanabilir miyim?",
-        a: "Evet. Kartsız dijital kartvizitte link ve QR kod 2 saat içinde e-postanıza gelir. Aylık 59,90 TL'dir, yıllık 718,80 TL olarak peşin ödenir.",
+        a: "Evet. Kartsız dijital kartvizitte ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
       },
     ],
     guides: [
@@ -902,7 +902,7 @@ const BASE_SEGMENTS: Landing[] = [
       {
         heading: "Hangi ürün, nasıl teslim?",
         paragraphs: [
-          "Yalnızca masalara ve vitrine koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit yeterlidir: link ve QR kod 2 saat içinde e-postanıza gelir. Aylık 59,90 TL'dir, yıllık 718,80 TL olarak peşin ödenir.",
+          "Yalnızca masalara ve vitrine koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit yeterlidir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
           "İşletme sahibi ve müdürler için NFC kart; ahşap kartlar özellikle kafe kimlikleriyle uyumludur. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Birden fazla şubeniz varsa her şube müdürüne kart verip ekip panelinden yönetebilirsiniz.",
         ],
       },
@@ -980,7 +980,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "İstanbul'a sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in fiziksel şubesi ya da mağazası yoktur; siparişler bu siteden verilir ve İstanbul'un her ilçesine kargoyla gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Fuara yetişmesi gereken bir siparişiniz varsa kartsız dijital kartvizitle başlayabilirsiniz: link ve QR kod 2 saat içinde e-postanıza gelir. Sonradan NFC karta geçtiğinizde link ve QR aynı kalır.",
+          "Fuara yetişmesi gereken bir siparişiniz varsa kartsız dijital kartvizitle başlayabilirsiniz: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Sonradan NFC karta geçtiğinizde link ve QR aynı kalır.",
         ],
       },
     ],
@@ -995,7 +995,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Fuardan önce kart yetişmezse ne yaparım?",
-        a: "Kartsız dijital kartvizitle başlayın: link ve QR kod 2 saat içinde e-postanıza gelir, stand panonuza ve broşürlerinize koyarsınız. Kart geldiğinde aynı profili açar.",
+        a: "Kartsız dijital kartvizitle başlayın: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur, stand panonuza ve broşürlerinize koyarsınız. Kart geldiğinde aynı profili açar.",
       },
       {
         q: "Şirketimiz için toplu sipariş verebilir miyiz?",
@@ -1056,7 +1056,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Ankara'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Ankara'da şubesi ya da ofisi yoktur; siparişler online verilir, kartlar kargoyla gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kartsız dijital kartvizit ise link ve QR kodla 2 saat içinde e-postanıza gelir. Şirketler için ekip paneli ve 10 ve üzeri adette %20 indirim vardır; fiyatlara KDV dahildir.",
+          "Kartsız dijital kartvizit ise ücretsiz hesap açınca hemen hazır olur. Şirketler için ekip paneli ve 10 ve üzeri adette %20 indirim vardır; fiyatlara KDV dahildir.",
         ],
       },
     ],
@@ -1126,7 +1126,7 @@ const BASE_SEGMENTS: Landing[] = [
       {
         heading: "İzmir'e sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in İzmir'de fiziksel şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Dijivizit'in İzmir'de fiziksel şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
           "Firmanızın satış ve ihracat ekibi için 10 ve üzeri adette %20 indirim uygulanır; kartları ekip panelinden çalışanlara atarsınız.",
         ],
       },
@@ -1142,7 +1142,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Fuar için kaç gün önce sipariş vermeliyim?",
-        a: "Kartlar 72 saat içinde teslim edilir; yine de fuardan birkaç gün önce sipariş vermenizi öneririz. Acil durumda kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+        a: "Kartlar 72 saat içinde teslim edilir; yine de fuardan birkaç gün önce sipariş vermenizi öneririz. Acil durumda kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
       },
       {
         q: "Kataloğumu güncellediğimde ne olur?",
@@ -1205,7 +1205,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Bursa'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Bursa'da fiziksel şubesi yoktur; siparişler online verilir ve kartlar ücretsiz kargoyla gönderilir. Kartlar 72 saat içinde teslim edilir.",
-          "Satış ve satın alma ekipleri için ekip paneli vardır: çalışan ayrıldığında kart yeni çalışana devredilir. 10 ve üzeri adette %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Satış ve satın alma ekipleri için ekip paneli vardır: çalışan ayrıldığında kart yeni çalışana devredilir. 10 ve üzeri adette %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -1281,7 +1281,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Antalya'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Antalya'da fiziksel şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Sezon başında hızlıca çok sayıda profile ihtiyaç duyarsanız kartsız dijital kartvizit 2 saat içinde e-postayla gelir. Ekip siparişlerinde 10 ve üzeri adette %20 indirim uygulanır.",
+          "Sezon başında hızlıca çok sayıda profile ihtiyaç duyarsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur. Ekip siparişlerinde 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
     ],
@@ -1341,7 +1341,7 @@ const BASE_SEGMENTS: Landing[] = [
           "Teknoloji girişimleri: demo günlerinde yatırımcıya ve iş ortağına sunumunuzu PDF olarak profilden gösterin",
         ],
         paragraphs: [
-          "Mezuniyet sonrası şehir ya da iş değiştirdiğinizde kartı yeniden bastırmazsınız; profili güncellersiniz. Fiziksel kart istemeyenler için kartsız dijital kartvizit aylık 59,90 TL'dir, yıllık 718,80 TL olarak peşin ödenir.",
+          "Mezuniyet sonrası şehir ya da iş değiştirdiğinizde kartı yeniden bastırmazsınız; profili güncellersiniz. Fiziksel kart istemeyenler için kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
         ],
       },
       {
@@ -1355,7 +1355,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Eskişehir'e sipariş ve teslimat",
         paragraphs: [
           "Kartlar Eskişehir'de üretilse de Dijivizit'in mağazası ya da teslim noktası yoktur; siparişler bu siteden verilir ve Eskişehir'e de diğer şehirlere olduğu gibi kargoyla gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir. Bölüm, laboratuvar ya da şirket olarak 10 ve üzeri adette sipariş verirseniz %20 indirim uygulanır ve kartları ekip panelinden yönetirsiniz.",
+          "Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur. Bölüm, laboratuvar ya da şirket olarak 10 ve üzeri adette sipariş verirseniz %20 indirim uygulanır ve kartları ekip panelinden yönetirsiniz.",
         ],
       },
     ],
@@ -1366,7 +1366,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Öğrenciler için uygun bir seçenek var mı?",
-        a: "Kartsız dijital kartvizit aylık 59,90 TL'dir ve yıllık olarak ödenir; mat siyah PVC kart 1.600 TL, ahşap 1.399 TL, metal 2.799 TL'dir. Güncel fiyatlar Fiyatlar sayfasında yazar.",
+        a: "Kartsız dijital kartvizitin ücretsiz planı vardır, Pro yıllık 718,80 TL'dir; mat siyah PVC kart 1.600 TL, ahşap 1.399 TL, metal 2.799 TL'dir. Güncel fiyatlar Fiyatlar sayfasında yazar.",
       },
       {
         q: "Akademik özgeçmişimi ve yayın listemi ekleyebilir miyim?",
@@ -1426,7 +1426,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Konya'ya sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Konya'da fiziksel şubesi yoktur; siparişler online verilir ve kartlar ücretsiz kargoyla gönderilir. Kartlar 72 saat içinde teslim edilir.",
-          "Satış ve bayi ekipleri için ekip paneli vardır; temsilci değiştiğinde kart yeni temsilciye devredilir. 10 ve üzeri adette %20 indirim uygulanır. Kartsız dijital kartvizit 2 saat içinde e-postanıza gelir.",
+          "Satış ve bayi ekipleri için ekip paneli vardır; temsilci değiştiğinde kart yeni temsilciye devredilir. 10 ve üzeri adette %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],

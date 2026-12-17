@@ -54,14 +54,14 @@ export function productGallery(finish: Finish): { src: string; alt: string }[] {
 /** Short version for the meta description (Google shows ~155 characters). */
 export function productMetaDescription(finish: Finish): string {
   if (isDigital(finish)) {
-    return `Kartsız dijital kartvizit: profil linki ve QR kod, 2 saatte e-postanızda. Rehbere kayıt, bilgi bırakma formu ve analitik. Aylık ${formatTry(finish.price)}, KDV dahil.`;
+    return `Kartsız dijital kartvizit: profil linki ve QR kod, ücretsiz başla. Pro ile sınırsız kişi, satış aşamaları ve kampanya takibi; aylık ${formatTry(finish.price)}, KDV dahil.`;
   }
   return `${finish.name}: telefona dokundur, dijital profilin açılsın; link ve QR kod da sizde. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
 }
 
 export function productDescription(finish: Finish): string {
   if (isDigital(finish)) {
-    return `Kartsız dijital kartvizit: profil linkiniz ve QR kodunuz. Mesajla, e-posta imzasında ya da sosyal medyada paylaşın; QR kodu sunumlara, broşürlere, vitrine koyun. Rehbere kayıt, bilgi bırakma formu ve analitik dahil. Aylık ${formatTry(finish.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir, KDV dahil.`;
+    return `Kartsız dijital kartvizit: profil linkiniz ve QR kodunuz. Mesajla, e-posta imzasında ya da sosyal medyada paylaşın; QR kodu sunumlara, broşürlere, vitrine koyun. Rehbere kayıt, bilgi bırakma formu ve 25 kişilik kişi listesi ücretsiz planda süresiz ücretsizdir. Pro (sınırsız kişi, satış aşamaları, kampanya QR takibi, AI sesli not) aylık ${formatTry(finish.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir, KDV dahil.`;
   }
   const base =
     finish.material === "metal"
@@ -115,7 +115,7 @@ export function pricingTerms(finish?: Finish): string[] {
     `${PROMISES.deliveryHours} saatte teslim.`,
     "Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
     `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
-    `Dijital profil ilk ${PRICING.profileFreeYears} yıl ücretsizdir; sonrasında aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
+    `Kartla ${PRICING.profileFreeYears} yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
     `Kart istemeyenlere kartsız dijital kartvizit: ${formatPrice(DIGITAL)}.`,
   ].filter(Boolean);
 }

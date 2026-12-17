@@ -16,7 +16,7 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "cep-kartviziti-nedir",
     label: "Cep kartviziti nedir?",
-    title: "Cep Kartviziti Nedir? Mobil ve Telefon Kartviziti",
+    title: "Cep Kartviziti Nedir? Ücretsiz Mobil Kartvizit Oluştur",
     description:
       "Cep kartviziti, mobil kartvizit ve telefon kartviziti nedir, nasıl çalışır? Telefonda taşınan dijital kartvizitin kâğıttan farkı ve nasıl oluşturulduğu.",
     image: "/dijital-kartvizit.jpg",
@@ -81,7 +81,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Cep kartviziti ücretli mi?",
-        a: "Dijivizit NFC kart alana dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartsız, yalnızca link ve QR kodla kullanmak isterseniz dijital profil aylık 59,90 TL'dir.",
+        a: "Dijivizit NFC kart alana 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartsız, yalnızca link ve QR kodla kullanmak isterseniz dijital profil aylık 59,90 TL'dir.",
       },
     ],
   },
@@ -145,8 +145,8 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Ne kadar tutar?",
         paragraphs: [
-          "Kartsız dijital kartvizit, yani profil linki ve QR kod, aylık 59,90 TL'dir; ödeme yıllık 718,80 TL olarak tek seferde alınır, KDV dahildir. Kart, kargo ya da kurulum ücreti yoktur ve link ile QR kodunuz siparişten sonra 2 saat içinde e-postanıza gelir.",
-          "Yüz yüze tanışmalar için fiziksel kart isterseniz NFC kartvizitlerde dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir. Kartsız dijital kartvizitle başlayıp sonradan PVC, metal ya da ahşap NFC karta geçebilirsiniz; link ve QR kodunuz aynı kalır.",
+          "Kartsız dijital kartvizit, yani profil linki ve QR kod, ücretsiz planda süresiz ücretsizdir; hesap açtığınız anda hazırdır. Sınırsız kişi, satış aşamaları, fuar kampanyaları ve AI sesli not isterseniz Pro yıllık 718,80 TL'dir (aylık 59,90 TL karşılığı), KDV dahil.",
+          "Yüz yüze tanışmalar için fiziksel kart isterseniz NFC kartvizitlerde 1 yıl Pro dahildir, sonrasında profil ücretsiz planda devam eder ya da Pro aylık 59,90 TL'dir. Kartsız dijital kartvizitle başlayıp sonradan PVC, metal ya da ahşap NFC karta geçebilirsiniz; link ve QR kodunuz aynı kalır.",
         ],
         link: {
           href: "/kartvizit/dijital-kartvizit-qr",
@@ -172,7 +172,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Dijital profil NFC kartla birlikte ücretsiz mi?",
-        a: "NFC kart satın aldığınızda dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
+        a: "NFC kart satın aldığınızda 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
       },
       {
         q: "Ücretsiz QR kodumu sonradan dijital kartvizite çevirebilir miyim?",
@@ -568,7 +568,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Malzeme ve fiyat",
         paragraphs: [
-          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Kartla 1 yıl Pro dahildir; sonra profil ücretsiz planda devam eder, Pro aylık 59,90 TL'dir.",
         ],
         link: { href: "/akilli-kartvizit", label: "Akıllı kartvizit modellerine bakın" },
       },
@@ -588,7 +588,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Fiziksel kart olmadan akıllı kartvizit kullanabilir miyim?",
-        a: "Evet. Kartsız dijital kartvizitte profil linki ve QR kod verilir; aylık 59,90 TL'dir ve yıllık 718,80 TL olarak ödenir. İstediğiniz zaman NFC karta geçebilirsiniz.",
+        a: "Evet. Kartsız dijital kartvizitte profil linki ve QR kod verilir; ücretsiz planla başlanır; Pro yıllık 718,80 TL'dir. İstediğiniz zaman NFC karta geçebilirsiniz.",
       },
     ],
   },
@@ -658,7 +658,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Kartlı ya da kartsız başlayın",
         paragraphs: [
-          "Fiziksel karta ihtiyacınız yoksa kartsız dijital kartvizitle başlayabilirsiniz: profil linkiniz ve QR kodunuz 2 saat içinde e-postanıza gelir; aylık 59,90 TL'dir, yıllık 718,80 TL olarak ödenir. Yüz yüze tanışmalar için PVC, metal ya da ahşap NFC kartvizite geçtiğinizde link ve QR kodunuz aynı kalır.",
+          "Fiziksel karta ihtiyacınız yoksa kartsız dijital kartvizitle başlayabilirsiniz: ücretsiz hesap açınca profil linkiniz ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; Pro yıllık 718,80 TL'dir. Yüz yüze tanışmalar için PVC, metal ya da ahşap NFC kartvizite geçtiğinizde link ve QR kodunuz aynı kalır.",
           "Önce denemek isterseniz ücretsiz araçla bilgilerinizi rehbere kaydeden bir QR kod oluşturabilirsiniz.",
         ],
         link: {
@@ -696,7 +696,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "Markaya göre değişir. Bazı firmalar kartı tek seferlik satar, bazıları profil için aylık ya da yıllık abonelik alır. Dijivizit'te kart fiyatına ilk yılın dijital profili dahildir; sonrasında aylık 59,90 TL'dir ve otomatik çekim yapılmaz. Kart istemeyenler için kartsız dijital kartvizit yıllık 718,80 TL'dir.",
+          "Markaya göre değişir. Bazı firmalar kartı tek seferlik satar, bazıları profil için aylık ya da yıllık abonelik alır. Dijivizit'te dijital profilin ücretsiz planı süresizdir. Kart fiyatına 1 yıl Pro dahildir; sonrasında profil ücretsiz planda devam eder, Pro'yu sürdürmek isterseniz aylık 59,90 TL'dir ve otomatik çekim yapılmaz.",
         ],
         link: { href: "/dijital-kartvizit", label: "Dijital kartvizit" },
       },
@@ -724,14 +724,14 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Dijivizit'te ne ödersiniz?",
         paragraphs: [
-          "Fiyatlara KDV dahildir, kargo ücretsizdir. Kartla birlikte gelen dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartsız dijital kartvizit yıllık olarak peşin ödenir. Otomatik yenileme ve otomatik çekim yapılmaz.",
+          "Fiyatlara KDV dahildir, kargo ücretsizdir. Kartla birlikte gelen 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartsız dijital kartvizit yıllık olarak peşin ödenir. Otomatik yenileme ve otomatik çekim yapılmaz.",
         ],
         list: [
           `Mat siyah PVC NFC kart: ${formatTry(PVC_PRICE)}, ilk yıl profil dahil`,
           `Koyu ya da açık ahşap NFC kart: ${formatTry(WOOD_PRICE)}, ilk yıl profil dahil`,
           `Siyah, gümüş ya da gold metal NFC kart: ${formatTry(METAL_PRICE)}, ilk yıl profil dahil`,
           `İlk yıldan sonra profil: aylık ${formatTry(PRICING.profileMonthlyFee)}`,
-          `Kartsız dijital kartvizit (link + QR): aylık ${formatTry(DIGITAL_MONTHLY)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin`,
+          `Kartsız dijital kartvizit (link + QR): ücretsiz plan süresiz; Pro aylık ${formatTry(DIGITAL_MONTHLY)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin`,
           `${PRICING.bulkMinQuantity} ve üzeri adet: %${PRICING.bulkDiscountPercent} indirim`,
         ],
         link: { href: "/kartvizit", label: "Tüm fiyatlar" },
@@ -769,11 +769,11 @@ export const NEW_GUIDES: Guide[] = [
     faq: [
       {
         q: "Dijivizit'te aylık ödeme otomatik çekilir mi?",
-        a: "Hayır. Otomatik yenileme ve otomatik çekim yapılmaz. Kartsız dijital kartvizit yıllık olarak peşin ödenir; kartla gelen profil ilk yıl ücretsizdir.",
+        a: "Hayır. Otomatik yenileme ve otomatik çekim yapılmaz. Kartsız dijital kartvizit yıllık olarak peşin ödenir; kartla 1 yıl Pro dahildir, sonra ücretsiz planda devam edilir.",
       },
       {
         q: "Kart fiyatına profil dahil mi?",
-        a: "Evet, ilk yıl için. PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; ilk yıl dijital profil ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+        a: "Evet. PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir ve 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir.",
       },
       {
         q: "Abonelik istemiyorum, tek seferlik dijital kartvizit var mı?",
@@ -1100,14 +1100,14 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizit fiyatları",
         paragraphs: [
-          "NFC kartvizit tek kart olarak alınır; aynı kart yıllarca kullanılır ve bilgileriniz değişince yeniden basılmaz. Dijivizit fiyatlarına KDV dahildir, kargo ücretsizdir ve dijital profil ilk yıl ücretsizdir.",
+          "NFC kartvizit tek kart olarak alınır; aynı kart yıllarca kullanılır ve bilgileriniz değişince yeniden basılmaz. Dijivizit fiyatlarına KDV dahildir, kargo ücretsizdir ve 1 yıl Pro dahildir.",
         ],
         list: [
           "Mat siyah PVC: 1.600 TL",
           "Koyu ahşap / açık ahşap: 1.399 TL",
           "Siyah, gümüş, gold metal: 2.799 TL",
-          "İlk yıldan sonra profil: aylık 59,90 TL",
-          "Kartsız dijital kartvizit (link + QR): yıllık 718,80 TL",
+          "Profil: ücretsiz plan süresiz; kartla 1 yıl Pro dahil, sonra Pro aylık 59,90 TL",
+          "Kartsız dijital kartvizit (link + QR): ücretsiz; Pro yıllık 718,80 TL",
           "10 ve üzeri adet: %20 indirim ve firma logosu",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit fiyatları" },
@@ -1143,7 +1143,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "NFC kartvizit kaç TL?",
-        a: "Dijivizit'te mat siyah PVC NFC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz. Dijital profil ilk yıl ücretsizdir, sonrasında aylık 59,90 TL'dir.",
+        a: "Dijivizit'te mat siyah PVC NFC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz. Kartla 1 yıl Pro dahildir; sonra profil ücretsiz planda devam eder, Pro aylık 59,90 TL'dir.",
       },
       {
         q: "Kurumsal kartvizitlerde indirim var mı?",
@@ -1154,7 +1154,7 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "e-kartvizit-nedir",
     label: "E-kartvizit nedir?",
-    title: "E-Kartvizit Nedir? Sanal ve Online Kartvizit Rehberi",
+    title: "E-Kartvizit (Elektronik Kartvizit) Nedir? Ücretsiz Oluştur",
     description:
       "E-kartvizit nedir? Sanal, online ve elektronik kartvizit nasıl çalışır, nasıl paylaşılır, kâğıt kartvizitten farkı ne ve e-kartviziti nasıl oluşturursunuz?",
     image: "/dijital-kartvizit-olustur.jpg",
@@ -1214,7 +1214,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "E-kartvizit nasıl oluşturulur?",
         paragraphs: [
-          "Ücretsiz başlamak için Dijivizit'in araçlarıyla üyelik olmadan rehbere kaydeden bir QR kod oluşturabilirsiniz. Güncellenebilen bir profil, paylaşılabilir bir link, analitik ve ziyaretçi formu istiyorsanız kartsız dijital kartvizit aylık 59,90 TL'dir; yıllık 718,80 TL olarak ödenir ve link ile QR kodunuz 2 saat içinde e-postanıza gelir.",
+          "Ücretsiz başlamak için Dijivizit'in araçlarıyla üyelik olmadan rehbere kaydeden bir QR kod oluşturabilirsiniz. Güncellenebilen bir profil, paylaşılabilir bir link, analitik ve ziyaretçi formu istiyorsanız ücretsiz hesap açın: profil, link, QR kod ve bilgi bırakma formu ücretsiz planda süresizdir. Pro yıllık 718,80 TL'dir.",
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz e-kartvizit oluştur" },
       },
@@ -1771,7 +1771,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Kartsız dijital kartvizit nasıl paylaşılır?",
-        a: "Kartsız dijital kartvizitte profil linki ve QR kod verilir. Linki mesajla, e-postayla ve sosyal medyada paylaşır; QR kodu basılı materyallere koyarsınız. Aylık 59,90 TL'dir, yıllık 718,80 TL olarak ödenir.",
+        a: "Kartsız dijital kartvizitte profil linki ve QR kod verilir. Linki mesajla, e-postayla ve sosyal medyada paylaşır; QR kodu basılı materyallere koyarsınız. Ücretsiz planla başlarsınız; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Android telefonlarda Cüzdan kartı var mı?",
@@ -1957,7 +1957,7 @@ export const NEW_GUIDES: Guide[] = [
         list: [
           "Kartlar: mat siyah PVC; siyah, gümüş ve gold metal; koyu ve açık ahşap; kartsız dijital kartvizit",
           "Fiyat: PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL; KDV dahil, kargo ücretsiz, 72 saatte teslim",
-          "Abonelik: kartla gelen profil ilk yıl ücretsiz, sonra aylık 59,90 TL; kartsız dijital kartvizit yıllık 718,80 TL; otomatik çekim yok",
+          "Abonelik: ücretsiz plan süresiz, Pro aylık 59,90 TL, kartla 1 yıl Pro dahil; kartsız dijital kartvizit yıllık 718,80 TL; otomatik çekim yok",
           "Ekip: ekip paneli, kart devri, 10 ve üzeri adette %20 indirim ve firma logosu",
           "Öne çıkanlar: ziyaretçi bilgi formu, kişi listesi ve takip hatırlatmaları, kâğıt kartvizit tarama, şehir ve cihaz bazında analitik, kayıp kartı kapatma, Apple Cüzdan",
           "Uygulama: gerekmez; NFC ve QR ikisi de var",
@@ -2081,7 +2081,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Uygulama indirmeden deneyin",
         paragraphs: [
-          "Bilgilerinizi yazıp profilinizin telefonda nasıl görüneceğini ücretsiz önizleyebilir, rehbere kaydeden QR kodunuzu indirebilirsiniz. Kart istemiyorsanız kartsız dijital kartvizitle link ve QR kodunuz 2 saat içinde e-postanızda olur; aylık 59,90 TL, yıllık 718,80 TL olarak peşin ödenir.",
+          "Bilgilerinizi yazıp profilinizin telefonda nasıl görüneceğini ücretsiz önizleyebilir, rehbere kaydeden QR kodunuzu indirebilirsiniz. Kart istemiyorsanız ücretsiz hesap açın; link ve QR kodunuz hemen hazır olur. Pro yıllık 718,80 TL'dir.",
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
       },
@@ -3175,7 +3175,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Dijital kartvizit yapmak",
         paragraphs: [
           "Bilgileriniz sık değişiyorsa ya da kartvizitlerin cüzdanda kaldığını düşünüyorsanız dijital kartvizit daha az zahmetlidir. Dijital kartvizit oluşturma aracında bilgilerinizi yazıp profilinizin telefonda nasıl görüneceğini hemen görürsünüz. Yayına aldığınızda link ve QR kodunuz e-postanıza gelir; numaranız değişince profili güncellersiniz, yeniden baskı gerekmez.",
-          `Kartsız dijital kartvizit aylık ${formatTry(DIGITAL_MONTHLY)}'dir. Fiziksel bir kart da isterseniz PVC NFC kart ${formatTry(PVC_PRICE)}, ahşap kartlar ${formatTry(WOOD_PRICE)}, metal kartlar ${formatTry(METAL_PRICE)}'dir ve ilk yıl profil dahildir; kart telefona dokundurulduğunda aynı profil açılır.`,
+          `Kartsız dijital kartvizit ücretsiz planla süresiz ücretsizdir; Pro aylık ${formatTry(DIGITAL_MONTHLY)}'dir. Fiziksel bir kart da isterseniz PVC NFC kart ${formatTry(PVC_PRICE)}, ahşap kartlar ${formatTry(WOOD_PRICE)}, metal kartlar ${formatTry(METAL_PRICE)}'dir ve 1 yıl Pro dahildir; kart telefona dokundurulduğunda aynı profil açılır.`,
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Dijital kartvizit oluştur" },
       },

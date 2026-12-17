@@ -225,7 +225,7 @@ export function OrderForm({
               : `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim.`}{" "}
             {digital
               ? `Aylık ${formatTry(selectedFinish.price)}, ödeme yıllık peşin alınır. KDV dahil. Kart yok; hemen teslim: link ve QR kodun ${PROMISES.digitalDeliveryHours} saat içinde e-postanda.`
-              : `KDV dahil, kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim. Dijital profil ilk ${PRICING.profileFreeYears} yıl ücretsiz, sonrasında aylık ${formatTry(PRICING.profileMonthlyFee)}.`}
+              : `KDV dahil, kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim. ${PRICING.profileFreeYears} yıl Pro dahil; sonra ücretsiz planda devam ya da Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`}
           </p>
         </div>
         {buyUrl && safeQuantity < PRICING.bulkMinQuantity ? (

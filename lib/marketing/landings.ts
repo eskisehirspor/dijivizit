@@ -114,7 +114,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "NFC kartvizit nereden alınır?",
-        a: "Kartı ve dijital profili birlikte sunan markalardan alabilirsiniz. Dijivizit'te sipariş bu sitedeki formdan verilir; profil ilk yıl ücretsizdir, kargo ve KDV fiyata dahildir.",
+        a: "Kartı ve dijital profili birlikte sunan markalardan alabilirsiniz. Dijivizit'te sipariş bu sitedeki formdan verilir; profil ücretsiz başlar, kartla 1 yıl Pro dahildir; kargo ve KDV fiyata dahildir.",
       },
       {
         q: "NFC kartvizit fiyatları ne kadar?",
@@ -135,9 +135,9 @@ export const LANDINGS: Landing[] = [
   {
     slug: "dijital-kartvizit",
     term: "Dijital kartvizit",
-    title: "Dijital Kartvizit: NFC Kart, QR Kod ve Profil (2026) | Dijivizit",
+    title: "Dijital Kartvizit: Ücretsiz Oluştur, NFC Kart ve QR (2026) | Dijivizit",
     description:
-      "Dijital kartvizit nedir, nasıl oluşturulur, fiyatı ne kadar? Telefon, WhatsApp, sosyal medya ve IBAN tek sayfada; NFC kart, QR ya da linkle paylaşın. İlk yıl ücretsiz.",
+      "Dijital kartvizit nedir, nasıl oluşturulur, fiyatı ne kadar? Telefon, WhatsApp, sosyal medya ve IBAN tek sayfada; NFC kart, QR ya da linkle paylaşın; ücretsiz başlayın.",
     h1: "Dijital kartvizit",
     lead: "Bütün iletişim bilgileriniz, sosyal hesaplarınız, IBAN'ınız ve belgeleriniz tek bir sayfada. Bağlantıyla, QR kodla ya da NFC kartla paylaşılır; bilgileriniz değiştiğinde siz güncellersiniz, herkes yenisini görür.",
     sections: [
@@ -203,7 +203,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Dijital kartvizit fiyatları",
         paragraphs: [
-          "NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
+          "NFC kartla birlikte 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
       {
@@ -237,7 +237,7 @@ export const LANDINGS: Landing[] = [
     faq: [
       {
         q: "Dijital kartvizit fiyatları ne kadar?",
-        a: "Dijivizit'te NFC kartla birlikte dijital profil ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
+        a: "Dijivizit'te NFC kartla birlikte 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
       },
       {
         q: "Dijital kartvizit hangi telefonlarda açılır?",
@@ -390,7 +390,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "Fiziksel kart olmadan akıllı kartvizit kullanabilir miyim?",
-        a: "Evet. Kartsız dijital kartvizitte profil linki ve QR kod verilir; aylık 59,90 TL'dir ve yıllık 718,80 TL olarak ödenir. İstediğiniz zaman NFC karta geçebilirsiniz.",
+        a: "Evet. Kartsız dijital kartvizitte profil linki ve QR kod verilir; ücretsiz planla başlanır; Pro yıllık 718,80 TL'dir. İstediğiniz zaman NFC karta geçebilirsiniz.",
       },
     ],
     guides: [
@@ -440,7 +440,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Metal kartların fiyatı KDV dahil sitede yazar; kargo ücretsizdir, kart 72 saat içinde teslim edilir. Kartla birlikte dijital profil ilk yıl ücretsizdir. 14 gün cayma hakkınız vardır.",
+          "Metal kartların fiyatı KDV dahil sitede yazar; kargo ücretsizdir, kart 72 saat içinde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder. 14 gün cayma hakkınız vardır.",
         ],
       },
     ],
@@ -513,7 +513,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Ahşap kartlar metal kartlardan daha uygun fiyatlıdır; fiyat KDV dahil, kargo ücretsiz, 72 saatte teslim. Kartla birlikte dijital profil ilk yıl ücretsizdir.",
+          "Ahşap kartlar metal kartlardan daha uygun fiyatlıdır; fiyat KDV dahil, kargo ücretsiz, 72 saatte teslim. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.",
         ],
       },
     ],
@@ -571,7 +571,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Fiyat KDV dahil, kargo ücretsiz, kart 72 saatte teslim edilir. Kartla birlikte dijital profil ilk yıl ücretsizdir; kart okunmazsa ücretsiz değişim.",
+          "Fiyat KDV dahil, kargo ücretsiz, kart 72 saatte teslim edilir. Kartla birlikte 1 yıl Pro dahildir; kart okunmazsa ücretsiz değişim.",
         ],
       },
     ],

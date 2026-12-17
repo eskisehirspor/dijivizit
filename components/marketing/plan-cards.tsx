@@ -109,6 +109,12 @@ export function PlanCards({ registerHref }: { registerHref: string }) {
           </li>
         ))}
       </ul>
+      <Link
+        href="/dijital-kartvizit-fiyatlari"
+        className="self-start text-sm font-medium underline underline-offset-4"
+      >
+        Tüm dijital kartvizit fiyatları ve 3 yıllık maliyet karşılaştırması
+      </Link>
     </div>
   );
 }

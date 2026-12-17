@@ -81,7 +81,7 @@ export const CARD_SPECS = [
   ["Uyumluluk", "iPhone XS ve sonrası, NFC'li Android telefonlar; diğerleri için QR kod ve link."],
   [
     "Teslimat",
-    `${PROMISES.deliveryHours} saatte, kargo ücretsiz; kartsız ürün ${PROMISES.digitalDeliveryHours} saatte e-postada.`,
+    `${PROMISES.deliveryHours} saatte, kargo ücretsiz; dijital profil ücretsiz hesapla anında.`,
   ],
   ["Değişim", "Okunmayan kart ücretsiz yenisiyle değiştirilir; 14 gün cayma hakkı."],
 ] as const;

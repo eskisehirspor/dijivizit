@@ -375,7 +375,7 @@ const BASE_GUIDES: Guide[] = [
     faq: [
       {
         q: "Dijital kartvizit ücretsiz mi?",
-        a: "Dijital profil, Dijivizit NFC kartıyla birlikte gelir ve ilk yıl ücretsizdir; sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
+        a: "Dijital profilin ücretsiz planı süresizdir; NFC kartla 1 yıl Pro dahildir, Pro sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
       },
       {
         q: "Dijital kartvizitimi kaç kişiyle paylaşabilirim?",
@@ -729,7 +729,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Dijivizit'te neler dahil?",
         paragraphs: [
-          "Dijivizit kartları siyah, gold ve gümüş metal, koyu ve açık ahşap ile mat siyah PVC kaplamalarda üretilir. Metal ve ahşapta logo lazerle işlenir; mat siyah PVC'de logo ve temassız işareti kadife dokulu mat yüzeye işlenir. Her kartla birlikte profil linki ve QR kod da verilir. Fiyatlara KDV ve kargo dahildir, dijital profil ilk yıl ücretsizdir. Panelden profilinizi güncellersiniz, kayıp kartı kapatırsınız ve kartınızın kaç kez, hangi şehirlerden açıldığını görürsünüz.",
+          "Dijivizit kartları siyah, gold ve gümüş metal, koyu ve açık ahşap ile mat siyah PVC kaplamalarda üretilir. Metal ve ahşapta logo lazerle işlenir; mat siyah PVC'de logo ve temassız işareti kadife dokulu mat yüzeye işlenir. Her kartla birlikte profil linki ve QR kod da verilir. Fiyatlara KDV ve kargo dahildir, 1 yıl Pro dahildir. Panelden profilinizi güncellersiniz, kayıp kartı kapatırsınız ve kartınızın kaç kez, hangi şehirlerden açıldığını görürsünüz.",
         ],
         link: { href: "/kartvizit", label: "Fiyatları görün" },
       },

@@ -36,7 +36,7 @@ const FACTS: [string, string][] = [
   ["Kart seçenekleri", "Mat siyah PVC, siyah, gümüş ve gold metal, koyu ve açık ahşap"],
   [
     "Teslimat",
-    `Kartlar ${PROMISES.deliveryHours} saatte, Türkiye'nin her yerine ücretsiz kargoyla; kartsız dijital kartvizit ${PROMISES.digitalDeliveryHours} saatte e-postayla`,
+    `Kartlar ${PROMISES.deliveryHours} saatte, Türkiye'nin her yerine ücretsiz kargoyla; dijital kartvizit ücretsiz hesapla anında`,
   ],
   ["Güvence", "Kart okunmazsa ücretsiz değişim, 14 gün cayma hakkı"],
   ["İletişim", `${CONTACT.phoneDisplay} (WhatsApp) · ${CONTACT.orderEmail}`],
@@ -53,7 +53,7 @@ const FAQ = [
   },
   {
     q: "Yıllık ücret var mı?",
-    a: `Kartla birlikte gelen dijital profil ilk ${PRICING.profileFreeYears} yıl ücretsizdir; sonrasında aylık ${formatTry(PRICING.profileMonthlyFee)}. Otomatik çekim yapılmaz. Kartsız dijital kartvizit yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir.`,
+    a: `Ücretsiz plan süresizdir (profil, link, QR, 25 kişi). Kartla birlikte ${PRICING.profileFreeYears} yıl Pro dahildir; sonra Pro aylık ${formatTry(PRICING.profileMonthlyFee)}, istenmezse ücretsiz planda devam edilir. Otomatik çekim yapılmaz. Kartsız dijital kartvizit yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir.`,
   },
   {
     q: "Eskiden dijivizit.com'da kartı olanlar ne olacak?",

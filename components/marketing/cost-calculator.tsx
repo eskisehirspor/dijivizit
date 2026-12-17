@@ -282,8 +282,9 @@ export function CostCalculator() {
                 {r.bulkDiscount
                   ? `, ${PRICING.bulkMinQuantity}+ kişide %${PRICING.bulkDiscountPercent} indirimle`
                   : ""}
-                . Profil {FREE_PERIOD} ücretsiz, sonra kişi başı aylık{" "}
-                {formatTry(PRICING.profileMonthlyFee)}; otomatik çekim yapılmaz.
+                . Kartla {FREE_PERIOD} Pro dahil; sonra Pro kişi başı aylık{" "}
+                {formatTry(PRICING.profileMonthlyFee)} (istenmezse ücretsiz planda devam); otomatik
+                çekim yapılmaz.
               </li>
             )}
             <li>Tasarım, kargo ve kaybolan kart maliyetleri hesaba katılmadı.</li>

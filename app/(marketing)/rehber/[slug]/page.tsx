@@ -2,8 +2,47 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { MARKETING_ORIGIN } from "@/lib/hosts";
+import { APP_ORIGIN, MARKETING_ORIGIN } from "@/lib/hosts";
 import { GUIDES, getGuide } from "@/lib/marketing/guides";
+import { FINISHES, formatTry } from "@/lib/orders/finishes";
+
+const CHEAPEST_CARD = Math.min(
+  ...FINISHES.filter((f) => f.material !== "digital").map((f) => f.price),
+);
+
+/** Phone how-to guides bring readers who just learned what NFC does; show them the card. */
+const isNfcHowTo = (slug: string) =>
+  /nfc-(acma|nasil-acilir)|nfc-etiket|nfc-kart-programlama/.test(slug);
+
+function NfcCardPromo() {
+  return (
+    <aside className="flex flex-col gap-3 rounded-2xl bg-neutral-950 p-7 text-white">
+      <p className="text-sm font-medium text-white/60">NFC açıldı mı?</p>
+      <p className="text-xl font-semibold tracking-tight text-balance">
+        Telefonuna dokununca kartvizitin açılsın.
+      </p>
+      <p className="leading-relaxed text-white/70">
+        NFC kartvizit karşındakinin telefonuna dokunur, profilin uygulama olmadan açılır; seni tek
+        dokunuşla rehberine kaydeder. Mat siyah PVC, ahşap ve metal; {formatTry(CHEAPEST_CARD)}
+        &apos;den başlayan fiyatlarla, kargo ücretsiz.
+      </p>
+      <div className="flex flex-wrap gap-2.5 pt-1">
+        <Link
+          href="/nfc-kartvizit"
+          className="inline-flex h-11 items-center rounded-full bg-white px-5 text-sm font-medium text-neutral-950 transition-transform active:scale-[0.98]"
+        >
+          NFC kartvizit nedir?
+        </Link>
+        <Link
+          href="/dijital-kartvizit-fiyatlari"
+          className="inline-flex h-11 items-center rounded-full border border-white/25 px-5 text-sm font-medium transition-transform active:scale-[0.98]"
+        >
+          Fiyatlar
+        </Link>
+      </div>
+    </aside>
+  );
+}
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -125,8 +164,9 @@ export default async function GuidePage({ params }: Params) {
             </p>
           </header>
 
-          {guide.sections.map((s) => (
+          {guide.sections.map((s, i) => (
             <section key={s.heading} className="flex flex-col gap-4">
+              {i === 1 && isNfcHowTo(guide.slug) ? <NfcCardPromo /> : null}
               <h2 className="text-2xl font-semibold tracking-tight">{s.heading}</h2>
               {s.paragraphs.map((p) => (
                 <p key={p} className="leading-relaxed text-foreground/85">
@@ -170,17 +210,26 @@ export default async function GuidePage({ params }: Params) {
 
           <div className="flex flex-col items-start gap-4 rounded-2xl border border-border/60 p-8">
             <p className="text-xl font-semibold tracking-tight">
-              Kartınızı seçin, gerisini biz halledelim.
+              Dijital kartvizitini ücretsiz oluştur.
             </p>
             <p className="text-muted-foreground">
-              Kaplamanızı seçip talep bırakın; ekibimiz sizi arayarak tüm detayları netleştirsin.
+              Profil, link, QR kod ve bilgi bırakma formu ücretsiz planda süresiz. Tanıştığın
+              kişileri satış aşamalarıyla takip et; istediğinde metal, ahşap ya da PVC NFC kart al.
             </p>
-            <Link
-              href="/siparis"
-              className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-85"
-            >
-              Talep oluştur
-            </Link>
+            <div className="flex flex-wrap gap-2.5">
+              <a
+                href={`${APP_ORIGIN}/register`}
+                className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-85"
+              >
+                Ücretsiz başla
+              </a>
+              <Link
+                href="/kartvizit"
+                className="rounded-full border border-border px-6 py-3 text-sm font-medium hover:bg-muted"
+              >
+                NFC kartları gör
+              </Link>
+            </div>
           </div>
         </div>
 

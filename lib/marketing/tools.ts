@@ -201,7 +201,7 @@ export const TOOLS: Tool[] = [
         list: [
           `Kâğıt: girdiğin ${PAPER_PACK_SIZE.toLocaleString("tr-TR")} adetlik paket fiyatı esas alınır. Bilgiler değişmezse artan kartlar sonraki yıla devreder; her değişiklikte elde kalan kartlar kullanılamaz ve yeni paket basılır.`,
           `NFC kart: kart bedeli bir kez ödenir; ${PRICING.bulkMinQuantity} ve üzeri kişide %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
-          `Profil: ${FREE_PERIOD} ücretsiz, sonrasında kişi başı aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
+          `Profil: kartla ${FREE_PERIOD} Pro dahil, sonrasında Pro kişi başı aylık ${formatTry(PRICING.profileMonthlyFee)} (istenmezse ücretsiz planda devam).`,
           `Kartsız dijital kartvizit: kişi başı yıllık ${formatTry(PRICING.digitalYearlyFee)}.`,
         ],
       },
@@ -230,7 +230,7 @@ export const TOOLS: Tool[] = [
       },
       {
         q: "Dijivizit'in yıllık ücreti var mı?",
-        a: `Kart tek seferlik ödenir. Profil ${FREE_PERIOD} ücretsizdir; sonra aylık ${formatTry(PRICING.profileMonthlyFee)} ile devam eder. Otomatik çekim yapılmaz, devam etmek isteyip istemediğine sen karar verirsin.`,
+        a: `Kart tek seferlik ödenir. Kartla ${FREE_PERIOD} Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder, Pro'yu sürdürmek istersen aylık ${formatTry(PRICING.profileMonthlyFee)}. Otomatik çekim yapılmaz.`,
       },
       {
         q: "Hesaplamaya hangi masraflar dahil değil?",
