@@ -8,7 +8,9 @@ import { getTranslations } from "next-intl/server";
 import { CardList, NewCardForm } from "@/components/cards/card-list";
 import {
   AcceptInviteButton,
+  AssignContactSelect,
   CreateTeamForm,
+  DepartmentInput,
   InviteForm,
   LeaveOrDeleteTeam,
   MemberControls,
@@ -147,8 +149,17 @@ export default async function TeamPage({
                       ) : null}
                     </p>
                     <p className="truncate text-xs text-muted-foreground">
-                      {[m.title, m.email].filter(Boolean).join(" · ")}
+                      {[m.department, m.title, m.email].filter(Boolean).join(" · ")}
                     </p>
+                    {isAdmin ? (
+                      <div className="pt-2">
+                        <DepartmentInput
+                          orgId={team.id}
+                          userId={m.userId}
+                          department={m.department}
+                        />
+                      </div>
+                    ) : null}
                     {isAdmin ? (
                       <p className="pt-1 text-xs text-muted-foreground">
                         {t("memberStats", {
@@ -223,7 +234,14 @@ export default async function TeamPage({
               <TeamReport
                 members={report.members}
                 total={report.total}
-                names={new Map(detail.members.map((m) => [m.userId, m.fullName || m.email]))}
+                names={
+                  new Map(
+                    detail.members.map((m) => [
+                      m.userId,
+                      [m.fullName || m.email, m.department].filter(Boolean).join(" · "),
+                    ]),
+                  )
+                }
                 period={period}
                 hrefFor={reportHref}
               />
@@ -256,6 +274,17 @@ export default async function TeamPage({
                       <p className="text-xs text-muted-foreground">
                         {t("collectedBy", { name: c.collectedBy, date: formatDay(c.created_at) })}
                       </p>
+                      <div className="flex items-center gap-2 pt-1.5">
+                        <span className="text-xs text-muted-foreground">{t("assignTo")}</span>
+                        <AssignContactSelect
+                          contactId={c.id}
+                          ownerId={c.ownerId}
+                          members={detail.members.map((m) => ({
+                            userId: m.userId,
+                            name: m.fullName || m.email,
+                          }))}
+                        />
+                      </div>
                     </li>
                   ))}
                 </ul>

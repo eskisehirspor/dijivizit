@@ -11,6 +11,7 @@ import { insertInvitationCode } from "@/lib/dal/invitations";
 import { getOwnProfile } from "@/lib/dal/profile";
 import {
   acceptTeamInvite,
+  assignTeamContact,
   createTeam,
   createTeamInvite,
   deleteTeam,
@@ -18,6 +19,7 @@ import {
   removeMember,
   renameTeam,
   revokeTeamInvite,
+  setMemberDepartment,
   setMemberRole,
 } from "@/lib/dal/team";
 import { buildTeamInviteEmail } from "@/lib/email/team";
@@ -186,4 +188,33 @@ export async function deleteTeamAction(orgId: string): Promise<ActionResult> {
   if (!(await deleteTeam(orgId))) return failure("team.errors.forbidden");
   refresh();
   redirect(routes.team);
+}
+
+export async function setMemberDepartmentAction(
+  orgId: string,
+  userId: string,
+  department: string,
+): Promise<ActionResult> {
+  if (!id.safeParse(orgId).success || !id.safeParse(userId).success) {
+    return failure("team.errors.failed");
+  }
+  const value = String(department ?? "").trim();
+  if (value.length > 60) return failure("team.errors.department");
+  if (!(await setMemberDepartment(orgId, userId, value))) return failure("team.errors.failed");
+  refresh();
+  return success();
+}
+
+export async function assignContactAction(
+  contactId: string,
+  toUserId: string,
+): Promise<ActionResult> {
+  if (!id.safeParse(contactId).success || !id.safeParse(toUserId).success) {
+    return failure("team.errors.failed");
+  }
+  const code = await assignTeamContact(contactId, toUserId);
+  if (code) return failure(code);
+  refresh();
+  revalidatePath(routes.contacts);
+  return success();
 }

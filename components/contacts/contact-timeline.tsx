@@ -8,6 +8,7 @@ import {
   MoveRight,
   Phone,
   UserPlus,
+  Users,
 } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
@@ -32,6 +33,7 @@ const ICONS = {
   phone_opened: Phone,
   email_opened: Mail,
   voice_note: Mic,
+  assigned: Users,
 } as const;
 
 function str(detail: unknown, key: string): string | null {
@@ -65,6 +67,8 @@ export async function ContactTimeline({ items }: { items: Interaction[] }) {
           to: isStage(to) ? t(`stages.${to}`) : "",
         });
       }
+      case "assigned":
+        return t("timeline.assigned", { from: str(d, "from") ?? "—", to: str(d, "to") ?? "—" });
       case "whatsapp_opened": {
         const template = str(d, "template");
         return template

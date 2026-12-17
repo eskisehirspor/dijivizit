@@ -762,6 +762,7 @@ export type Database = {
       }
       organization_members: {
         Row: {
+          department: string | null
           joined_at: string
           org_id: string
           role: string
@@ -769,12 +770,14 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          department?: string | null
           joined_at?: string
           org_id: string
           role?: string
           user_id: string
         }
         Update: {
+          department?: string | null
           joined_at?: string
           org_id?: string
           role?: string
@@ -1076,6 +1079,10 @@ export type Database = {
     Functions: {
       accept_org_invite: { Args: { p_invite_id: string }; Returns: string }
       admin_site_summary: { Args: { p_days: number }; Returns: Json }
+      assign_team_contact: {
+        Args: { p_contact: string; p_to: string }
+        Returns: undefined
+      }
       email_has_account: { Args: { p_email: string }; Returns: boolean }
       generate_public_id: { Args: { id_length?: number }; Returns: string }
       get_my_org_invites: {
@@ -1091,6 +1098,7 @@ export type Database = {
       get_org_members: {
         Args: { p_org: string }
         Returns: {
+          department: string
           email: string
           full_name: string
           is_published: boolean
@@ -1143,6 +1151,10 @@ export type Database = {
           org_id: string
           profile_id: string
         }[]
+      }
+      set_member_department: {
+        Args: { p_department: string; p_org: string; p_user: string }
+        Returns: undefined
       }
       submit_card_contact: {
         Args: {

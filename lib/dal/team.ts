@@ -16,6 +16,7 @@ export type TeamMember = {
   email: string;
   publicId: string;
   isPublished: boolean;
+  department: string | null;
   cards: number;
   views30d: number;
   contacts: number;
@@ -36,6 +37,7 @@ export type TeamDetail = {
     email: string | null;
     created_at: string;
     collectedBy: string;
+    ownerId: string;
   }[];
 };
 
@@ -120,6 +122,7 @@ export async function getTeamDetail(team: TeamSummary): Promise<TeamDetail> {
     email: m.email,
     publicId: m.public_id,
     isPublished: m.is_published,
+    department: m.department,
     ...(byMember.get(m.user_id) ?? { cards: 0, views30d: 0, contacts: 0 }),
   }));
   const nameOf = new Map(memberList.map((m) => [m.userId, m.fullName || m.email]));
@@ -142,6 +145,7 @@ export async function getTeamDetail(team: TeamSummary): Promise<TeamDetail> {
       email: c.email,
       created_at: c.created_at,
       collectedBy: nameOf.get(c.profile_id) ?? "—",
+      ownerId: c.profile_id,
     })),
   };
 }
@@ -249,4 +253,36 @@ export async function listTeamReportContacts(orgId: string) {
     .eq("org_id", orgId)
     .limit(5000);
   return data ?? [];
+}
+
+export async function setMemberDepartment(
+  orgId: string,
+  userId: string,
+  department: string,
+): Promise<boolean> {
+  await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("set_member_department", {
+    p_org: orgId,
+    p_user: userId,
+    p_department: department,
+  });
+  return !error;
+}
+
+/** Moves a team contact to another member; returns an error code or null. */
+export async function assignTeamContact(
+  contactId: string,
+  toUserId: string,
+): Promise<string | null> {
+  await requireUser();
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("assign_team_contact", {
+    p_contact: contactId,
+    p_to: toUserId,
+  });
+  if (!error) return null;
+  return error.message.includes("contacts_limit")
+    ? "team.errors.assignLimit"
+    : "team.errors.failed";
 }

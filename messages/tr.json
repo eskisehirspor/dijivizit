@@ -1228,7 +1228,8 @@
       "whatsapp_opened_template": "WhatsApp açıldı ({template})",
       "phone_opened": "Arama başlatıldı",
       "email_opened": "E-posta açıldı",
-      "voice_note": "Sesli not eklendi"
+      "voice_note": "Sesli not eklendi",
+      "assigned": "Sorumlu değişti: {from} → {to}"
     },
     "whatsapp": {
       "title": "WhatsApp mesajı",
@@ -1390,7 +1391,9 @@
       "inviteExists": "Bu adrese zaten açık bir davet var.",
       "inviteInvalid": "Davet geçersiz veya süresi dolmuş.",
       "lastOwner": "İşlem yapılamadı. Ekipte en az bir sahip kalmalı.",
-      "failed": "İşlem yapılamadı. Lütfen tekrar deneyin."
+      "failed": "İşlem yapılamadı. Lütfen tekrar deneyin.",
+      "department": "Departman en fazla 60 karakter olabilir.",
+      "assignLimit": "Bu üye ücretsiz planda ve 25 kişi sınırı dolu. Pro ile sınırsız kişi atanabilir."
     },
     "report": {
       "title": "Satış raporu",
@@ -1411,7 +1414,12 @@
       },
       "total": "Toplam",
       "former": "Ayrılan üye"
-    }
+    },
+    "department": "Departman",
+    "departmentPlaceholder": "Departman (ör. Satış)",
+    "assignTo": "Sorumlu",
+    "assigned": "Kişi atandı.",
+    "collectedByShort": "Toplayan: {name} · {date}"
   },
   "scan": {
     "title": "Kartvizit tara",

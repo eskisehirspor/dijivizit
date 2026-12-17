@@ -7,6 +7,7 @@ import { toast } from "sonner";
 
 import {
   acceptInviteAction,
+  assignContactAction,
   createTeamAction,
   deleteTeamAction,
   inviteMemberAction,
@@ -14,6 +15,7 @@ import {
   removeMemberAction,
   renameTeamAction,
   revokeInviteAction,
+  setMemberDepartmentAction,
   setMemberRoleAction,
 } from "@/app/actions/team";
 import { Button } from "@/components/ui/button";
@@ -256,5 +258,75 @@ export function LeaveOrDeleteTeam({ orgId, isOwner }: { orgId: string; isOwner: 
         </Button>
       ) : null}
     </div>
+  );
+}
+
+export function DepartmentInput({
+  orgId,
+  userId,
+  department,
+}: {
+  orgId: string;
+  userId: string;
+  department: string | null;
+}) {
+  const t = useTranslations("team");
+  const { run, isPending } = useRun();
+  const [value, setValue] = useState(department ?? "");
+  const save = () => {
+    if (value.trim() === (department ?? "")) return;
+    run(() => setMemberDepartmentAction(orgId, userId, value));
+  };
+  return (
+    <Input
+      value={value}
+      maxLength={60}
+      disabled={isPending}
+      aria-label={t("department")}
+      placeholder={t("departmentPlaceholder")}
+      onChange={(e) => setValue(e.target.value)}
+      onBlur={save}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          save();
+        }
+      }}
+      className="h-8 w-40 text-xs"
+    />
+  );
+}
+
+export function AssignContactSelect({
+  contactId,
+  ownerId,
+  members,
+}: {
+  contactId: string;
+  ownerId: string;
+  members: { userId: string; name: string }[];
+}) {
+  const t = useTranslations("team");
+  const { run, isPending } = useRun();
+  return (
+    <select
+      value={ownerId}
+      disabled={isPending}
+      aria-label={t("assignTo")}
+      onChange={(e) => {
+        const to = e.target.value;
+        run(
+          () => assignContactAction(contactId, to),
+          () => toast.success(t("assigned")),
+        );
+      }}
+      className="h-8 max-w-48 rounded-lg border border-input bg-background px-2 text-xs text-foreground"
+    >
+      {members.map((m) => (
+        <option key={m.userId} value={m.userId}>
+          {m.name}
+        </option>
+      ))}
+    </select>
   );
 }
