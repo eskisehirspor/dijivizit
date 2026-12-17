@@ -80,6 +80,7 @@ export async function POST(request: Request) {
     const body = (await upstream.json()) as {
       content?: { type: string; text?: string }[];
       stop_reason?: string;
+      usage?: { input_tokens?: number; output_tokens?: number };
     };
     const answer = (body.content ?? [])
       .filter((c) => c.type === "text")
@@ -95,6 +96,7 @@ export async function POST(request: Request) {
         "content-type": "text/plain; charset=utf-8",
         "cache-control": "no-store",
         "x-content-type-options": "nosniff",
+        "x-diji-stop": `${body.stop_reason ?? "?"}/${body.usage?.output_tokens ?? "?"}`,
       },
     });
   } catch {
