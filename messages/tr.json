@@ -357,13 +357,27 @@
       },
       "qr": {
         "title": "QR kod",
-        "description": "Herkese açık profilinize yönlendiren QR kod.",
+        "description": "Herkese açık profilinize yönlendiren QR kod. Renk, nokta stili ve ortaya logo ekleyebilirsiniz.",
         "previewLabel": "Profil QR kodu",
         "downloadPng": "PNG indir",
         "downloadSvg": "SVG indir",
         "errors": {
-          "failed": "QR kod indirilemedi. Lütfen tekrar deneyin."
-        }
+          "failed": "QR kod indirilemedi. Lütfen tekrar deneyin.",
+          "logo": "Logo eklenemedi. PNG, JPG, WEBP ya da SVG ve en fazla 2 MB olmalı."
+        },
+        "color": "Renk",
+        "custom": "Özel",
+        "style": "Stil",
+        "styles": {
+          "square": "Kare",
+          "dots": "Nokta"
+        },
+        "logo": "Ortadaki logo",
+        "addLogo": "Logo ekle",
+        "changeLogo": "Logoyu değiştir",
+        "removeLogo": "Kaldır",
+        "logoHint": "PNG, JPG, WEBP ya da SVG, en fazla 2 MB. Logo yalnızca tarayıcınızda işlenir, sunucuya yüklenmez. Basmadan önce telefonunuzla okutup deneyin.",
+        "lowContrast": "Bu renk açık kalıyor; bazı telefonlar okuyamayabilir. Daha koyu bir renk seçin."
       },
       "empty": "Paylaşmak için önce profilinizi oluşturun."
     },
