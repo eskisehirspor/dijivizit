@@ -740,7 +740,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Örnek hesap: 3 yılda toplam maliyet",
         paragraphs: [
           "Mat siyah PVC kartla başlayan biri için: kart 1.600 TL, ilk yıl Pro dahil. Sonraki yıllarda ücretsiz planda devam ederseniz ek ödeme yoktur; Pro'yu sürdürürseniz ikinci ve üçüncü yıl 2 × 718,80 = 1.437,60 TL, üç yılın toplamı 3.037,60 TL olur.",
-          "Kartsız dijital kartvizitte aynı üç yıl 3 × 718,80 = 2.156,40 TL tutar. Fiziksel kart istemiyorsanız daha düşük maliyetli seçenek budur; yüz yüze tanışmalarınız çoksa kart, karşı tarafın sizi saniyeler içinde kaydetmesini sağlar.",
+          "Kartsız dijital kartvizit ücretsiz planda süresiz ücretsizdir; Pro özelliklerini (sınırsız kişi, satış takibi) isterseniz üç yıl 3 × 718,80 = 2.156,40 TL tutar. Fiziksel kart istemiyorsanız en düşük maliyetli seçenek budur; yüz yüze tanışmalarınız çoksa kart, karşı tarafın sizi saniyeler içinde kaydetmesini sağlar.",
         ],
       },
       {

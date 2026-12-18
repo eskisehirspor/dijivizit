@@ -268,7 +268,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
       {
         heading: "Abonelik ve yenileme",
         paragraphs: [
-          "Kartsız dijital kartvizit yıllık olarak peşin ödenir; otomatik yenileme ve otomatik çekim yapılmaz. Kartla birlikte gelen dijital profil ilk yıl ücretsizdir.",
+          "Dijital profil, link ve QR kod ücretsiz planda süresiz ücretsizdir. Dijivizit Pro yıllık olarak peşin ödenir; otomatik yenileme ve otomatik çekim yapılmaz. NFC kartla birlikte 1 yıl Pro dahildir; süre bitince hesap ücretsiz planda devam eder.",
         ],
       },
       {
