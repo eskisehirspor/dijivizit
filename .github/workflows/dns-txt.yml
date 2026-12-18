@@ -1,0 +1,36 @@
+name: Add DNS TXT record
+
+# Manual: adds a TXT record to the dijivizit.com zone (domain ownership
+# checks such as ChatGPT business profile, Google, Meta). Values are public.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Record name (full, e.g. openai-business-profile.www.dijivizit.com)"
+        required: true
+        type: string
+      content:
+        description: "TXT value"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  txt:
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      NAME: ${{ github.event.inputs.name }}
+      CONTENT: ${{ github.event.inputs.content }}
+    steps:
+      - name: Add record
+        run: |
+          z=$(curl -s -H "Authorization: Bearer $CF" "https://api.cloudflare.com/client/v4/zones?name=dijivizit.com" | jq -r '.result[0].id // empty')
+          [ -n "$z" ] || { echo "::error::zone not visible to the token"; exit 1; }
+          body=$(jq -n --arg n "$NAME" --arg c "\"$CONTENT\"" '{type:"TXT",name:$n,content:$c,ttl:120}')
+          curl -s -X POST -H "Authorization: Bearer $CF" -H "content-type: application/json" \
+            "https://api.cloudflare.com/client/v4/zones/$z/dns_records" -d "$body" | jq '{success,errors,result:{name:.result.name,content:.result.content}}'
+          curl -s -H "Authorization: Bearer $CF" "https://api.cloudflare.com/client/v4/zones/$z/dns_records?type=TXT&name=$NAME" | jq '[.result[]|{name,content}]'
