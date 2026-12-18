@@ -1,0 +1,27 @@
+name: Send false-positive reports
+
+# Manual: emails security vendors that wrongly flag dijivizit.com.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list recipients"
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/fp-reports.mjs
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
