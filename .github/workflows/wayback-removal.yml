@@ -1,0 +1,27 @@
+name: Wayback removal request
+
+# Manual: asks archive.org to exclude the previous owner's captures.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print the message"
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/wayback-removal.mjs
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
