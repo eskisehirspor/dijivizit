@@ -156,9 +156,9 @@ export default function HomePage() {
 
       <section
         aria-label="Dijital kartvizit nedir?"
-        className="mx-auto w-full max-w-6xl px-6 pt-28 sm:pt-36"
+        className="mx-auto w-full max-w-6xl px-6 pt-16 sm:pt-36"
       >
-        <p className="max-w-3xl text-xl leading-relaxed text-pretty text-muted-foreground sm:text-2xl">
+        <p className="max-w-3xl text-lg leading-relaxed text-pretty text-muted-foreground sm:text-2xl">
           <strong className="font-semibold text-foreground">Dijital kartvizit</strong>, adınızı,
           unvanınızı, telefonunuzu, WhatsApp&rsquo;ınızı, e-postanızı ve sosyal medya hesaplarınızı
           tek bir web sayfasında toplayan, her zaman güncel kalan kartvizittir. NFC kartla telefona
@@ -167,17 +167,17 @@ export default function HomePage() {
         </p>
       </section>
 
-      <div className="mx-auto w-full max-w-6xl px-6 pt-20 sm:pt-24">
+      <div className="mx-auto w-full max-w-6xl px-6 pt-14 sm:pt-24">
         <WhyDijivizit />
       </div>
 
       <section
         id="kaplamalar"
-        className="mx-auto w-full max-w-6xl scroll-mt-24 px-6 pt-28 sm:pt-36"
+        className="mx-auto w-full max-w-6xl scroll-mt-24 px-6 pt-16 sm:pt-36"
       >
-        <div className="mb-12 flex max-w-2xl flex-col gap-4">
+        <div className="mb-8 flex max-w-2xl flex-col gap-4 sm:mb-12">
           <p className="text-sm font-medium tracking-wide text-muted-foreground">Kaplamalar</p>
-          <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+          <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
             Dijital kartvizit modelleri: altı kaplama.
           </h2>
         </div>
@@ -185,15 +185,15 @@ export default function HomePage() {
         <PlanCards registerHref={registerHref} />
       </section>
 
-      <section className="mx-auto grid w-full max-w-6xl gap-14 px-6 py-28 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
+      <section className="mx-auto grid w-full max-w-6xl gap-14 px-6 py-16 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
         <div>
           <div className="flex max-w-2xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">Nasıl çalışır</p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Dijital kartvizit nasıl yapılır? Üç adım.
             </h2>
           </div>
-          <ol className="mt-16 grid gap-10">
+          <ol className="mt-10 grid gap-6 sm:mt-16 sm:gap-10">
             {STEPS.map((step) => (
               <li key={step.n} className="flex flex-col gap-3 border-t border-border/60 pt-6">
                 <span className="font-mono text-sm text-muted-foreground">{step.n}</span>
@@ -207,15 +207,16 @@ export default function HomePage() {
         </div>
         <LifestyleImage
           src="/landing/lifestyle/tap.webp"
+          className="hidden lg:block"
           alt="Siyah Dijivizit NFC kartvizit telefona dokunduruluyor, ekranda dijital profil açılmış"
         />
       </section>
 
       <section className="border-t border-border/60 bg-neutral-50">
-        <div className="mx-auto w-full max-w-6xl px-6 py-28 sm:py-36">
+        <div className="mx-auto w-full max-w-6xl px-6 py-16 sm:py-36">
           <div className="flex max-w-2xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">Arayüz</p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Kartınız telefonda böyle açılır.
             </h2>
             <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
@@ -228,12 +229,12 @@ export default function HomePage() {
       </section>
 
       <section id="ozellikler" className="scroll-mt-20 border-t border-border/60">
-        <div className="mx-auto w-full max-w-6xl px-6 py-28 sm:py-36">
+        <div className="mx-auto w-full max-w-6xl px-6 py-16 sm:py-36">
           <div className="flex max-w-2xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">
               Dahili CRM · kart verildikten sonra
             </p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Tanışma kartla bitmez. Satışla biter.
             </h2>
             <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
@@ -255,21 +256,25 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-border/60">
-        <div className="mx-auto grid w-full max-w-6xl gap-14 px-6 py-28 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
+        <div className="mx-auto grid w-full max-w-6xl gap-14 px-6 py-16 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
           <LifestyleImage
             src="/landing/lifestyle/handover.webp"
+            className="hidden lg:block"
             alt="Toplantı masasında Dijivizit metal kartvizit karşı tarafa uzatılıyor"
           />
-          <div className="order-first">
+          <div className="order-first min-w-0">
             <div className="flex max-w-2xl flex-col gap-4">
               <p className="text-sm font-medium tracking-wide text-muted-foreground">Kimler için</p>
-              <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+              <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
                 Her tanışma bir fırsat.
               </h2>
             </div>
-            <ul className="mt-16 grid gap-x-10 gap-y-10 sm:grid-cols-2">
+            <ul className="-mx-6 mt-10 flex snap-x snap-mandatory [scrollbar-width:none] gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:mt-16 sm:grid sm:grid-cols-2 sm:gap-x-10 sm:gap-y-10 sm:overflow-visible sm:px-0 sm:pb-0">
               {USE_CASES.map((item) => (
-                <li key={item.title} className="flex flex-col gap-3 border-t border-border/60 pt-6">
+                <li
+                  key={item.title}
+                  className="flex w-[78%] shrink-0 snap-start flex-col gap-3 rounded-3xl bg-neutral-100 p-6 sm:w-auto sm:rounded-none sm:border-t sm:border-border/60 sm:bg-transparent sm:p-0 sm:pt-6"
+                >
                   <h3 className="text-xl font-semibold tracking-tight">{item.title}</h3>
                   <p className="text-base leading-relaxed text-pretty text-muted-foreground">
                     {item.body}
@@ -282,10 +287,10 @@ export default function HomePage() {
       </section>
 
       <section id="karsilastirma" className="scroll-mt-20 border-t border-border/60">
-        <div className="mx-auto w-full max-w-6xl px-6 py-28 sm:py-36">
+        <div className="mx-auto w-full max-w-6xl px-6 py-16 sm:py-36">
           <div className="flex max-w-3xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">Karşılaştırma</p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Dijital kartvizit, kâğıt kartvizit ve NFC kartvizit karşılaştırması
             </h2>
             <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
@@ -293,7 +298,32 @@ export default function HomePage() {
               panelden güncellenir; NFC kart buna telefona dokundurarak paylaşmayı ekler.
             </p>
           </div>
-          <div className="mt-16 overflow-x-auto">
+          <div className="mt-8 divide-y divide-border/60 border-y border-border/60 sm:hidden">
+            {COMPARISON.map(([label, paper, digital, nfc]) => (
+              <details key={label} className="group">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium [&::-webkit-details-marker]:hidden">
+                  {label}
+                  <span
+                    aria-hidden="true"
+                    className="text-xl leading-none font-light text-muted-foreground transition-transform duration-300 group-open:rotate-45"
+                  >
+                    +
+                  </span>
+                </summary>
+                <dl className="grid gap-3 pb-5 text-sm leading-relaxed">
+                  {[paper, digital, nfc].map((v, i) => (
+                    <div key={COMPARISON_COLUMNS[i]}>
+                      <dt className={i === 2 ? "font-medium" : "font-medium text-muted-foreground"}>
+                        {COMPARISON_COLUMNS[i]}
+                      </dt>
+                      <dd className={i === 2 ? "" : "text-muted-foreground"}>{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </details>
+            ))}
+          </div>
+          <div className="mt-16 hidden overflow-x-auto sm:block">
             <table className="w-full min-w-[46rem] text-left text-base">
               <caption className="sr-only">
                 Kâğıt kartvizit, kartsız dijital kartvizit ve Dijivizit NFC kartvizit
@@ -344,7 +374,7 @@ export default function HomePage() {
             . Son güncelleme: <time dateTime={CONTENT_UPDATED}>{formatContentUpdated()}</time>
           </p>
         </div>
-        <div className="mx-auto grid w-full max-w-6xl gap-14 px-6 pb-28 sm:pb-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
+        <div className="mx-auto grid w-full max-w-6xl gap-14 px-6 pb-16 sm:pb-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
           <div className="min-w-0">
             <div className="flex max-w-2xl flex-col gap-4">
               <p className="text-sm font-medium tracking-wide text-muted-foreground">
@@ -354,14 +384,14 @@ export default function HomePage() {
                 NFC kartvizit, kısaca.
               </h3>
             </div>
-            <dl className="mt-12 grid gap-0">
+            <dl className="mt-8 grid gap-0 sm:mt-12">
               {CARD_SPECS.map(([term, detail]) => (
                 <div
                   key={term}
-                  className="grid gap-1 border-t border-border/60 py-5 sm:grid-cols-[10rem_1fr] sm:gap-6"
+                  className="grid gap-1 border-t border-border/60 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6 sm:py-5"
                 >
                   <dt className="font-medium">{term}</dt>
-                  <dd className="text-base leading-relaxed text-pretty text-muted-foreground">
+                  <dd className="text-sm leading-relaxed text-pretty text-muted-foreground sm:text-base">
                     {detail}
                   </dd>
                 </div>
@@ -370,22 +400,26 @@ export default function HomePage() {
           </div>
           <LifestyleImage
             src="/landing/lifestyle/collection.webp"
+            className="hidden lg:block"
             alt="Dijivizit NFC kartvizit kaplamaları: açık ve koyu ahşap, gold, gümüş ve siyah metal"
           />
         </div>
       </section>
 
       <section className="border-t border-border/60">
-        <div className="mx-auto w-full max-w-6xl px-6 py-28 sm:py-36">
+        <div className="mx-auto w-full max-w-6xl px-6 py-16 sm:py-36">
           <div className="flex max-w-2xl flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">Rehber</p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Dijital kartvizit, kısaca.
             </h2>
           </div>
-          <div className="mt-16 grid gap-x-12 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="-mx-6 mt-10 flex snap-x snap-mandatory [scrollbar-width:none] gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:mt-16 sm:grid sm:grid-cols-2 sm:gap-x-12 sm:gap-y-12 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
             {GUIDE_BLOCKS.map((b) => (
-              <article key={b.title} className="flex flex-col gap-3 border-t border-border/60 pt-6">
+              <article
+                key={b.title}
+                className="flex w-[78%] shrink-0 snap-start flex-col gap-3 rounded-3xl bg-neutral-100 p-6 sm:w-auto sm:rounded-none sm:border-t sm:border-border/60 sm:bg-transparent sm:p-0 sm:pt-6"
+              >
                 <h3 className="text-xl font-semibold tracking-tight">{b.title}</h3>
                 <p className="text-base leading-relaxed text-pretty text-muted-foreground">
                   {b.body}
@@ -400,15 +434,15 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-border/60">
-        <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 py-28 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
+        <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 py-16 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
           <div className="flex flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">
               Sık sorulan sorular
             </p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Dijital kartvizit hakkında.
             </h2>
-            <p className="max-w-sm text-base leading-relaxed text-pretty text-muted-foreground">
+            <p className="hidden max-w-sm text-base leading-relaxed text-pretty text-muted-foreground lg:block">
               Ayrıntılar için{" "}
               <Link href="/kartvizit" className="text-foreground underline underline-offset-4">
                 NFC kartvizit
@@ -444,7 +478,7 @@ export default function HomePage() {
           <div className="divide-y divide-border/60 border-y border-border/60">
             {FAQ.map(({ q, a }) => (
               <details key={q} className="group py-2">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-4 text-lg font-medium [&::-webkit-details-marker]:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-4 text-base font-medium sm:text-lg [&::-webkit-details-marker]:hidden">
                   <h3>{q}</h3>
                   <span
                     aria-hidden="true"
@@ -463,41 +497,42 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-border/60">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-6 py-28 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-6 py-16 sm:py-36 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
           <div className="flex flex-col items-start gap-8">
-            <h2 className="max-w-3xl text-5xl leading-[1.02] font-semibold tracking-tight text-balance sm:text-7xl">
+            <h2 className="max-w-3xl text-4xl leading-[1.02] font-semibold tracking-tight text-balance sm:text-7xl">
               Kartvizit bitti.
             </h2>
             <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-              Kaplamanı seç, bilgilerini bırak; seni arayıp kartını birlikte hazırlayalım. Davet
-              kodun varsa hemen hesabını da oluşturabilirsin.
+              Ücretsiz profilini hemen aç. NFC kart istersen kaplamanı seç, bilgilerini bırak; seni
+              arayıp kartını birlikte hazırlayalım.
             </p>
             <div className="flex flex-wrap items-center gap-3">
-              <Link
-                href="/siparis"
-                className="inline-flex h-12 items-center rounded-full bg-neutral-950 px-6 text-base font-medium text-white transition-colors hover:bg-neutral-800"
-              >
-                Talep oluştur
-              </Link>
               <a
                 href={registerHref}
-                className="inline-flex h-12 items-center rounded-full border border-border px-6 text-base font-medium transition-colors hover:bg-muted"
+                className="inline-flex h-12 items-center rounded-full bg-neutral-950 px-6 text-base font-medium text-white transition-colors hover:bg-neutral-800 active:scale-[0.98]"
               >
-                Davet koduyla başla
+                Ücretsiz başla
               </a>
+              <Link
+                href="/siparis"
+                className="inline-flex h-12 items-center rounded-full border border-border px-6 text-base font-medium transition-colors hover:bg-muted active:scale-[0.98]"
+              >
+                NFC kart talebi
+              </Link>
             </div>
           </div>
           <LifestyleImage
             src="/landing/lifestyle/hand.webp"
+            className="hidden sm:block"
             alt="Elde tutulan mat siyah metal Dijivizit NFC kartvizit"
           />
         </div>
       </section>
       <section id="iletisim" className="scroll-mt-20 border-t border-border/60">
-        <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 py-28 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
+        <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 py-16 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
           <div className="flex flex-col gap-4">
             <p className="text-sm font-medium tracking-wide text-muted-foreground">İletişim</p>
-            <h2 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
               Bize ulaş.
             </h2>
             <p className="text-lg leading-relaxed text-pretty text-muted-foreground">

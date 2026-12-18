@@ -1,7 +1,15 @@
 /** A tall lifestyle photo shown beside a text section (below it on phones). */
-export function LifestyleImage({ src, alt }: { src: string; alt: string }) {
+export function LifestyleImage({
+  src,
+  alt,
+  className = "",
+}: {
+  src: string;
+  alt: string;
+  className?: string;
+}) {
   return (
-    <div className="lg:sticky lg:top-28 lg:self-start">
+    <div className={`lg:sticky lg:top-28 lg:self-start ${className}`}>
       <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-muted">
         {/* eslint-disable-next-line @next/next/no-img-element -- static stills; no image optimizer on Workers */}
         <img

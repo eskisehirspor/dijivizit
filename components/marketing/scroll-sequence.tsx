@@ -61,12 +61,15 @@ export function ScrollSequence({
   mobile,
   captions,
   heightVh = 520,
+  mobileHeightVh = 320,
   children,
 }: {
   desktop: SequenceSource;
   mobile?: SequenceSource;
   captions: SequenceCaption[];
   heightVh?: number;
+  /** Shorter scroll on phones so the page is not endless. */
+  mobileHeightVh?: number;
   children?: React.ReactNode;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
@@ -212,7 +215,16 @@ export function ScrollSequence({
   }, [desktop, mobile]);
 
   return (
-    <section ref={sectionRef} className="relative" style={{ height: `${heightVh}vh` }}>
+    <section
+      ref={sectionRef}
+      className="relative h-[var(--seq-h-m)] sm:h-[var(--seq-h)]"
+      style={
+        {
+          "--seq-h": `${heightVh}vh`,
+          "--seq-h-m": `${mobileHeightVh}vh`,
+        } as React.CSSProperties
+      }
+    >
       <div className="sticky top-0 h-svh w-full overflow-hidden bg-[#c9c6c1]">
         <canvas
           ref={canvasRef}

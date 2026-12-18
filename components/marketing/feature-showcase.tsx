@@ -489,11 +489,11 @@ const FEATURES: Feature[] = [
 
 export function FeatureShowcase() {
   return (
-    <ul className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="-mx-6 mt-10 flex snap-x snap-mandatory [scrollbar-width:none] gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:mt-16 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
       {FEATURES.map((f) => (
         <li
           key={f.title}
-          className={`flex flex-col overflow-hidden rounded-3xl ${
+          className={`flex w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-3xl sm:w-auto ${
             f.dark
               ? "bg-[radial-gradient(120%_70%_at_50%_100%,#2b2b31,#0a0a0b_70%)] text-white"
               : "bg-neutral-100"

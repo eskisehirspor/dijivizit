@@ -83,7 +83,7 @@ export function WhyDijivizit({
 }) {
   const Heading = headingLevel;
   return (
-    <section className={cn("flex flex-col gap-12", className)}>
+    <section className={cn("flex flex-col gap-8 sm:gap-12", className)}>
       <div className="flex max-w-2xl flex-col gap-4">
         <p className="text-sm font-medium tracking-wide text-muted-foreground">Neden Dijivizit</p>
         <Heading className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
@@ -95,12 +95,16 @@ export function WhyDijivizit({
       </div>
       <ul className="grid gap-px overflow-hidden rounded-3xl border border-border/60 bg-border/60 sm:grid-cols-2 lg:grid-cols-3">
         {FEATURES.map(({ icon: Icon, title, body }) => (
-          <li key={title} className="flex flex-col gap-3 bg-background p-7 sm:p-8">
-            <span className="flex size-10 items-center justify-center rounded-full bg-neutral-950 text-white">
+          <li key={title} className="flex gap-4 bg-background p-5 sm:flex-col sm:gap-3 sm:p-8">
+            <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-neutral-950 text-white sm:size-10">
               <Icon className="size-5" aria-hidden="true" />
             </span>
-            <h3 className="text-lg font-semibold tracking-tight">{title}</h3>
-            <p className="leading-relaxed text-pretty text-muted-foreground">{body}</p>
+            <div className="flex flex-col gap-1 sm:gap-3">
+              <h3 className="text-base font-semibold tracking-tight sm:text-lg">{title}</h3>
+              <p className="text-sm leading-relaxed text-pretty text-muted-foreground sm:text-base">
+                {body}
+              </p>
+            </div>
           </li>
         ))}
       </ul>
