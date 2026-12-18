@@ -45,7 +45,7 @@ export function GET() {
   const rows = [...CARD_FINISHES, DIGITAL].map((f) => {
     const row: Record<(typeof COLS)[number], string> = {
       item_id: feedItemId(f),
-      title: isDigital(f) ? `${f.name}, yıllık` : f.name,
+      title: isDigital(f) ? "Dijivizit Pro, yıllık (dijital kartvizit + satış takibi)" : f.name,
       description: productDescription(f),
       url: productUrl(f),
       image_url: feedImage(f),
