@@ -33,6 +33,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { title: TITLE, description: DESCRIPTION, url: "/" },
   twitter: { title: TITLE, description: DESCRIPTION },
+  // Google Business Profile website verification (Dec 2026).
+  other: { "business-profile-verification": "oADFPsJPIwOO-tmlXYBo-lPBRMCiquUCWu_euEirDec" },
 };
 
 const JSON_LD = {
