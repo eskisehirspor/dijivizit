@@ -1,6 +1,6 @@
 // Sends false-positive review requests for dijivizit.com to security vendors.
 // Run via .github/workflows/fp-reports.yml (manual).
-const { RESEND_API_KEY, DRY_RUN } = process.env;
+const { RESEND_API_KEY, DRY_RUN, ONLY } = process.env;
 if (!RESEND_API_KEY && !DRY_RUN) throw new Error("RESEND_API_KEY missing");
 
 const VENDORS = [
@@ -10,6 +10,7 @@ const VENDORS = [
   ["CyRadar", "virustotal@cyradar.com"],
   ["Lionic", "support@lionic.com"],
   ["Bitdefender", "virus_submission@bitdefender.com"],
+  ["Chong Lua Dao", "info@chongluadao.vn"],
 ];
 
 const body = (vendor) => `Hello ${vendor} team,
@@ -32,6 +33,7 @@ Gorkem Sonmez
 Dijivizit`;
 
 for (const [vendor, to] of VENDORS) {
+  if (ONLY && vendor !== ONLY) continue;
   const msg = {
     from: "Dijivizit <talep@dijivizit.com>",
     to: [to],

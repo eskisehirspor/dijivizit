@@ -8,6 +8,10 @@ on:
         description: "Only list recipients"
         default: true
         type: boolean
+      only:
+        description: "Send only to this vendor name (empty = all)"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -24,4 +28,5 @@ jobs:
       - run: node scripts/fp-reports.mjs
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
