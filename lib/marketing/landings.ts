@@ -97,6 +97,14 @@ export const LANDINGS: Landing[] = [
     ],
     faq: [
       {
+        q: "Temassız kartvizit ve çipli kartvizit NFC kartvizitle aynı mı?",
+        a: "Evet. Temassız, çipli ve akıllı kartvizit, içinde NFC çipi olan ve telefona dokundurunca profil açan kartın farklı adlarıdır.",
+      },
+      {
+        q: "NFC karta bilgi nasıl yüklenir?",
+        a: "Dijivizit kartlarına bir şey yüklemeniz gerekmez: kart, profilinizin bağlantısıyla hazır gelir. Bilgilerinizi panelden değiştirirsiniz; kart aynı kalır, yeni bilgileri gösterir. Boş bir NFC kartı kendiniz programlamak isterseniz NFC Tools gibi bir uygulamayla karta link yazarsınız.",
+      },
+      {
         q: "NFC kartvizit için karşı tarafın uygulama indirmesi gerekir mi?",
         a: "Hayır. Profil telefonun tarayıcısında açılır; iPhone ve Android'de ek bir uygulama gerekmez.",
       },
@@ -145,7 +153,7 @@ export const LANDINGS: Landing[] = [
         heading: "Dijital kartvizit nedir?",
         paragraphs: [
           "Dijital kartvizit, kâğıt kartvizitin telefonda açılan hâlidir: adınız, unvanınız, telefonunuz, WhatsApp'ınız, e-postanız, adresiniz ve sosyal hesaplarınız tek bir web sayfasında durur. Bu sayfa bir bağlantıyla, QR kodla ya da NFC kartla paylaşılır; karşı tarafın uygulama indirmesi gerekmez.",
-          "Kâğıttan farkı, bilgilerin her zaman güncel kalmasıdır. Numaranız ya da unvanınız değişince panelden düzeltirsiniz; daha önce kartınızı alan herkes yeni bilgiyi görür. Mobil kartvizit, elektronik kartvizit, cep kartviziti ve e-kartvizit aynı şeyin farklı adlarıdır.",
+          "Kâğıttan farkı, bilgilerin her zaman güncel kalmasıdır. Numaranız ya da unvanınız değişince panelden düzeltirsiniz; daha önce kartınızı alan herkes yeni bilgiyi görür. Sanal kartvizit, mobil kartvizit, elektronik kartvizit, cep kartviziti ve e-kartvizit aynı şeyin farklı adlarıdır; NFC çipli bir kartla paylaşılınca buna akıllı, temassız ya da çipli kartvizit de denir.",
         ],
       },
       {
@@ -238,6 +246,10 @@ export const LANDINGS: Landing[] = [
       {
         q: "Dijital kartvizit fiyatları ne kadar?",
         a: "Dijivizit'te NFC kartla birlikte 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
+      },
+      {
+        q: "Sanal kartvizit, mobil kartvizit ve dijital kartvizit aynı şey mi?",
+        a: "Evet. Hepsi telefonda açılan, bağlantı, QR kod ya da NFC kartla paylaşılan kartviziti anlatır. Dijivizit'te dijital profiliniz ücretsizdir; isterseniz NFC kart eklersiniz.",
       },
       {
         q: "Dijital kartvizit hangi telefonlarda açılır?",

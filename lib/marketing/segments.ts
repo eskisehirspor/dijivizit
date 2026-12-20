@@ -7,6 +7,7 @@
 import type { Landing } from "@/lib/marketing/landings";
 import { MORE_MESLEK } from "@/lib/marketing/segments-meslek-2";
 import { MORE_SEHIR } from "@/lib/marketing/segments-sehir-2";
+import { THIRD_SEHIR } from "@/lib/marketing/segments-sehir-3";
 
 const PARENT = { name: "Dijital kartvizit", href: "/dijital-kartvizit" };
 
@@ -1544,6 +1545,7 @@ export const SEGMENTS: Landing[] = [
   ...MORE_MESLEK,
   ...BASE_SEGMENTS.filter((s) => s.kind === "sehir"),
   ...MORE_SEHIR,
+  ...THIRD_SEHIR,
 ];
 
 export function getSegment(segment: string): Landing | undefined {
