@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { User } from "lucide-react";
 
+import { AvatarIsland } from "@/components/card/avatar-island";
 import { LeaveContact } from "@/components/card/leave-contact";
 import { iconForLinkPlatform } from "@/components/card/platform-icons";
 import { PublicBankCard } from "@/components/card/public-bank-card";
@@ -78,6 +79,29 @@ export async function PublicCardView({
     ? ({ "--primary": theme.accent, "--primary-foreground": theme.accentText } as CSSProperties)
     : undefined;
 
+  const photoClass = cn(
+    "size-[200px] shrink-0 overflow-hidden rounded-full bg-muted ring-1 ring-border/60",
+    coverUrl && "size-[160px] ring-4 ring-background",
+  );
+  const photo = avatarUrl ? (
+    // eslint-disable-next-line @next/next/no-img-element -- remote storage URLs; next/image failed in-app
+    <img
+      src={avatarUrl}
+      alt={card.fullName ?? ""}
+      width={200}
+      height={200}
+      className="size-full object-cover"
+    />
+  ) : (
+    <span className="flex size-full items-center justify-center text-muted-foreground">
+      {initials ? (
+        <span className="text-3xl font-medium tracking-wide">{initials}</span>
+      ) : (
+        <User aria-hidden="true" className="size-10" />
+      )}
+    </span>
+  );
+
   return (
     <Wrapper
       className={cn(
@@ -102,31 +126,13 @@ export async function PublicCardView({
               <PublicShareMenu publicId={card.publicId} publicUrl={publicUrl} />
             </div>
           )}
-          <div
-            className={cn(
-              "size-[200px] shrink-0 overflow-hidden rounded-full bg-muted ring-1 ring-border/60",
-              coverUrl && "size-[160px] ring-4 ring-background",
-            )}
-          >
-            {avatarUrl ? (
-              // eslint-disable-next-line @next/next/no-img-element -- remote storage URLs; next/image failed in-app
-              <img
-                src={avatarUrl}
-                alt={card.fullName ?? ""}
-                width={200}
-                height={200}
-                className="size-full object-cover"
-              />
-            ) : (
-              <span className="flex size-full items-center justify-center text-muted-foreground">
-                {initials ? (
-                  <span className="text-3xl font-medium tracking-wide">{initials}</span>
-                ) : (
-                  <User aria-hidden="true" className="size-10" />
-                )}
-              </span>
-            )}
-          </div>
+          {preview ? (
+            <div className={photoClass}>{photo}</div>
+          ) : (
+            <AvatarIsland size={coverUrl ? 160 : 200} name={card.fullName} className={photoClass}>
+              {photo}
+            </AvatarIsland>
+          )}
 
           <div className="flex flex-col gap-1.5">
             {card.fullName ? (
