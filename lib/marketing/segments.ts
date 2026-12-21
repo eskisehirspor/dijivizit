@@ -931,6 +931,7 @@ const BASE_SEGMENTS: Landing[] = [
       "qr-kod-kartvizit",
       "yeni-isletme-kontrol-listesi",
       "instagram-kartvizit",
+      "google-yorum-qr-kodu",
       "ucretsiz-dijital-kartvizit",
     ],
     siblings: [

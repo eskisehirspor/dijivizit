@@ -3284,7 +3284,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Yabancılarla dijital kartvizit paylaşmak",
         paragraphs: [
           "Dijital kartvizitte ayrı bir İngilizce kart bastırmanız gerekmez. Dijivizit profili telefonunun dili Türkçe olmayan ziyaretçiye düğmeleri İngilizce gösterir: Call, Save to Contacts, Leave my details gibi. Ad, telefon ve e-posta zaten dilden bağımsızdır; Hakkımda yazısına kısa bir İngilizce paragraf ekleyerek kendinizi iki dilde tanıtabilirsiniz.",
-          "Numaralarınızı +90 ile girin; yabancı muhatabınız profilden tek dokunuşla arar, WhatsApp'tan yazar ya da sizi rehberine kaydeder. Profili NFC kartla, QR kodla ya da linki mesajla gönderek paylaşırsınız.",
+          "Numaralarınızı +90 ile girin; yabancı muhatabınız profilden tek dokunuşla arar, WhatsApp'tan yazar ya da sizi rehberine kaydeder. Profili NFC kartla, QR kodla ya da linki mesajla göndererek paylaşırsınız.",
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
       },
@@ -3393,7 +3393,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Kâğıt yerine PVC, ahşap ya da metal",
         paragraphs: [
           "Kâğıt kartvizit dağıtılır ve tükenir; bilgileriniz değişince kalan kartlar kullanılamaz. Tek bir kartla çok kişiye ulaşmak isterseniz NFC kartvizit başka bir yol sunar: kartı karşınızdakinin telefonuna dokundurursunuz, dijital profiliniz açılır ve sizi rehberine kaydeder. Kart sizde kalır, bilgiler panelden güncellenir.",
-          `Dijivizit'te kâğıt yerine üç malzeme var: kadife dokulu mat siyah PVC ${formatTry(PVC_PRICE)}, lazerle yakılmış logolu koyu ve açık ahşap ${formatTry(WOOD_PRICE)}, lazer kazımalı siyah, gümüş ve gold metal ${formatTry(METAL_PRICE)}. Fiyatlara KDV, kargo ve ilk yıl dijital profil dahildir; kart ${PROMISES.deliveryHours} saat içinde teslim edilir.`,
+          `Dijivizit'te kâğıt yerine üç malzeme var: kadife dokulu mat siyah PVC ${formatTry(PVC_PRICE)}, lazerle yakılmış logolu koyu ve açık ahşap ${formatTry(WOOD_PRICE)}, lazer kazımalı siyah, gümüş ve gold metal ${formatTry(METAL_PRICE)}. Fiyatlara KDV ve kargo dahildir, kartla 1 yıl Pro da gelir; kart ${PROMISES.deliveryHours} saat içinde teslim edilir.`,
         ],
         link: { href: "/nfc-kartvizit", label: "NFC kartvizit modelleri ve fiyatları" },
       },
@@ -3463,7 +3463,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "WhatsApp için örnek mesajlar",
         paragraphs: [
           "WhatsApp'ta mesaj kısa ve samimi olmalı, ama ilk mesajda hâlâ kim olduğunuzu söylemelisiniz; karşınızdaki kişi numaranızı henüz kaydetmemiş olabilir.",
-          'Fuar sonrası: "Merhaba Ayşe Hanım, ben Dijivizit\'ten Mehmet. Dün fuarda standınızda paketleme hattınızı konuşmuştuk. Bahsettiğim örnek çalışmayı ekliyorum. Önümüzdeki hafta 15 dakikalık bir görüşme için uygun olduğunuz bir gün var mı?"',
+          'Fuar sonrası: "Merhaba Ayşe Hanım, ben Ege Ambalaj\'dan Mehmet. Dün fuarda standınızda paketleme hattınızı konuşmuştuk. Bahsettiğim örnek çalışmayı ekliyorum. Önümüzdeki hafta 15 dakikalık bir görüşme için uygun olduğunuz bir gün var mı?"',
           'Toplantı sonrası: "Merhaba Can Bey, bugünkü görüşme için teşekkürler. Konuştuğumuz gibi fiyat çalışmasını cuma gününe kadar göndereceğim. Bu arada aklınıza gelen bir soru olursa buradan yazabilirsiniz."',
           'Etkinlik sonrası, satış amacı olmadan: "Merhaba Elif, dünkü girişimcilik buluşmasında tanışmıştık. Bahsettiğim muhasebe programı buydu: [link]. İşine yararsa sevinirim, görüşmek üzere."',
         ],
@@ -3497,7 +3497,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Tanıştığınız kişileri unutmamak için",
         paragraphs: [
           "Takip mesajının en büyük düşmanı unutmaktır: cebe konan kâğıt kartvizitler çantada kalır, notlar kaybolur. Tanışır tanışmaz kişiyi kaydedin ve yanına kısa bir not düşün: nerede tanıştınız, ne konuştunuz, ne söz verdiniz.",
-          'Dijivizit panelinde aldığınız kâğıt kartvizitin fotoğrafını çektiğinizde ad, unvan, şirket ve telefon otomatik okunur. Sizin kartınızı okutan kişi de profilinizdeki "Bilgilerimi bırak" ile adını ve numarasını iletebilir. Bu kişiler Kişiler listenize düşer; her birine not ekleyip "1 hafta sonra ara" gibi bir takip hatırlatması kurabilirsiniz. Günü gelince hatırlatma sabah e-postanıza gelir, WhatsApp mesajı hazır yazılmış olur. Mesajı gönderen yine sizsiniz; Dijivizit kimseye sizin adınıza otomatik mesaj atmaz.',
+          'Dijivizit panelinde aldığınız kâğıt kartvizitin fotoğrafını çektiğinizde ad, unvan, şirket ve telefon otomatik okunur (Pro planda). Sizin kartınızı okutan kişi de profilinizdeki "Bilgilerimi bırak" ile adını ve numarasını iletebilir. Bu kişiler Kişiler listenize düşer; her birine not ekleyip "1 hafta sonra ara" gibi bir takip hatırlatması kurabilirsiniz. Günü gelince hatırlatma sabah e-postanıza gelir, WhatsApp mesajı hazır yazılmış olur. Mesajı gönderen yine sizsiniz; Dijivizit kimseye sizin adınıza otomatik mesaj atmaz.',
         ],
         link: { href: "/dijital-kartvizit", label: "Dijital kartvizit nedir?" },
       },
@@ -3613,7 +3613,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Kartvizitiniz hazır mı?",
         paragraphs: [
-          "Henüz bir dijital kartviziniz yoksa ücretsiz dijital kartvizit oluşturucuyla birkaç dakikada profil hazırlayabilir, QR kartvizit oluşturucuyla kâğıt kartınıza ya da sunumunuza ekleyeceğiniz QR kodu alabilirsiniz. Kartı dokundurarak paylaşmak isterseniz NFC kartvizit modellerine bakabilirsiniz.",
+          "Henüz bir dijital kartvizitiniz yoksa ücretsiz dijital kartvizit oluşturucuyla birkaç dakikada profil hazırlayabilir, QR kartvizit oluşturucuyla kâğıt kartınıza ya da sunumunuza ekleyeceğiniz QR kodu alabilirsiniz. Kartı dokundurarak paylaşmak isterseniz NFC kartvizit modellerine bakabilirsiniz.",
         ],
         link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
       },
@@ -3634,6 +3634,226 @@ export const NEW_GUIDES: Guide[] = [
       {
         q: "Asansör konuşmasını ezberlemeli miyim?",
         a: "Ana mesajı ve sırayı bilin ama kelimesi kelimesine ezberlemeyin. Karşınızdaki kişiye ve ortama göre küçük değişiklikler yapmak konuşmayı daha doğal kılar.",
+      },
+    ],
+  },
+  {
+    slug: "google-yorum-qr-kodu",
+    label: "Google yorum QR kodu",
+    title: "Google Yorum QR Kodu ve Linki Nasıl Oluşturulur?",
+    description:
+      "Google yorum QR kodu ve linki nasıl oluşturulur? İşletme Profili'nden adım adım alma, müşteriden yorum isteme örnekleri, kodu koyacağınız yerler ve kurallar.",
+    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
+    published: "2026-12-21",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Google yorum linkini ve QR kodunu Google'ın kendisi ücretsiz verir. Bilgisayarda işletmenizi yöneten Google hesabıyla İşletme Profilinize girin, yorumlar bölümünde Daha fazla yorum alın seçeneğini açın; linki kopyalayın ya da QR kodu görsel olarak kaydedin. Müşteri linke dokunduğunda ya da kodu okuttuğunda işletmenize yorum yazabileceği ekrana ulaşır.",
+        ],
+      },
+      {
+        heading: "Adım adım: link ve QR kodu alma",
+        paragraphs: [
+          "İşletmenizin Google'da doğrulanmış bir İşletme Profili olmalı ve profili yöneten hesapla oturum açmış olmalısınız. Google'ın yardım sayfasına göre QR kod şu an yalnızca bilgisayardaki tarayıcıda oluşturulabiliyor.",
+        ],
+        list: [
+          "Bilgisayarda Google'da işletmenizin adını aratıp İşletme Profilinizi açın.",
+          "Yorumları oku bölümüne girin ve Daha fazla yorum alın seçeneğine tıklayın.",
+          "Linki kopyalayın ya da e-posta, WhatsApp gibi seçeneklerle doğrudan paylaşın.",
+          "QR kod için koda sağ tıklayıp Resmi farklı kaydet'i seçin.",
+          "Kodu bastırmadan önce kendi telefonunuzla okutun; doğru işletmenin açıldığından emin olun.",
+        ],
+        link: {
+          href: "https://support.google.com/business/answer/16816815?hl=tr",
+          label: "Google yardım: yorum linki ve QR kodu oluşturma",
+        },
+      },
+      {
+        heading: "QR kodu nereye koymalı?",
+        paragraphs: [
+          "Kod, müşterinin işini bitirdiği ve birkaç saniyesi olduğu yerde işe yarar. Kapıdan girerken değil, memnun ayrılırken görülmelidir.",
+        ],
+        list: [
+          "Restoran ve kafe: hesap kutusunun içi ya da kasanın yanı.",
+          "Kuaför ve güzellik salonu: ayna kenarı veya ödeme noktası.",
+          "Otel ve pansiyon: resepsiyon ve çıkış günü verilen not.",
+          "Usta ve servis: teslim formu ya da faturanın altı.",
+          "Online satış: paketin içine koyduğunuz teşekkür kartı.",
+        ],
+        link: {
+          href: "/dijital-kartvizit/restoran-kafe",
+          label: "Restoran ve kafeler için dijital kartvizit",
+        },
+      },
+      {
+        heading: "Müşteriden yorum nasıl istenir?",
+        paragraphs: [
+          "En doğal yol, işin hemen ardından kısa ve kişisel bir ricadır. Yazıp gönderecekseniz linki mesajın sonuna koyun ve tek bir şey isteyin.",
+          'Yüz yüze: "Memnun kaldıysanız ya da bir eksiğimiz olduysa Google\'da yazmanız bize çok yardımcı olur; kod burada."',
+          'WhatsApp: "Merhaba Derya Hanım, bugün bizi tercih ettiğiniz için teşekkürler. Deneyiminizi Google\'da birkaç cümleyle anlatırsanız seviniriz: [yorum linki]"',
+          "Aynı kişiye defalarca hatırlatma göndermeyin. Yorum yazmak için Google hesabı gerekir; hesabı olmayan ya da yazmak istemeyen müşteriyi zorlamayın.",
+        ],
+        link: { href: "/rehber/whatsapp-kartvizit", label: "WhatsApp linki ve QR kodu" },
+      },
+      {
+        heading: "Yapmamanız gerekenler",
+        paragraphs: [
+          "Yorum istemek serbesttir, yorumu satın almak değil. Google, yorum karşılığında ücretsiz ya da indirimli ürün ve hizmet sunmayı açıkça yasaklıyor; mevcut bir yorumu değiştirtmek ya da olumsuz yorumu kaldırtmak için teklif yapmak da buna dahil.",
+        ],
+        list: [
+          '"Yorum yapana ikram" ya da "5 yıldıza indirim" gibi kampanyalar yapmayın.',
+          "Çalışanlarınıza veya tanıdıklarınıza müşteri gibi yorum yazdırmayın.",
+          "Yalnızca memnun müşterilere sormayın; herkese aynı şekilde sorun.",
+          "Yorumu müşterinin yerine yazmayın, yıldız sayısı da önermeyin.",
+        ],
+        link: {
+          href: "https://support.google.com/business/answer/3474122?hl=tr",
+          label: "Google yardım: yorum alma ve yanıtlama",
+        },
+      },
+      {
+        heading: "Gelen yorumlara yanıt vermek",
+        paragraphs: [
+          "Yanıtınızı yalnızca yorumu yazan değil, sizi araştıran sonraki müşteri de okur. Kısa yazın, herkese aynı teşekkürü kopyalamayın ve yanıtı reklama çevirmeyin.",
+          "Olumsuz yorumda önce sorunu anladığınızı gösterin, hata sizdeyse özür dileyin ve çözüm için bir iletişim yolu verin. Müşterinin telefonunu, sipariş ayrıntısını ya da başka kişisel bilgisini yanıtta paylaşmayın.",
+        ],
+      },
+      {
+        heading: "Yorum linkini dijital kartvizitinize ekleyin",
+        paragraphs: [
+          "Google'ın verdiği QR kod yalnızca yorum ekranını açar. Müşterinin sizi rehberine kaydetmesini, WhatsApp'tan yazmasını ya da Instagram'ınızı bulmasını da istiyorsanız hepsini tek profilde toplayabilirsiniz. Dijivizit'te yorum linkinizi web sitesi bağlantısı olarak ekleyip etiketine \"Google'da yorum yazın\" diyebilirsiniz; ücretsiz planda da çalışır.",
+          "Hangisini seçeceğiniz amaca bağlı. Kasada tek istediğiniz yorumsa Google'ın kendi kodu daha kısa yoldur, çünkü bir dokunuş eksiktir. Kartvizitinizde, broşürde ya da e-posta imzanızda ise tek profil linki daha çok işe yarar. Google'da yorum sayınızı ya da sıralamanızı artıracağını hiçbir kart veya kod garanti edemez.",
+        ],
+        link: { href: "/dijital-kartvizit-olustur", label: "Ücretsiz dijital kartvizit oluştur" },
+      },
+    ],
+    faq: [
+      {
+        q: "Google yorum QR kodu ücretli mi?",
+        a: "Hayır. Google, İşletme Profili olan işletmelere yorum linkini ve QR kodunu ücretsiz verir. Kodu bastırmak ya da stant yaptırmak isterseniz yalnızca baskı masrafınız olur.",
+      },
+      {
+        q: "Google yorum QR kodunu telefondan oluşturabilir miyim?",
+        a: "Google'ın yardım sayfasına göre QR kod şu an yalnızca bilgisayardaki tarayıcıda oluşturulabiliyor. Kodu bilgisayarda kaydedip telefonunuza gönderebilirsiniz.",
+      },
+      {
+        q: "Yorum yapana indirim verebilir miyim?",
+        a: "Hayır. Google, yorum karşılığında ücretsiz ya da indirimli ürün ve hizmet sunulmasını yasaklıyor. Karşılık önermeden yorum istemek ise serbesttir.",
+      },
+      {
+        q: "Müşterinin yorum için Google hesabı olmalı mı?",
+        a: "Evet. Google'da yorum yazabilmek için bir Google hesabıyla oturum açmak gerekir.",
+      },
+    ],
+  },
+  {
+    slug: "statik-dinamik-qr-kod-farki",
+    label: "Statik ve dinamik QR kod",
+    title: "Statik ve Dinamik QR Kod Farkı: Hangisini Seçmeli?",
+    description:
+      "Statik ve dinamik QR kod farkı nedir? QR kodun süresi dolar mı, içeriği sonradan değişir mi, broşür ve kartvizit için hangisi uygun? Baskıdan önce okuyun.",
+    image: "/rehber/qr-kod-kartvizit.jpg",
+    imageAlt: "Deri kartlıktan çıkarılan siyah Dijivizit NFC kartvizit",
+    published: "2026-12-21",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Statik QR kodda bilgi doğrudan kodun içindedir: süresi dolmaz ama içeriği sonradan değiştirilemez. Dinamik QR kodda ise yalnızca bir link vardır; linkin açtığı içeriği kodu yeniden bastırmadan değiştirebilir, çoğu hizmette okutma sayısını da görebilirsiniz. Karşılığında kod, linki yöneten hizmet çalıştığı sürece çalışır. Hiç değişmeyecek bilgi için statik, değişebilecek ya da ölçmek istediğiniz içerik için dinamik kod seçin.",
+        ],
+      },
+      {
+        heading: "Statik QR kod nasıl çalışır?",
+        paragraphs: [
+          "Siyah beyaz kareler bilginin kendisini taşır: bir web adresi, Wi-Fi şifresi ya da kişi kartı. Telefon kodu okuduğunda bilgiyi doğrudan görür, arada bir hizmet yoktur. Bu yüzden Wi-Fi ve kişi kartı kodları internet olmadan da okunur.",
+          "Bilgi uzadıkça kareler çoğalır ve küçülür. İçine ad, unvan, iki telefon, adres ve web sitesi yazılmış bir kişi kartı kodu, tek bir kısa link taşıyan koda göre daha sıktır; küçük basıldığında daha zor okunur.",
+        ],
+        link: { href: "/rehber/vcf-dosyasi-nedir", label: "vCard ve VCF dosyası nedir?" },
+      },
+      {
+        heading: "Dinamik QR kod nasıl çalışır?",
+        paragraphs: [
+          "Kodun içinde sabit bir link bulunur, asıl içerik o linkin arkasındaki sayfadadır. Sayfayı ya da yönlendirmeyi değiştirdiğinizde basılı kod aynı kalır, okutan kişi yeni içeriği görür. Okutma bir sayfa üzerinden geçtiği için kaç kez açıldığı da sayılabilir.",
+          "Zayıf noktası bağımlılıktır. İnternet gerekir ve linki yöneten hizmet kapanırsa, üyeliğiniz biterse ya da alan adı yenilenmezse basılı kodlarınız boşa çıkabilir.",
+        ],
+      },
+      {
+        heading: "Farklar bir bakışta",
+        paragraphs: [],
+        list: [
+          "İçeriği değiştirme: statikte yeni kod gerekir, dinamikte kod aynı kalır.",
+          "Süre: statik kodun süresi yoktur; dinamik kod hizmet açık olduğu sürece çalışır.",
+          "Okutma sayısı: statik kod kendisi saymaz; dinamikte genellikle görülür.",
+          "İnternet: kişi kartı ve Wi-Fi içeren statik kod internetsiz okunur, dinamik kod internet ister.",
+          "Ücret: statik kod genellikle ücretsizdir; dinamik kodlarda hizmete göre ücretsiz sınır ya da abonelik olabilir.",
+          "Görünüm: ikisi de aynı görünür; yalnızca koda bakarak ayırt etmek zordur.",
+        ],
+      },
+      {
+        heading: "QR kodun süresi dolar mı?",
+        paragraphs: [
+          "Kodun kendisinin bir son kullanma tarihi yoktur; duran şey, kodun gittiği linktir. Statik bir kod bile içindeki web sayfası kaldırılırsa hata açar. Ücretsiz deneme süresiyle oluşturulan dinamik kodlarda ise deneme bitince yönlendirme durabilir.",
+          "Bu yüzden baskıdan önce hizmete şunları sorun:",
+        ],
+        list: [
+          "Ücretsiz sürüm ne kadar geçerli, süre bitince kod ne açıyor?",
+          "Aboneliği bırakırsam basılı kodlarım çalışmaya devam eder mi?",
+          "Okutma sayısında bir üst sınır var mı?",
+          "Okutan kişiye reklam ya da ara sayfa gösteriliyor mu?",
+        ],
+      },
+      {
+        heading: "Hangi iş için hangisi?",
+        paragraphs: [],
+        list: [
+          "Misafir Wi-Fi'ı: statik. Şifre değişince yenisini basmak kolaydır.",
+          "Kendi web sitenizin ana sayfası: statik yeterlidir; adres sizin, içeriği zaten değiştirebilirsiniz.",
+          "Broşür, afiş ve fuar standı: dinamik; kampanya bitince sayfayı değiştirirsiniz.",
+          "Yıllarca aynı kalacak numara ve e-posta: statik kişi kartı kodu.",
+          "Numarası, unvanı ya da şirketi değişebilecek kişinin kartviziti: dinamik.",
+        ],
+        link: { href: "/rehber/qr-kod-kartvizit", label: "QR kod kartvizit rehberi" },
+      },
+      {
+        heading: "Kartvizitte iki yol: ücretsiz araç ve dijital profil",
+        paragraphs: [
+          "Dijivizit'te iki türü de kullanabilirsiniz. Ücretsiz QR kartvizit aracı statik kod üretir: bilgileriniz kodun içine yazılır, üyelik gerekmez ve kod süresiz çalışır. Numaranız değişirse yeni kod oluşturmanız gerekir.",
+          "Dijital kartvizitin QR kodu ise dinamik mantıkla çalışır. Kod profil linkinize gider; bilgilerinizi panelden değiştirirsiniz, link ve kod aynı kalır. Profil, link, QR kod ve temel istatistik ücretsiz planda süresizdir. Her stand ya da broşür için ayrı kod oluşturup hangisinin kişi getirdiğini karşılaştırmak isterseniz kampanya takibi Pro plandadır.",
+        ],
+        link: { href: "/qr-kartvizit-olustur", label: "Ücretsiz QR kartvizit oluştur" },
+      },
+      {
+        heading: "Baskıdan önce son kontrol",
+        paragraphs: [
+          "Hangi türü seçerseniz seçin, hatalı basılmış kodu geri almanın yolu yoktur. Birkaç dakikalık kontrol yeterlidir:",
+        ],
+        list: [
+          "Kodu en az bir iPhone ve bir Android telefonla okutun.",
+          "Kartvizitte kenarı en az 2 cm olsun; afişte okutma mesafesi arttıkça kodu büyütün.",
+          "Açık zemin üzerine koyu kod kullanın ve çevresinde boşluk bırakın.",
+          'Yanına ne açılacağını yazın: "Menü için okutun", "Rehbere kaydedin" gibi.',
+        ],
+        link: { href: "/rehber/qr-kod-nasil-okutulur", label: "QR kod nasıl okutulur?" },
+      },
+    ],
+    faq: [
+      {
+        q: "Statik QR kod sonradan değiştirilebilir mi?",
+        a: "Hayır. Bilgi kodun içine yazılı olduğu için değişiklikte yeni kod gerekir. Kod kendi web sayfanıza gidiyorsa sayfanın içeriğini yine de güncelleyebilirsiniz.",
+      },
+      {
+        q: "Bir QR kodun statik mi dinamik mi olduğu nasıl anlaşılır?",
+        a: "Okutunca çıkan önizlemeye bakın. Doğrudan kişi kartı, Wi-Fi ya da bilinen bir web adresi görünüyorsa büyük olasılıkla statiktir; kısa bir yönlendirme linki görünüyorsa genellikle dinamiktir.",
+      },
+      {
+        q: "Dinamik QR kod ücretli mi?",
+        a: "Hizmete göre değişir; ücretsiz sınır ya da abonelik olabilir. Dijivizit'te içeriği güncellenebilen profil ve QR kodu ücretsiz planda süresizdir, kaynak bazında kampanya takibi Pro plandadır.",
+      },
+      {
+        q: "Kartvizit için hangi QR kod daha iyi?",
+        a: "Bilgileriniz yıllarca değişmeyecekse statik kişi kartı kodu yeterlidir. Numara, unvan ya da şirket değişebilecekse profil linkine giden bir kod daha uygundur, çünkü kartı yeniden bastırmanız gerekmez.",
       },
     ],
   },
