@@ -116,6 +116,7 @@ export function DijiAi() {
     <>
       <button
         type="button"
+        data-diji-button=""
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls="diji-ai"

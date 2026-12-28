@@ -14,7 +14,7 @@ export function ProductGallery({ images }: { images: { src: string; alt: string 
         {images.map((img, i) => (
           <div
             key={img.src}
-            className={`relative aspect-[4/5] shrink-0 snap-start overflow-hidden rounded-3xl bg-[#d9d6d1] ${many ? "w-[88%]" : "w-full"}`}
+            className={`relative aspect-square shrink-0 snap-start overflow-hidden rounded-3xl bg-[#d9d6d1] sm:aspect-[4/5] ${many ? "w-[88%]" : "w-full"}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element -- static stills; no image optimizer on Workers */}
             <img

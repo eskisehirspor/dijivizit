@@ -177,7 +177,7 @@ export function SiteOverview({ summary, newUsers }: { summary: SiteSummary; newU
             steps={[
               { key: "visit", label: "Ziyaret", value: summary.sessions },
               { key: "view", label: "Ürün sayfası görüntüleme", value: n("view_item") },
-              { key: "checkout", label: "Satın al / form başlatma", value: n("begin_checkout") },
+              { key: "checkout", label: "Satın al tıklaması", value: n("begin_checkout") },
               {
                 key: "won",
                 label: "Ödeme veya teklif talebi",
@@ -187,7 +187,8 @@ export function SiteOverview({ summary, newUsers }: { summary: SiteSummary; newU
           />
           <p className="text-xs text-muted-foreground tabular-nums">
             Ücretsiz araçlar: {n("tool_start")} başlatma · {n("qr_download")} QR indirme ·{" "}
-            {n("tool_offer_click")} teklife tıklama
+            {n("tool_offer_click")} teklife tıklama · Sipariş formu: {n("form_start")} başlatma ·
+            WhatsApp: {n("whatsapp_click")} soru
           </p>
         </div>
         <TopList

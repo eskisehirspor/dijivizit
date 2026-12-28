@@ -414,3 +414,25 @@
     transform: translateY(0) scale(0.36);
   }
 }
+
+/* Mobile buy bar: the Diji AI button sits above it, and the bar steps aside
+   while the visitor is typing in the order form. */
+@media (max-width: 639px) {
+  body:has([data-buy-bar]) [data-diji-button] {
+    bottom: calc(5.5rem + env(safe-area-inset-bottom));
+    width: 3rem;
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+    font-size: 0; /* icon only; the label stays for screen readers */
+  }
+  body:has([data-buy-bar]) [data-consent-banner] {
+    bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
+  body:has([data-buy-bar]) footer {
+    padding-bottom: 6rem;
+  }
+  body:has(input:not([type="radio"], [type="checkbox"]):focus, textarea:focus) [data-buy-bar] {
+    display: none;
+  }
+}

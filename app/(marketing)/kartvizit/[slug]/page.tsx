@@ -16,6 +16,7 @@ import {
   productJsonLd,
   productUrl,
 } from "@/lib/marketing/products";
+import { MobileBuyBar, WhatsAppQuestion } from "@/components/marketing/buy-actions";
 import { BuyButton } from "@/components/marketing/buy-button";
 import { TrackViewItem } from "@/components/marketing/track-view-item";
 import { shopierUrl } from "@/lib/shopier/products";
@@ -96,13 +97,13 @@ export default async function ProductPage({ params }: Params) {
   const buyUrl = shopierUrl(finish.id);
 
   return (
-    <article className="mx-auto w-full max-w-6xl px-6 pt-32 pb-28 sm:pt-40">
+    <article className="mx-auto w-full max-w-6xl px-6 pt-24 pb-28 sm:pt-40">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <TrackViewItem {...analyticsItem(finish)} />
-      <nav aria-label="Konum" className="mb-8 text-sm text-muted-foreground">
+      <nav aria-label="Konum" className="mb-4 text-sm text-muted-foreground sm:mb-8">
         <Link href="/" className="hover:text-foreground">
           Dijivizit
         </Link>
@@ -112,11 +113,11 @@ export default async function ProductPage({ params }: Params) {
         </Link>
       </nav>
 
-      <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,520px)_minmax(0,1fr)] lg:gap-16">
+      <div className="grid items-center gap-6 sm:gap-12 lg:grid-cols-[minmax(0,520px)_minmax(0,1fr)] lg:gap-16">
         <ProductGallery images={productGallery(finish)} />
 
-        <div className="flex flex-col gap-6">
-          <h1 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
+        <div className="flex flex-col gap-4 sm:gap-6">
+          <h1 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
             {finish.name}
           </h1>
           {digital ? (
@@ -177,11 +178,14 @@ export default async function ProductPage({ params }: Params) {
               <p className="leading-relaxed text-foreground/85">{finish.note}</p>
               {buyUrl ? (
                 <div className="flex flex-col gap-3">
-                  <BuyButton
-                    href={buyUrl}
-                    item={analyticsItem(finish)}
-                    label={`Satın al · ${formatTry(chargePerUnit(finish))}${digital ? "/yıl" : ""}`}
-                  />
+                  <div className="flex flex-wrap gap-3">
+                    <BuyButton
+                      href={buyUrl}
+                      item={analyticsItem(finish)}
+                      label={`Satın al · ${formatTry(chargePerUnit(finish))}`}
+                    />
+                    <WhatsAppQuestion item={analyticsItem(finish)} />
+                  </div>
                   <p className="text-sm text-muted-foreground">
                     Güvenli kartla ödeme Shopier üzerinden.{" "}
                     <Link
@@ -259,6 +263,15 @@ export default async function ProductPage({ params }: Params) {
       </section>
 
       <WhyDijivizit className="mt-20 border-t border-border/60 pt-16" />
+
+      {buyUrl && !digital ? (
+        <MobileBuyBar
+          href={buyUrl}
+          item={analyticsItem(finish)}
+          price={formatTry(finish.price)}
+          note="KDV dahil, kargo ücretsiz"
+        />
+      ) : null}
     </article>
   );
 }

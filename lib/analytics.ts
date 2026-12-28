@@ -31,7 +31,9 @@ type SiteEvent =
   | "generate_lead"
   | "tool_start"
   | "qr_download"
-  | "tool_offer_click";
+  | "tool_offer_click"
+  | "form_start"
+  | "whatsapp_click";
 
 /** Random per-tab id (sessionStorage), so the dashboard can count visits. */
 function sessionId(): string | undefined {
@@ -87,7 +89,20 @@ export function trackViewItem(item: Item) {
   });
 }
 
-/** The visitor started filling in the order form. */
+/** The visitor started filling in the order form (not a purchase click). */
+export function trackFormStart(item: Item) {
+  siteEvent("form_start", item.id);
+  gtag("event", "form_start", { form_id: "siparis", items: ga4Items(item) });
+}
+
+/** Asked a question about a product on WhatsApp. */
+export function trackWhatsApp(item: Item) {
+  siteEvent("whatsapp_click", item.id);
+  gtag("event", "whatsapp_click", { items: ga4Items(item) });
+  fbq("track", "Contact", { content_ids: [item.id] });
+}
+
+/** Clicked through to the Shopier payment page. */
 export function trackBeginCheckout(item: Item) {
   siteEvent("begin_checkout", item.id);
   gtag("event", "begin_checkout", { currency: "TRY", value: item.price, items: ga4Items(item) });

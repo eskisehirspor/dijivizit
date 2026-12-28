@@ -11,6 +11,8 @@ const EVENT_TYPES = [
   "tool_start",
   "qr_download",
   "tool_offer_click",
+  "form_start",
+  "whatsapp_click",
 ] as const;
 
 const schema = z.object({

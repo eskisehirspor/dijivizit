@@ -75,7 +75,8 @@ gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`}
         <div
           role="dialog"
           aria-label="Çerez tercihi"
-          className="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-xl flex-col gap-4 rounded-2xl border border-border/60 bg-background/95 p-5 text-sm shadow-lg backdrop-blur sm:flex-row sm:items-center [[data-dv-consent]_&]:hidden"
+          data-consent-banner=""
+          className="fixed inset-x-4 bottom-4 z-50 flex flex-col gap-3 rounded-2xl border border-border/60 bg-background/95 p-4 text-sm shadow-lg backdrop-blur sm:right-auto sm:bottom-6 sm:left-6 sm:max-w-sm sm:p-5 [[data-dv-consent]_&]:hidden"
         >
           <p className="flex-1 leading-relaxed text-muted-foreground">
             Siteyi geliştirmek ve reklamlarımızın sonucunu ölçmek için Google Analytics ve Meta

@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useActionState, useEffect, useRef, useState } from "react";
 import { Check, Loader2 } from "lucide-react";
 
-import { trackBeginCheckout, trackLead } from "@/lib/analytics";
+import { trackFormStart, trackLead } from "@/lib/analytics";
 import { takePrefill } from "@/lib/marketing/prefill";
 import { shopierUrl } from "@/lib/shopier/products";
+import { MobileBuyBar, WhatsAppQuestion } from "@/components/marketing/buy-actions";
 import { BuyButton } from "@/components/marketing/buy-button";
 import { submitOrderRequestAction, type OrderFormState } from "@/app/actions/order-request";
 import { CONTACT } from "@/lib/contact";
@@ -100,7 +101,7 @@ export function OrderForm({
   function onFirstInput() {
     if (checkoutTracked.current) return;
     checkoutTracked.current = true;
-    trackBeginCheckout(analyticsItem(selectedFinish));
+    trackFormStart(analyticsItem(selectedFinish));
   }
 
   if (state.status === "success") {
@@ -256,8 +257,16 @@ export function OrderForm({
               label={`Öde · ${digital ? `${formatTry(chargePerUnit(selectedFinish))}/yıl` : formatTry(selectedFinish.price)}`}
               className="shrink-0"
             />
+            <MobileBuyBar
+              href={buyUrl}
+              item={analyticsItem(selectedFinish)}
+              price={digital ? `${formatTry(total)}/yıl` : formatTry(selectedFinish.price)}
+              note={selectedFinish.label}
+              label="Öde"
+            />
           </div>
         ) : null}
+        <WhatsAppQuestion item={analyticsItem(selectedFinish)} />
       </fieldset>
 
       <fieldset className="flex flex-col gap-5">

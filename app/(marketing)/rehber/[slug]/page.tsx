@@ -16,7 +16,17 @@ const isNfcHowTo = (slug: string) =>
 
 function NfcCardPromo() {
   return (
-    <aside className="flex flex-col gap-3 rounded-2xl bg-neutral-950 p-7 text-white">
+    <aside className="flex flex-col gap-3 overflow-hidden rounded-2xl bg-neutral-950 p-7 text-white">
+      {/* eslint-disable-next-line @next/next/no-img-element -- static rendered still */}
+      <img
+        src="/landing/finishes/black.webp"
+        alt="Siyah metal NFC kartvizit"
+        width={1600}
+        height={900}
+        loading="lazy"
+        decoding="async"
+        className="-mx-7 -mt-7 mb-4 aspect-[16/9] w-[calc(100%+3.5rem)] max-w-none object-cover"
+      />
       <p className="text-sm font-medium text-white/60">NFC açıldı mı?</p>
       <p className="text-xl font-semibold tracking-tight text-balance">
         Telefonuna dokununca kartvizitin açılsın.
@@ -28,16 +38,16 @@ function NfcCardPromo() {
       </p>
       <div className="flex flex-wrap gap-2.5 pt-1">
         <Link
-          href="/nfc-kartvizit"
+          href="/kartvizit"
           className="inline-flex h-11 items-center rounded-full bg-white px-5 text-sm font-medium text-neutral-950 transition-transform active:scale-[0.98]"
         >
-          NFC kartvizit nedir?
+          Kartları ve fiyatları gör
         </Link>
         <Link
-          href="/dijital-kartvizit-fiyatlari"
+          href="/nfc-kartvizit"
           className="inline-flex h-11 items-center rounded-full border border-white/25 px-5 text-sm font-medium transition-transform active:scale-[0.98]"
         >
-          Fiyatlar
+          Nasıl çalışır?
         </Link>
       </div>
     </aside>

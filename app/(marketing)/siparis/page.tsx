@@ -27,17 +27,16 @@ export default async function OrderPage({
   const formToken = await issueFormToken("order");
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 pt-32 pb-28 sm:pt-40">
-      <div className="mb-16 flex max-w-2xl flex-col gap-4">
+    <div className="mx-auto w-full max-w-6xl px-6 pt-24 pb-28 sm:pt-40">
+      <div className="mb-8 flex max-w-2xl flex-col gap-4 sm:mb-16">
         <p className="text-sm font-medium tracking-wide text-muted-foreground">Sipariş</p>
-        <h1 className="text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-6xl">
+        <h1 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-6xl">
           Kartını seç. Gerisini biz halledelim.
         </h1>
-        <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
-          Kartını ya da kartsız dijital kartviziti seç, iletişim bilgilerini bırak. Talebin bize
-          ulaşır, en kısa sürede arayıp tasarım ve teslimatı birlikte netleştiririz.
+        <p className="leading-relaxed text-pretty text-muted-foreground sm:text-lg">
+          Kartını seç, kartla güvenle öde. Önce konuşmak istersen bilgilerini bırak, seni arayalım.
         </p>
-        <PromiseStrip className="pt-2" />
+        <PromiseStrip className="pt-2 max-sm:hidden" />
       </div>
 
       <OrderForm initialFinish={initialFinish} formToken={formToken} />
