@@ -568,7 +568,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Malzeme ve fiyat",
         paragraphs: [
-          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Kartla 1 yıl Pro dahildir; sonra profil ücretsiz planda devam eder, Pro aylık 59,90 TL'dir.",
+          "Dijivizit akıllı kartvizitleri mat siyah PVC, mat siyah metal, fırçalanmış gümüş, fırçalanmış gold, koyu ahşap ve açık ahşap kaplamalarda üretilir. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsizdir. Kartlar 3–5 iş gününde teslim edilir, okunmayan kart ücretsiz yenisiyle değiştirilir. Kartla 1 yıl Pro dahildir; sonra profil ücretsiz planda devam eder, Pro aylık 59,90 TL'dir.",
         ],
         link: { href: "/akilli-kartvizit", label: "Akıllı kartvizit modellerine bakın" },
       },
@@ -1402,7 +1402,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Dijivizit kartlarında programlama gerekmez",
         paragraphs: [
-          "Dijivizit kartları profilinize bağlı olarak 72 saatte kapınıza gelir. Aynı profile açılan link ve QR kod da sizde olur. Bilgilerinizi panelden değiştirirsiniz; karta uygulamayla bir şey yazmanız gerekmez. Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+          "Dijivizit kartları profilinize bağlı olarak 3–5 iş gününde kapınıza gelir. Aynı profile açılan link ve QR kod da sizde olur. Bilgilerinizi panelden değiştirirsiniz; karta uygulamayla bir şey yazmanız gerekmez. Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },
@@ -1607,7 +1607,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Fuardan önce",
         paragraphs: [],
         list: [
-          "Kartları en az 3 iş günü önce sipariş edin; Dijivizit kartları 72 saatte teslim edilir.",
+          "Kartları en az bir hafta önce sipariş edin; Dijivizit kartları 3–5 iş gününde teslim edilir.",
           "Stant ekibindeki herkesin profilini kontrol edin: unvan, telefon, WhatsApp ve katalog PDF'i güncel mi?",
           "Ürün kataloğu ve fiyat listesini profile PDF olarak ekleyin.",
           "Stant panosu, roll-up ve broşürlere profilinize giden QR kodu koyun; kenarı uzaktan okunacak kadar büyük olsun.",
@@ -1956,7 +1956,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Kartlar: mat siyah PVC; siyah, gümüş ve gold metal; koyu ve açık ahşap; kartsız dijital kartvizit",
-          "Fiyat: PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL; KDV dahil, kargo ücretsiz, 72 saatte teslim",
+          "Fiyat: PVC 1.600 TL, ahşap 1.399 TL, metal 2.799 TL; KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim",
           "Abonelik: ücretsiz plan süresiz, Pro aylık 59,90 TL, kartla 1 yıl Pro dahil; kartsız dijital kartvizit yıllık 718,80 TL; otomatik çekim yok",
           "Ekip: ekip paneli, kart devri, 10 ve üzeri adette %20 indirim ve firma logosu",
           "Öne çıkanlar: ziyaretçi bilgi formu, kişi listesi ve takip hatırlatmaları, kâğıt kartvizit tarama, şehir ve cihaz bazında analitik, kayıp kartı kapatma, Apple Cüzdan",
@@ -2257,7 +2257,7 @@ export const NEW_GUIDES: Guide[] = [
         heading: "NFC kartvizit neden kredi kartı boyutunda?",
         paragraphs: [
           "NFC kartvizitler genellikle kredi kartı ölçüsündedir: cüzdanın kart bölmesine, kartlıklara ve telefon kılıflarının kart cebine banka kartınız gibi oturur. Kâğıt kartvizit gibi ayrı bir kutuda taşınmaz.",
-          "Dijivizit'in PVC, metal ve ahşap NFC kartları da kredi kartı boyutundadır. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz, 72 saatte teslim.",
+          "Dijivizit'in PVC, metal ve ahşap NFC kartları da kredi kartı boyutundadır. Mat siyah PVC kart 1.600 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim.",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },

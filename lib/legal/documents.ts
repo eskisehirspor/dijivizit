@@ -230,7 +230,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
       {
         heading: "Teslimat",
         items: [
-          `Kartlar siparişten itibaren ${PROMISES.deliveryHours} saat içinde Türkiye'nin her yerine ücretsiz kargoyla teslim edilir. Kargo takip bilgisi e-posta ya da WhatsApp ile iletilir.`,
+          `Kartlar siparişten itibaren ${PROMISES.delivery} içinde Türkiye'nin her yerine ücretsiz kargoyla teslim edilir. Kargo takip bilgisi e-posta ya da WhatsApp ile iletilir.`,
           `Kartsız dijital kartvizitte kayıt bağlantınız ödemeden sonra ${PROMISES.digitalDeliveryHours} saat içinde e-posta adresinize gönderilir.`,
           "Resmî tatiller, kargo firmasından kaynaklanan gecikmeler ve mücbir sebepler bu süreleri uzatabilir; böyle bir durumda sizi hemen bilgilendiririz. Teslimat yasal olarak en geç 30 gün içinde yapılır.",
           "Paket hasarlı geldiyse kargo görevlisine tutanak tutturun ve bize fotoğrafıyla yazın; yenisini ücretsiz göndeririz.",

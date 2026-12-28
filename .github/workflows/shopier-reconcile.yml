@@ -1,0 +1,45 @@
+name: Shopier missed orders
+
+# Hourly: records paid Shopier orders whose webhook never reached the site.
+# This repository is public, so the logs carry counts only.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only count and check, write nothing"
+        type: boolean
+        default: true
+
+concurrency:
+  group: shopier-reconcile
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Bundle
+        run: npx esbuild scripts/shopier-reconcile.ts --bundle --platform=node --format=esm --packages=external --outfile=.reconcile/run.mjs
+      - name: Record missed orders
+        env:
+          SHOPIER_PAT: ${{ secrets.SHOPIER_PAT }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          NEXT_PUBLIC_SUPABASE_URL: https://mtspxgxgtvivkrbvlbuq.supabase.co
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_RTt4fno6MJ0GwqFgq4FarQ_cI2GKiFK
+          NEXT_PUBLIC_SITE_URL: https://app.dijivizit.com
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: node --conditions=react-server .reconcile/run.mjs

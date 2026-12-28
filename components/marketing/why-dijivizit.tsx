@@ -49,7 +49,7 @@ const FEATURES = [
 ] as const;
 
 export const PROMISE_ITEMS = [
-  { icon: Truck, label: `${PROMISES.deliveryHours} saatte teslim` },
+  { icon: Truck, label: `${PROMISES.delivery}nde teslim` },
   { icon: RefreshCw, label: "Okunmazsa ücretsiz değişim" },
   { icon: PackageCheck, label: "Kargo ücretsiz" },
   { icon: Smartphone, label: "Uygulama gerekmez" },

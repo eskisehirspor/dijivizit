@@ -16,7 +16,7 @@ const woodPrice = FINISHES.find((f) => f.material === "wood")!.price;
 const pvcPrice = FINISHES.find((f) => f.material === "pvc")!.price;
 
 const TITLE = "NFC Kartvizit: Fiyatlar, Metal, Ahşap ve PVC (2026) | Dijivizit";
-const DESCRIPTION = `NFC kartvizit fiyatları: metal ${formatTry(metalPrice)}, ahşap ${formatTry(woodPrice)}, PVC ${formatTry(pvcPrice)}, kartsız dijital ücretsiz. KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
+const DESCRIPTION = `NFC kartvizit fiyatları: metal ${formatTry(metalPrice)}, ahşap ${formatTry(woodPrice)}, PVC ${formatTry(pvcPrice)}, kartsız dijital ücretsiz. KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

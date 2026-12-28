@@ -198,7 +198,7 @@ export const LANDINGS: Landing[] = [
           "2. Fotoğrafınızı ya da logonuzu yükleyin",
           "3. Telefon, WhatsApp, e-posta, web sitesi ve sosyal hesaplarınızı ekleyin",
           "4. Profilinizi yayınlayın; bağlantınız ve QR kodunuz hemen hazırdır",
-          "5. İsterseniz NFC kart sipariş edin; kart 72 saat içinde kargoya verilir ve profilinize bağlı gelir",
+          "5. İsterseniz NFC kart sipariş edin; kart 3–5 iş günü içinde teslim edilir ve profilinize bağlı gelir",
         ],
       },
       {
@@ -418,7 +418,7 @@ export const LANDINGS: Landing[] = [
     term: "Metal kartvizit",
     title: "Metal Kartvizit | Siyah, Gold, Gümüş NFC Kartvizit | Dijivizit",
     description:
-      "Metal kartvizit: mat siyah, fırçalanmış gümüş ve gold NFC kart; logo UV baskı. Dokundur, profilin açılsın. 72 saatte teslim, kargo ücretsiz.",
+      "Metal kartvizit: mat siyah, fırçalanmış gümüş ve gold NFC kart; logo UV baskı. Dokundur, profilin açılsın. 3–5 iş gününde teslim, kargo ücretsiz.",
     h1: "Metal kartvizit",
     lead: "Ağırlığı ve soğuk dokusuyla elden ele geçtiği anda fark edilen kart. İçinde NFC çip; bilgileriniz kartta değil, her zaman güncel dijital profilinizde.",
     finishes: ["black", "silver", "gold"],
@@ -452,7 +452,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Metal kartların fiyatı KDV dahil sitede yazar; kargo ücretsizdir, kart 72 saat içinde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder. 14 gün cayma hakkınız vardır.",
+          "Metal kartların fiyatı KDV dahil sitede yazar; kargo ücretsizdir, kart 3–5 iş günü içinde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder. 14 gün cayma hakkınız vardır.",
         ],
       },
     ],
@@ -525,7 +525,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Ahşap kartlar metal kartlardan daha uygun fiyatlıdır; fiyat KDV dahil, kargo ücretsiz, 72 saatte teslim. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.",
+          "Ahşap kartlar metal kartlardan daha uygun fiyatlıdır; fiyat KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.",
         ],
       },
     ],
@@ -583,7 +583,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Fiyat KDV dahil, kargo ücretsiz, kart 72 saatte teslim edilir. Kartla birlikte 1 yıl Pro dahildir; kart okunmazsa ücretsiz değişim.",
+          "Fiyat KDV dahil, kargo ücretsiz, kart 3–5 iş gününde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; kart okunmazsa ücretsiz değişim.",
         ],
       },
     ],

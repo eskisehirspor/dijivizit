@@ -36,7 +36,7 @@ const FACTS: [string, string][] = [
   ["Kart seçenekleri", "Mat siyah PVC, siyah, gümüş ve gold metal, koyu ve açık ahşap"],
   [
     "Teslimat",
-    `Kartlar ${PROMISES.deliveryHours} saatte, Türkiye'nin her yerine ücretsiz kargoyla; dijital kartvizit ücretsiz hesapla anında`,
+    `Kartlar ${PROMISES.delivery}nde, Türkiye'nin her yerine ücretsiz kargoyla; dijital kartvizit ücretsiz hesapla anında`,
   ],
   ["Güvence", "Kart okunmazsa ücretsiz değişim, 14 gün cayma hakkı"],
   ["İletişim", `${CONTACT.phoneDisplay} (WhatsApp) · ${CONTACT.orderEmail}`],
@@ -45,7 +45,7 @@ const FACTS: [string, string][] = [
 const FAQ = [
   {
     q: "Dijivizit güvenilir mi?",
-    a: `Dijivizit, Eskişehir'de faaliyet gösteren ASD Tasarım Ltd. Şti.'nin markasıdır. Ödemeler Shopier güvencesiyle alınır, kartlar ${PROMISES.deliveryHours} saatte teslim edilir, okunmayan kart ücretsiz değiştirilir ve 14 gün cayma hakkı vardır. Adres, telefon ve iade koşulları sitede açıkça yazar.`,
+    a: `Dijivizit, Eskişehir'de faaliyet gösteren ASD Tasarım Ltd. Şti.'nin markasıdır. Ödemeler Shopier güvencesiyle alınır, kartlar ${PROMISES.delivery}nde teslim edilir, okunmayan kart ücretsiz değiştirilir ve 14 gün cayma hakkı vardır. Adres, telefon ve iade koşulları sitede açıkça yazar.`,
   },
   {
     q: "Dijivizit kartları hangi malzemeden?",

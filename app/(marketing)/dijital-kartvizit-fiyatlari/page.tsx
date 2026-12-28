@@ -82,7 +82,7 @@ const FAQ = [
   },
   {
     q: "Kargo ve teslimat ücretli mi?",
-    a: `Kargo ücretsizdir. Kartlar ${PROMISES.deliveryHours} saat içinde teslim edilir; kartsız dijital kartvizitte link ve QR kod ücretsiz hesap açınca anında hazırdır.`,
+    a: `Kargo ücretsizdir. Kartlar ${PROMISES.delivery} içinde teslim edilir; kartsız dijital kartvizitte link ve QR kod ücretsiz hesap açınca anında hazırdır.`,
   },
   {
     q: "Kart çalışmazsa ya da vazgeçersem ne olur?",
@@ -216,8 +216,8 @@ export default function PricesPage() {
                 <li key={item}>{item}</li>
               ))}
             <li>
-              Ücretsiz kargo, {PROMISES.deliveryHours} saatte teslim; kart okunmazsa ücretsiz
-              değişim; 14 gün cayma hakkı.
+              Ücretsiz kargo, {PROMISES.delivery}nde teslim; kart okunmazsa ücretsiz değişim; 14 gün
+              cayma hakkı.
             </li>
           </ul>
         </section>
@@ -337,7 +337,7 @@ export default function PricesPage() {
 
       <section className="mt-20 flex flex-col gap-6 rounded-3xl bg-neutral-950 p-8 text-white sm:p-12">
         <h2 className="text-3xl leading-[1.1] font-semibold tracking-tight text-balance sm:text-4xl">
-          Kartını seç, {PROMISES.deliveryHours} saatte elinde olsun.
+          Kartını seç, {PROMISES.delivery}nde elinde olsun.
         </h2>
         <div className="flex flex-wrap gap-3">
           <Link

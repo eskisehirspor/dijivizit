@@ -7,7 +7,7 @@ if (!SUPABASE_URL || !SUPABASE_SECRET_KEY) throw new Error("Supabase env missing
 if (!RESEND_API_KEY && !DRY_RUN) throw new Error("RESEND_API_KEY missing");
 
 const REVIEW_URL = "https://g.page/r/CcJxbgUqllgKEBM/review";
-const DAYS_AFTER = 5; // cards arrive within 72 hours; give people a couple of days with it
+const DAYS_AFTER = 9; // cards arrive in 3–5 working days; give people a couple of days with it
 const db = createClient(SUPABASE_URL, SUPABASE_SECRET_KEY, {
   auth: { persistSession: false, autoRefreshToken: false },
 });

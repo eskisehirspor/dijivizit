@@ -44,7 +44,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Adana'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit Eskişehir'dedir; Adana'da şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit Eskişehir'dedir; Adana'da şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Kart beklemeden başlamak isterseniz kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; link ve QR kodu hemen paylaşırsınız. Saha ekipleri için 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden temsilcilere atanır.",
         ],
       },
@@ -52,7 +52,7 @@ export const MORE_SEHIR: Landing[] = [
     faq: [
       {
         q: "Adana'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Adana'da mağazamız yoktur; kartlar Adana'nın tüm ilçelerine ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Adana'da mağazamız yoktur; kartlar Adana'nın tüm ilçelerine ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Bayinin ya da çiftçinin telefonu eskiyse çalışır mı?",
@@ -119,7 +119,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Mersin'e sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Mersin'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Mersin'de şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Kartlar mat siyah PVC, ahşap ve metal seçenekleriyle gelir; kartsız dijital kartvizit ise ücretsiz hesap açınca hemen hazır olur. Lojistik ve ihracat ekipleri için 10 ve üzeri adette %20 indirim uygulanır; çalışan değiştiğinde kart ekip panelinden yeni kişiye devredilir.",
         ],
       },
@@ -192,7 +192,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Gaziantep'e sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Gaziantep'te şubesi ya da bayisi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Gaziantep'te şubesi ya da bayisi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır. Fuara yetişmesi gereken durumlarda kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; sonradan karta geçtiğinizde link ve QR kod aynı kalır.",
         ],
       },
@@ -263,7 +263,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Kayseri'ye sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -339,7 +339,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Samsun'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Samsun'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Samsun'da şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Kart istemeyenler için kartsız dijital kartvizit ücretsiz planla hemen kullanılır; Pro yıllık 718,80 TL'dir. 10 ve üzeri adetteki ekip siparişlerinde %20 indirim uygulanır.",
         ],
       },
@@ -413,7 +413,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Trabzon'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Trabzon'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Trabzon'da şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur; sezon başında hızlı başlamak isteyen turizm işletmeleri için uygundur. Ekip siparişlerinde 10 ve üzeri adette %20 indirim uygulanır ve kartlar ekip panelinden yönetilir.",
         ],
       },
@@ -480,7 +480,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Denizli'ye sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Denizli'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Denizli'de şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "İhracat ve satış ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden temsilcilere atanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -556,7 +556,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Sakarya'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Sakarya'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Sakarya'da şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adette %20 indirim uygulanır. Kart beklemeden başlamak isteyen çalışanlar için kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -629,7 +629,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Tekirdağ'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Tekirdağ'da şubesi yoktur; siparişler online verilir ve kartlar Çorlu, Çerkezköy ve Süleymanpaşa dahil ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Tekirdağ'da şubesi yoktur; siparişler online verilir ve kartlar Çorlu, Çerkezköy ve Süleymanpaşa dahil ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Çok sayıda çalışanı olan fabrikalar kartları ekip panelinden yönetir; çalışan ayrıldığında kart yeni kişiye devredilir. 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
@@ -697,7 +697,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Muğla'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Muğla'da şubesi yoktur; siparişler online verilir ve kartlar Bodrum'dan Fethiye'ye ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Muğla'da şubesi yoktur; siparişler online verilir ve kartlar Bodrum'dan Fethiye'ye ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Sezon açılışına yetişmesi gereken durumlarda kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur. 10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır.",
         ],
       },
@@ -765,7 +765,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Manisa'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Manisa'da şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Manisa'da şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "Satış ve tedarik ekipleri için 10 ve üzeri adette firma logonuz karta işlenir ve %20 indirim uygulanır; kartlar ekip panelinden çalışanlara atanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -838,7 +838,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Balıkesir'e sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Balıkesir'de şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Balıkesir'de şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -906,7 +906,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Aydın'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Aydın'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Aydın'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -979,7 +979,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Hatay'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Hatay'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Hatay'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -1021,7 +1021,7 @@ export const MORE_SEHIR: Landing[] = [
     term: "Diyarbakır",
     title: "Diyarbakır NFC Kartvizit ve Dijital Kartvizit | Dijivizit",
     description:
-      "Diyarbakır'da NFC kartvizit ve dijital kartvizit: ticaret, tarım, inşaat ve sağlık sektörü için akıllı kartvizit. Uygulamasız, 72 saatte ücretsiz kargoyla.",
+      "Diyarbakır'da NFC kartvizit ve dijital kartvizit: ticaret, tarım, inşaat ve sağlık sektörü için akıllı kartvizit. Uygulamasız, 3–5 iş gününde ücretsiz kargoyla.",
     h1: "Diyarbakır'da NFC ve dijital kartvizit",
     lead: "Diyarbakır bölgenin ticaret, sağlık ve hizmet merkezidir; bir toptancı, bir müteahhit ya da bir klinik her gün çevre illerden gelen müşterilerle görüşür. Bu müşteriler sizi telefonlarına tek dokunuşla kaydetsin.",
     sections: [
@@ -1051,7 +1051,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Diyarbakır'a sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Diyarbakır'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Diyarbakır'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
@@ -1122,7 +1122,7 @@ export const MORE_SEHIR: Landing[] = [
       {
         heading: "Malatya'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit'in Malatya'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit'in Malatya'da şubesi yoktur; siparişler online verilir ve kartlar ilin tüm ilçelerine gönderilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           "10 ve üzeri adetteki ekip siparişlerinde firma logonuz karta işlenir ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },

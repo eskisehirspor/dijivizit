@@ -47,7 +47,7 @@ export function productMetaDescription(finish: Finish): string {
   if (isDigital(finish)) {
     return `Ücretsiz dijital kartvizit: profil linki ve QR kod, uygulama gerekmez. Pro ile sınırsız kişi, satış aşamaları ve kampanya takibi; aylık ${formatTry(finish.price)} karşılığı.`;
   }
-  return `${finish.name}: telefona dokundur, dijital profilin açılsın; link ve QR kod da sizde. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz, 72 saatte teslim.`;
+  return `${finish.name}: telefona dokundur, dijital profilin açılsın; link ve QR kod da sizde. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim.`;
 }
 
 export function productDescription(finish: Finish): string {
@@ -103,7 +103,7 @@ export function pricingTerms(finish?: Finish): string[] {
   return [
     "Fiyatlara KDV dahildir.",
     PRICING.freeShipping ? "Kargo ücretsizdir." : "",
-    `${PROMISES.deliveryHours} saatte teslim.`,
+    `${PROMISES.delivery}nde teslim.`,
     "Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
     `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
     `Kartla ${PRICING.profileFreeYears} yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
@@ -162,8 +162,8 @@ export function productJsonLd(finish: Finish) {
                   "@type": "ShippingDeliveryTime",
                   handlingTime: {
                     "@type": "QuantitativeValue",
-                    minValue: 0,
-                    maxValue: 1,
+                    minValue: 2,
+                    maxValue: 3,
                     unitCode: "DAY",
                   },
                   transitTime: {

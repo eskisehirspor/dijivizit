@@ -135,7 +135,8 @@ export function maxSaleDiscountPercent(): number | undefined {
 
 /** Promises shown across the site. */
 export const PROMISES = {
-  deliveryHours: 72,
+  /** From payment to the door; suffixes attach: `${delivery}nde`. */
+  delivery: "3–5 iş günü",
   /** Card-less digital product: link and QR by e-mail. */
   digitalDeliveryHours: 2,
 } as const;

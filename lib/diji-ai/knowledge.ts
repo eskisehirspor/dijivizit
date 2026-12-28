@@ -46,7 +46,7 @@ Planlar:
 - Pro: yıllık ${formatTry(PRICING.digitalYearlyFee)} (aylık ${formatTry(PRICING.profileMonthlyFee)} karşılığı), otomatik yenileme yok. Sınırsız kişi, satış aşamaları (Yeni, İletişime geçildi, Nitelikli, Görüşme, Teklif, Kazanıldı, Kaybedildi) ve kanban, beklenen tutar, fuar/kampanya QR takibi, AI sesli not, AI kişi özeti, kâğıt kartvizit tarama, WhatsApp şablonları.
 - NFC kart alanlara ${PRICING.profileFreeYears} yıl Pro dahildir; süre bitince profil ve kart ücretsiz planda çalışmaya devam eder.
 
-NFC kartlar (KDV dahil, kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim, okunmazsa ücretsiz değişim, 14 gün cayma hakkı):
+NFC kartlar (KDV dahil, kargo ücretsiz, ${PROMISES.delivery}nde teslim, okunmazsa ücretsiz değişim, 14 gün cayma hakkı):
 ${cards()}
 - ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim; şirket siparişlerinde logo karta işlenir. Kartın üzerinde isim yazmaz: logo ve NFC işareti vardır; isim ve bilgiler profilde.
 - Karttaki bilgi değil link vardır; bilgiler panelden güncellenir, kart değişmez. Kaybolan kart panelden kapatılır.

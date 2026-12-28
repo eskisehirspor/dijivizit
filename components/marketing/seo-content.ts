@@ -79,10 +79,7 @@ export const CARD_SPECS = [
   ["Baskı", "Yalnızca ön yüz, UV baskı: solda logo, sağda NFC işareti."],
   ["Pil", "Yok. NFC çip enerjisini dokunulan telefondan alır."],
   ["Uyumluluk", "iPhone XS ve sonrası, NFC'li Android telefonlar; diğerleri için QR kod ve link."],
-  [
-    "Teslimat",
-    `${PROMISES.deliveryHours} saatte, kargo ücretsiz; dijital profil ücretsiz hesapla anında.`,
-  ],
+  ["Teslimat", `${PROMISES.delivery}nde, kargo ücretsiz; dijital profil ücretsiz hesapla anında.`],
   ["Değişim", "Okunmayan kart ücretsiz yenisiyle değiştirilir; 14 gün cayma hakkı."],
 ] as const;
 
@@ -97,11 +94,11 @@ export const FAQ = [
   },
   {
     q: "Dijivizit güvenilir mi?",
-    a: "Dijivizit, Eskişehir'deki ASD Tasarım Ltd. Şti.'nin markasıdır. Ödeme Shopier güvencesiyle alınır, kartlar 72 saatte teslim edilir, okunmayan kart ücretsiz değiştirilir ve 14 gün cayma hakkın vardır.",
+    a: "Dijivizit, Eskişehir'deki ASD Tasarım Ltd. Şti.'nin markasıdır. Ödeme Shopier güvencesiyle alınır, kartlar 3–5 iş gününde teslim edilir, okunmayan kart ücretsiz değiştirilir ve 14 gün cayma hakkın vardır.",
   },
   {
     q: "Kartım ne kadar sürede elime ulaşır?",
-    a: "Siparişin 72 saatte teslim edilir ve kargo ücretsizdir. Kart telefonlarda okunmazsa ücretsiz yenisiyle değiştiririz.",
+    a: "Siparişin 3–5 iş gününde teslim edilir ve kargo ücretsizdir. Kart telefonlarda okunmazsa ücretsiz yenisiyle değiştiririz.",
   },
   {
     q: "Kart olmadan dijital kartvizit alabilir miyim?",
@@ -172,7 +169,7 @@ export const KEYWORDS = [
 export const GUIDE_BLOCKS = [
   {
     title: "Dijital kartvizit nasıl yapılır?",
-    body: "Kaplamanı seçip siparişi verirsin, panelde fotoğrafını, iletişim bilgilerini ve linklerini eklersin, kartın 72 saatte gelir. Kartı telefona dokundurduğunda profilin açılır; link ve QR kodun da hazırdır.",
+    body: "Kaplamanı seçip siparişi verirsin, panelde fotoğrafını, iletişim bilgilerini ve linklerini eklersin, kartın 3–5 iş gününde gelir. Kartı telefona dokundurduğunda profilin açılır; link ve QR kodun da hazırdır.",
     href: "/dijital-kartvizit-olustur",
   },
   {

@@ -72,7 +72,7 @@ function adminEmail(o: ParsedShopierOrder) {
     preheader: escapeHtml(`Shopier #${o.orderId} · ${formatTry(o.total)}`),
     logoUrl: escapeHtml(`${MARKETING_ORIGIN}/email/logomark.png`),
     body: `<h1 style="margin:0 0 8px 0;font-family:${FONT};font-size:22px;font-weight:600;color:${COLORS.foreground};">Shopier'den ödeme alındı</h1>
-      <p style="margin:0 0 24px 0;font-family:${FONT};font-size:15px;color:${COLORS.muted};">Sipariş #${escapeHtml(o.orderId)}${o.hasDigital ? " · kartsız dijital kartvizit için müşteriye kayıt bağlantısı otomatik gönderildi." : " · kartı hazırlayıp 72 saat içinde teslim et."}</p>
+      <p style="margin:0 0 24px 0;font-family:${FONT};font-size:15px;color:${COLORS.muted};">Sipariş #${escapeHtml(o.orderId)}${o.hasDigital ? " · kartsız dijital kartvizit için müşteriye kayıt bağlantısı otomatik gönderildi." : " · kartı hazırlayıp 3–5 iş günü içinde teslim et."}</p>
       ${itemsTable(o)}
       ${rows([
         ["Müşteri", escapeHtml(o.fullName)],
@@ -97,7 +97,7 @@ function customerEmail(o: ParsedShopierOrder, registerUrl: string | null) {
   const first = o.fullName.split(" ")[0] ?? o.fullName;
   const subject = "Siparişin onaylandı";
   const cardLine = o.items.some((i) => !i.digital)
-    ? "Kartını hazırlıyoruz; 72 saat içinde kargoda olur. Kart okunmazsa ücretsiz değiştiriyoruz."
+    ? "Kartını hazırlıyoruz; 3–5 iş günü içinde elinde olur. Kart okunmazsa ücretsiz değiştiriyoruz."
     : "";
   const digitalBlock = registerUrl
     ? `<p style="margin:24px 0 8px 0;font-family:${FONT};font-size:15px;line-height:1.6;color:${COLORS.foreground};">Dijital kartvizitini hemen kurabilirsin. Kayıt ol, profilini doldur; linkin ve QR kodun hazır.</p>

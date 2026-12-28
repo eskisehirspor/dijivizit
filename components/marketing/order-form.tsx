@@ -240,7 +240,7 @@ export function OrderForm({
               : `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim.`}{" "}
             {digital
               ? `Dijivizit Pro: aylık ${formatTry(selectedFinish.price)} karşılığı, ödeme yıllık peşin alınır. KDV dahil. Kart yok; ödemeden sonra Pro hesabın ${PROMISES.digitalDeliveryHours} saat içinde açılır.`
-              : `KDV dahil, kargo ücretsiz, ${PROMISES.deliveryHours} saatte teslim. Kart okunmazsa ücretsiz değişim. ${PRICING.profileFreeYears} yıl Pro dahil; sonra ücretsiz planda devam ya da Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`}
+              : `KDV dahil, kargo ücretsiz, ${PROMISES.delivery}nde teslim. Kart okunmazsa ücretsiz değişim. ${PRICING.profileFreeYears} yıl Pro dahil; sonra ücretsiz planda devam ya da Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`}
           </p>
         </div>
         {buyUrl && safeQuantity < PRICING.bulkMinQuantity ? (

@@ -308,7 +308,7 @@ export function CostCalculator() {
             ) : (
               <>
                 <li>NFC çip, profil linki ve QR kod; uygulama gerekmez</li>
-                <li>Kargo ücretsiz, {PROMISES.deliveryHours} saatte teslim</li>
+                <li>Kargo ücretsiz, {PROMISES.delivery}nde teslim</li>
                 <li>Okunmazsa ücretsiz değişim</li>
               </>
             )}

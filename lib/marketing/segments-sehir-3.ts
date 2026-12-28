@@ -4,7 +4,7 @@ import type { Landing } from "@/lib/marketing/landings";
 const PARENT = { name: "Dijital kartvizit", href: "/dijital-kartvizit" };
 
 const ORDER =
-  "Dijivizit Eskişehir'dedir; bu şehirde şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir ve kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.";
+  "Dijivizit Eskişehir'dedir; bu şehirde şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir ve kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.";
 const FREE =
   "Kart beklemeden başlamak isterseniz ücretsiz hesap açın; dijital profiliniz, linkiniz ve QR kodunuz hemen hazır olur. 10 ve üzeri adetteki kurumsal siparişlerde %20 indirim uygulanır ve kartlar ekip panelinden kişilere atanır.";
 
@@ -44,7 +44,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Şanlıurfa'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Şanlıurfa'da mağazamız yoktur; kartlar tüm ilçelere ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Şanlıurfa'da mağazamız yoktur; kartlar tüm ilçelere ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Karşı tarafın telefonunda NFC yoksa ne olur?",
@@ -106,7 +106,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Kahramanmaraş'ta NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Kahramanmaraş'ta mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Kahramanmaraş'ta mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Kartlara firmamızın logosu basılabilir mi?",
@@ -164,7 +164,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Erzurum'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Erzurum'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Erzurum'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Soğukta ya da kar altında kart çalışır mı?",
@@ -222,7 +222,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Van'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Van'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Van'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Misafirlerin yorum bırakması için kullanabilir miyim?",
@@ -275,7 +275,7 @@ export const THIRD_SEHIR: Landing[] = [
       {
         heading: "Kütahya'ya sipariş ve teslimat",
         paragraphs: [
-          "Dijivizit komşu il Eskişehir'dedir; Kütahya'da şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir ve kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Dijivizit komşu il Eskişehir'dedir; Kütahya'da şubesi ya da teslim noktası yoktur. Siparişler bu siteden verilir ve kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
           FREE,
         ],
       },
@@ -283,7 +283,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Kütahya'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Kartlar komşu il Eskişehir'den ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir; Kütahya'da mağazamız yoktur.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Kartlar komşu il Eskişehir'den ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir; Kütahya'da mağazamız yoktur.",
       },
       {
         q: "Ahşap kart çini ve el sanatları işletmesine uyar mı?",
@@ -341,7 +341,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Afyonkarahisar'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Afyonkarahisar'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Afyonkarahisar'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Metal kart mermer sektörüne uygun mu?",
@@ -399,7 +399,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Çanakkale'de NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Çanakkale'de mağazamız yoktur; kartlar ilçeler ve adalar dahil ücretsiz kargoyla gönderilir, teslim süresi 72 saattir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Çanakkale'de mağazamız yoktur; kartlar ilçeler ve adalar dahil ücretsiz kargoyla gönderilir, teslim süresi 3–5 iş günüdür.",
       },
       {
         q: "Yabancı turistlerle kullanabilir miyim?",
@@ -457,7 +457,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Edirne'de NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Edirne'de mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Edirne'de mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Yabancı plakalı müşterinin telefonunda çalışır mı?",
@@ -519,7 +519,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Sivas'ta NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Sivas'ta mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Sivas'ta mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Kâğıt kartvizitlerimi de saklayabilir miyim?",
@@ -577,7 +577,7 @@ export const THIRD_SEHIR: Landing[] = [
     faq: [
       {
         q: "Ordu'da NFC kartvizit nereden alınır?",
-        a: "Dijivizit'ten online sipariş verirsiniz. Ordu'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 72 saat içinde teslim edilir.",
+        a: "Dijivizit'ten online sipariş verirsiniz. Ordu'da mağazamız yoktur; kartlar ücretsiz kargoyla gönderilir ve 3–5 iş günü içinde teslim edilir.",
       },
       {
         q: "Hasat döneminde görüştüğüm kişileri nasıl takip ederim?",

@@ -24,7 +24,7 @@ import { routes } from "@/lib/routes";
 
 const TITLE = "Dijivizit | NFC Kartvizit ve Dijital Kartvizit";
 const DESCRIPTION =
-  "Dijital kartvizit ve NFC kartvizit: telefona dokundur, profilin açılsın; tanıştığın kişileri satış hattında takip et. Ücretsiz başla. Metal, ahşap ve PVC kart, 72 saatte kargoda.";
+  "Dijital kartvizit ve NFC kartvizit: telefona dokundur, profilin açılsın; tanıştığın kişileri satış hattında takip et. Ücretsiz başla. Metal, ahşap ve PVC kart, 3–5 iş gününde teslim.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
