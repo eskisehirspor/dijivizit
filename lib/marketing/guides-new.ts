@@ -383,7 +383,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizitin üzerine ne yazılır?",
         paragraphs: [
-          "NFC kartvizitte iletişim bilgileriniz kartın içindeki bağlantıyla açılan profilde durur. Bu yüzden kartın yüzeyini sade tutabilirsiniz. Dijivizit kartlarında adınız yazmaz; Dijivizit logosu ve temassız işareti metal yüzeye lazerle kazınır ya da ahşaba lazerle yakılır (10 ve üzeri kurumsal siparişte firma logonuz). Kartın arka yüzü boştur; aynı profile açılan QR kodunuz ise dijital olarak sizdedir.",
+          "NFC kartvizitte iletişim bilgileriniz kartın içindeki bağlantıyla açılan profilde durur. Bu yüzden kartın yüzeyini sade tutabilirsiniz. Dijivizit kartlarında adınız yazmaz; Dijivizit logosu ve temassız işareti kartın yüzeyine UV baskıyla uygulanır (10 ve üzeri kurumsal siparişte firma logonuz). Kartın arka yüzü boştur; aynı profile açılan QR kodunuz ise dijital olarak sizdedir.",
           "Numaranız ya da unvanınız değiştiğinde kartı yeniden bastırmazsınız; profilinizi güncellersiniz.",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
@@ -1842,7 +1842,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Dijivizit kartlarının tasarımı",
         paragraphs: [
-          "Dijivizit kartları standart bir tasarımla üretilir: ön yüzün solunda Dijivizit logosu, sağında temassız işareti bulunur; arka yüz boştur. Kartın üzerinde adınız yazmaz. Logo metal kartlarda yüzeye lazerle kazınır, ahşap kartlarda lazerle yakılır, mat siyah PVC kartlarda mat yüzeye işlenir.",
+          "Dijivizit kartları standart bir tasarımla üretilir: ön yüzün solunda Dijivizit logosu, sağında temassız işareti bulunur; arka yüz boştur. Kartın üzerinde adınız yazmaz. Logo metal, ahşap ve PVC kartların hepsinde UV baskıyla uygulanır.",
           "10 ve üzeri kartlık kurumsal siparişlerde Dijivizit logosu yerine firma logonuz işlenir ve %20 indirim uygulanır.",
         ],
         list: [
@@ -2264,7 +2264,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "Metal ve ahşap kartlarda ölçü",
         paragraphs: [
-          "Metal ve ahşap NFC kartlar da aynı en ve boy ölçüsündedir. Malzeme farklı olduğu için elde hissi değişir; metal kart belirgin şekilde daha ağırdır ve lazer kazıma yüzeyi silinmez.",
+          "Metal ve ahşap NFC kartlar da aynı en ve boy ölçüsündedir. Malzeme farklı olduğu için elde hissi değişir; metal kart belirgin şekilde daha ağırdır.",
         ],
         link: { href: "/metal-kartvizit", label: "Metal kartvizit" },
       },

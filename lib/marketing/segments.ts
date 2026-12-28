@@ -134,7 +134,7 @@ const BASE_SEGMENTS: Landing[] = [
       {
         heading: "Hangi kart, nasıl teslim?",
         paragraphs: [
-          "Koyu ve açık ahşap kartlar sıcak bir görünüm verir; mat siyah, gümüş ve gold metal kartlar daha resmîdir; mat siyah PVC ise hafif ve sadedir. Metal ve ahşap kartlarda logo lazerle işlenir, baskı olmadığı için silinmez; adınız ve unvanınız profilde yer alır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Koyu ve açık ahşap kartlar sıcak bir görünüm verir; mat siyah, gümüş ve gold metal kartlar daha resmîdir; mat siyah PVC ise hafif ve sadedir. Logo kartın yüzeyine UV baskıyla uygulanır; adınız ve unvanınız profilde yer alır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
           "Yalnızca online çalışıyorsanız kartsız dijital kartvizit yeterli olabilir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur; Instagram biyografinize ve e-posta imzanıza eklersiniz. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
         ],
       },
@@ -294,7 +294,7 @@ const BASE_SEGMENTS: Landing[] = [
         heading: "Klinik ve hastaneler için sipariş",
         paragraphs: [
           "Poliklinik ve özel hastaneler hekim kartlarını ekip panelinden yönetir; bir hekim ayrıldığında kart yeniden basılmaz, yeni hekime atanır. 10 ve üzeri adette %20 indirim uygulanır.",
-          "Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Logo metal kartlara lazerle kazınır, ahşap kartlara lazerle yakılır; silinmez. Kart istemeyen hekimler için kartsız dijital kartvizit, link ve QR kodla 2 saat içinde e-postayla teslim edilir.",
+          "Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Logo kartların ön yüzüne UV baskıyla uygulanır. Kart istemeyen hekimler için kartsız dijital kartvizit, link ve QR kodla 2 saat içinde e-postayla teslim edilir.",
         ],
       },
     ],
@@ -631,7 +631,7 @@ const BASE_SEGMENTS: Landing[] = [
     description:
       "Mimarlar için dijital kartvizit: portfolyo PDF'i, web sitesi, Instagram ve ofis adresi tek profilde. Şantiyede, showroomda ve fuarda dokundurun.",
     h1: "Mimarlar için dijital kartvizit",
-    lead: "Bir mimarın kartviziti işini de göstermeli. Portfolyonuz, web siteniz ve Instagram hesabınız tek profilde; kart ise lazerle işlenmiş ahşap ya da metal, yani tasarımın kendisi.",
+    lead: "Bir mimarın kartviziti işini de göstermeli. Portfolyonuz, web siteniz ve Instagram hesabınız tek profilde; kart ise gerçek ahşap ya da metal, yani malzemenin kendisi.",
     sections: [
       {
         heading: "Mimarlar dijital kartviziti nerede kullanır?",
@@ -666,7 +666,7 @@ const BASE_SEGMENTS: Landing[] = [
       {
         heading: "Malzeme ve sipariş",
         paragraphs: [
-          "Koyu ve açık ahşap kartlarda logo lazerle yakılır; her kartın damar dokusu kendine özgüdür. Mat siyah, gümüş ve gold metal kartlarda logo lazerle kazınır. Baskı olmadığı için silinmez, solmaz. 10 ve üzeri adetteki ofis siparişlerinde ofisinizin logosunu karta işletebilirsiniz.",
+          "Koyu ve açık ahşap kartlarda her kartın damar dokusu kendine özgüdür. Metal kartlar mat siyah, gümüş ve gold seçeneklidir. Logo hepsinde UV baskıyla uygulanır. 10 ve üzeri adetteki ofis siparişlerinde ofisinizin logosunu karta işletebilirsiniz.",
           "Ofisinizde birden fazla mimar varsa kartları ekip panelinden yönetirsiniz; 10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
         ],
       },
@@ -682,7 +682,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Logomu karta koyabilir miyim?",
-        a: "10 ve üzeri adetteki kurumsal siparişlerde evet; firma logonuz metalde lazerle kazınır, ahşapta lazerle yakılır. Standart kartlarda Dijivizit logosu bulunur, bilgileriniz profilde yer alır.",
+        a: "10 ve üzeri adetteki kurumsal siparişlerde evet; firma logonuz karta UV baskıyla basılır. Standart kartlarda Dijivizit logosu bulunur, bilgileriniz profilde yer alır.",
       },
       {
         q: "Behance gibi platformları ekleyebilir miyim?",
@@ -744,7 +744,7 @@ const BASE_SEGMENTS: Landing[] = [
       {
         heading: "Kart seçimi ve teslimat",
         paragraphs: [
-          "Mat siyah metal kart çekim günü kıyafetinizle uyumlu ve sadedir; ahşap kartlar daha sıcak bir izlenim bırakır. Kartın logosu lazerle işlenir, silinmez; stüdyonuzun adı ve bilgileri profilde yer alır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Mat siyah metal kart çekim günü kıyafetinizle uyumlu ve sadedir; ahşap kartlar daha sıcak bir izlenim bırakır. Kartın logosu UV baskıyla uygulanır; stüdyonuzun adı ve bilgileri profilde yer alır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
           "Stüdyo olarak birden fazla fotoğrafçı ve asistanla çalışıyorsanız kartları ekip panelinden yönetirsiniz; 10 ve üzeri adette %20 indirim uygulanır.",
         ],
       },
@@ -1225,7 +1225,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Kartlara şirket logomuzu koyabilir miyiz?",
-        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde. Firma logonuz metal kartlarda lazerle kazınır, ahşap kartlarda lazerle yakılır.",
+        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde. Firma logonuz karta UV baskıyla basılır.",
       },
     ],
     guides: [
@@ -1515,7 +1515,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Şirket logomuz ve kurumsal renklerimiz kullanılabilir mi?",
-        a: "10 ve üzeri adetteki kurumsal siparişlerde logonuz kartın yüzeyine işlenir; metal ve ahşapta bu iş lazerle yapılır. Kart altı kaplamadan biridir: mat siyah PVC, mat siyah metal, gümüş, gold, koyu ahşap ya da açık ahşap.",
+        a: "10 ve üzeri adetteki kurumsal siparişlerde logonuz kartın yüzeyine UV baskıyla basılır. Kart altı kaplamadan biridir: mat siyah PVC, mat siyah metal, gümüş, gold, koyu ahşap ya da açık ahşap.",
       },
       {
         q: "Çalışan ayrıldığında kartı ne yaparız?",

@@ -206,7 +206,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Klinik ekibi için sipariş",
         paragraphs: [
           "Birden fazla hekim ve veteriner sağlık teknikeriyle çalışan klinikler kartları ekip panelinden yönetir. Bir hekim ayrıldığında kart yeniden basılmaz, yeni hekime atanır; klinik kartlarından gelen kişiler kliniğin listesinde kalır.",
-          "Ahşap kartlar sıcak bir klinik kimliğiyle uyumludur; logo lazerle yakılır, silinmez. 10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+          "Ahşap kartlar sıcak bir klinik kimliğiyle uyumludur; logo UV baskıyla uygulanır. 10 ve üzeri adette %20 indirim uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
         ],
       },
     ],
@@ -283,7 +283,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Saha ekibi için sipariş",
         paragraphs: [
           "Proje müdürleri, şantiye şefleri ve satış danışmanları için kartları ekip panelinden dağıtırsınız. Bir şantiye şefi başka projeye geçtiğinde ya da satış danışmanı ayrıldığında kart yeni kişiye atanır; satış ofisine gelen kişiler firmanın listesinde kalır.",
-          "Metal kartlar şantiye ortamında dayanıklıdır; logo lazerle kazınır, silinmez. 10 ve üzeri adette %20 indirim uygulanır ve firmanızın logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Metal kartlar şantiye ortamında dayanıklıdır; logo UV baskıyla uygulanır. 10 ve üzeri adette %20 indirim uygulanır ve firmanızın logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
         ],
       },
     ],
@@ -608,7 +608,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Salonlar ve stüdyolar için",
         paragraphs: [
           "Birden fazla antrenörle çalışan salonlar ve stüdyolar kartları ekip panelinden yönetir. Antrenör ayrıldığında kart yeni antrenöre atanır; salon kartlarından gelen kişiler salonun listesinde kalır. 10 ve üzeri adette %20 indirim uygulanır ve salonun logosu karta işlenir.",
-          "Metal kartlar terli bir el ve spor çantasıyla iyi anlaşır; logo lazerle kazınır, silinmez. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca online ders veriyorsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
+          "Metal kartlar terli bir el ve spor çantasıyla iyi anlaşır; logo UV baskıyla uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca online ders veriyorsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -841,7 +841,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Mühendislik firmaları için sipariş",
         paragraphs: [
           "Proje, satış ve servis mühendisleri için kartları ekip panelinden dağıtırsınız. Mühendis başka projeye ya da şirkete geçtiğinde kart yeni kişiye atanır; firmanın kartlarından gelen kişiler firmanın listesinde kalır. Kaybolan kart panelden kapatılır.",
-          "Mat siyah ve gümüş metal kartlar teknik bir kurum kimliğine uyar; logo lazerle kazınır, silinmez. 10 ve üzeri adette %20 indirim uygulanır ve firmanızın logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Mat siyah ve gümüş metal kartlar teknik bir kurum kimliğine uyar; logo UV baskıyla uygulanır. 10 ve üzeri adette %20 indirim uygulanır ve firmanızın logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
         ],
       },
     ],
@@ -1147,7 +1147,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Şube ve kurumlar için sipariş",
         paragraphs: [
           "Şubeler ve danışmanlık ekipleri kartları ekip panelinden yönetir. Danışman başka şubeye geçtiğinde ya da ayrıldığında kart yeni kişiye atanır; kurum kartlarından gelen kişiler kurumun listesinde kalır. Kaybolan kart panelden kapatılır.",
-          "Mat siyah ve gümüş metal kartlar finans kurumlarının kimliğiyle uyumludur; logo lazerle kazınır, silinmez. 10 ve üzeri adette %20 indirim uygulanır ve kurumunuzun logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
+          "Mat siyah ve gümüş metal kartlar finans kurumlarının kimliğiyle uyumludur; logo UV baskıyla uygulanır. 10 ve üzeri adette %20 indirim uygulanır ve kurumunuzun logosu karta işlenir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
         ],
       },
     ],
@@ -1387,7 +1387,7 @@ export const MORE_MESLEK: Landing[] = [
       {
         heading: "Kart seçimi ve servis ekipleri",
         paragraphs: [
-          "Metal kartlar alet çantasında, cepte ve iş kıyafetinde dayanıklıdır; logo lazerle kazınır, silinmez. Mat siyah PVC kart hafiftir ve 1.600 TL'dir, metal kartlar 2.799 TL. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+          "Metal kartlar alet çantasında, cepte ve iş kıyafetinde dayanıklıdır; logo UV baskıyla uygulanır. Mat siyah PVC kart hafiftir ve 1.600 TL'dir, metal kartlar 2.799 TL. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
           "Birden fazla teknisyeni olan servisler kartları ekip panelinden yönetir. Teknisyen ayrıldığında kart yeni kişiye atanır; servis kartlarından gelen müşteriler servisin listesinde kalır. 10 ve üzeri adette %20 indirim uygulanır ve servisinizin logosu karta işlenir.",
         ],
       },
@@ -1470,7 +1470,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Dükkân ve ekip için",
         paragraphs: [
           "Birden fazla ustanın çalıştığı dükkânlarda her ustaya ayrı kart verip ekip panelinden yönetebilirsiniz; müşterisi ustaya bağlı çalışan dükkânlar için uygundur. Usta ayrıldığında kartı yeni ustaya atarsınız. Sırayı tek hattan alıyorsanız dükkân adına tek profil daha pratiktir.",
-          "Mat siyah metal ve koyu ahşap kartlar berber dükkânlarının kimliğiyle uyumludur; logo lazerle işlenir, silinmez. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca aynaya koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
+          "Mat siyah metal ve koyu ahşap kartlar berber dükkânlarının kimliğiyle uyumludur; logo UV baskıyla uygulanır. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir. Yalnızca aynaya koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],

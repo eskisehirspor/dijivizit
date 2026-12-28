@@ -212,7 +212,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Firmamızın logosu kartta olabilir mi?",
-        a: "Standart kartlarda Dijivizit logosu bulunur. 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz karta işlenir; metal kartlarda lazerle kazınır, ahşap kartlarda lazerle yakılır.",
+        a: "Standart kartlarda Dijivizit logosu bulunur. 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz karta UV baskıyla basılır.",
       },
     ],
     guides: ["kurumsal-dijital-kartvizit", "dijital-kartvizit-ornekleri", "qr-kod-kartvizit"],
@@ -264,7 +264,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Kayseri'ye sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 72 saat içinde ücretsiz kargoyla teslim edilir.",
-          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
+          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -713,7 +713,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Otelimizin logosuyla ahşap kart yaptırabilir miyiz?",
-        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba lazerle yakılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 1.399 TL'dir.",
+        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 1.399 TL'dir.",
       },
       {
         q: "Sezon bitince kartlar ne olur?",

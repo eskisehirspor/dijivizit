@@ -3,7 +3,7 @@ export const FINISHES = [
   {
     id: "black",
     label: "Siyah metal",
-    note: "Mat siyah metal, açık gri lazer kazıma.",
+    note: "Mat siyah metal, açık renk UV baskı.",
     slug: "siyah-metal",
     name: "Siyah Metal NFC Kartvizit",
     material: "metal",
@@ -12,7 +12,7 @@ export const FINISHES = [
   {
     id: "silver",
     label: "Gümüş",
-    note: "Mat fırçalanmış gümüş, koyu lazer kazıma.",
+    note: "Mat fırçalanmış gümüş, koyu UV baskı.",
     slug: "gumus-metal",
     name: "Gümüş Metal NFC Kartvizit",
     material: "metal",
@@ -21,7 +21,7 @@ export const FINISHES = [
   {
     id: "gold",
     label: "Gold",
-    note: "Mat fırçalanmış gold, koyu lazer kazıma.",
+    note: "Mat fırçalanmış gold, koyu UV baskı.",
     slug: "gold-metal",
     name: "Gold Metal NFC Kartvizit",
     material: "metal",
@@ -30,7 +30,7 @@ export const FINISHES = [
   {
     id: "wood",
     label: "Koyu ahşap",
-    note: "Koyu ahşap, lazerle yakılmış logo.",
+    note: "Koyu ahşap, UV baskı logo.",
     slug: "koyu-ahsap",
     name: "Koyu Ahşap NFC Kartvizit",
     material: "wood",
@@ -39,7 +39,7 @@ export const FINISHES = [
   {
     id: "wood-light",
     label: "Açık ahşap",
-    note: "Açık ahşap, lazerle yakılmış logo.",
+    note: "Açık ahşap, UV baskı logo.",
     slug: "acik-ahsap",
     name: "Açık Ahşap NFC Kartvizit",
     material: "wood",

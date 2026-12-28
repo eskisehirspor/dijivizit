@@ -107,7 +107,7 @@ const BASE_GUIDES: Guide[] = [
     label: "Metal kartvizit",
     title: "Metal Kartvizit Nedir? Dayanıklılık, Bakım ve NFC",
     description:
-      "Mat siyah metal, fırçalanmış gold ve gümüş NFC metal kartvizit. Lazer kazıma, silinmeyen yüzey; link, QR kod ve tek dokunuşla açılan dijital profil.",
+      "Mat siyah metal, fırçalanmış gold ve gümüş NFC metal kartvizit. UV baskı logo; link, QR kod ve tek dokunuşla açılan dijital profil.",
     image: "/rehber/metal-kartvizit.jpg",
     imageAlt: "Mat siyah metal Dijivizit NFC kartvizit",
     published: "2026-10-25",
@@ -116,7 +116,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Metal kartvizit neden farklı?",
         paragraphs: [
-          "Metal kartvizit elinize aldığınız anda fark edilir: ağırlığı, soğuk yüzeyi ve keskin lazer kazıması kâğıdın veremeyeceği bir ciddiyet taşır. Dijivizit metal kartlarında bu his, NFC teknolojisiyle birleşir; kart hem göz alıcı bir obje hem de tek dokunuşla bilgilerinizi paylaşan akıllı bir kartvizittir.",
+          "Metal kartvizit elinize aldığınız anda fark edilir: ağırlığı, soğuk yüzeyi ve sade baskısı kâğıdın veremeyeceği bir ciddiyet taşır. Dijivizit metal kartlarında bu his, NFC teknolojisiyle birleşir; kart hem göz alıcı bir obje hem de tek dokunuşla bilgilerinizi paylaşan akıllı bir kartvizittir.",
         ],
         link: { href: "/metal-kartvizit", label: "Metal kartvizit" },
       },
@@ -124,15 +124,15 @@ const BASE_GUIDES: Guide[] = [
         heading: "Üç metal kaplama",
         paragraphs: ["Her biri farklı bir karakter taşıyan üç metal seçenek sunuyoruz:"],
         list: [
-          "Mat siyah metal: tamamen mat, ışığı yansıtmayan derin siyah yüzey ve açık gri lazer kazıma. Sade ve güçlü.",
-          "Mat fırçalanmış gold: parlamayan, ince fırça izleriyle ışıldayan sakin bir altın tonu ve koyu kazıma.",
-          "Mat fırçalanmış gümüş: ışığın açısına göre değişen fırça dokusu ve koyu kazıma. Teknik ve zamansız.",
+          "Mat siyah metal: tamamen mat, ışığı yansıtmayan derin siyah yüzey ve açık renk UV baskı. Sade ve güçlü.",
+          "Mat fırçalanmış gold: parlamayan, ince fırça izleriyle ışıldayan sakin bir altın tonu ve koyu baskı.",
+          "Mat fırçalanmış gümüş: ışığın açısına göre değişen fırça dokusu ve koyu baskı. Teknik ve zamansız.",
         ],
       },
       {
-        heading: "Lazer kazıma ve kurumsal logo",
+        heading: "UV baskı ve kurumsal logo",
         paragraphs: [
-          "Kartın yüzeyine Dijivizit logosu ve temassız işareti lazerle kazınır; baskı olmadığı için silinmez, solmaz. 10 ve üzeri adetteki kurumsal siparişlerde bunun yerine firma logonuz kazınır; adınız ve unvanınız kartta değil, kart okutulunca açılan profilinizde yer alır. Kartın arka yüzü boştur; NFC'si olmayan telefonlar için profil linkiniz ve QR kodunuz ayrıca verilir.",
+          "Kartın yüzeyine Dijivizit logosu ve temassız işareti UV baskıyla uygulanır. 10 ve üzeri adetteki kurumsal siparişlerde bunun yerine firma logonuz basılır; adınız ve unvanınız kartta değil, kart okutulunca açılan profilinizde yer alır. Kartın arka yüzü boştur; NFC'si olmayan telefonlar için profil linkiniz ve QR kodunuz ayrıca verilir.",
         ],
       },
       {
@@ -148,7 +148,7 @@ const BASE_GUIDES: Guide[] = [
     label: "Ahşap kartvizit",
     title: "Ahşap Kartvizit Nedir? Ahşap Türü, Dayanıklılık, Bakım",
     description:
-      "Koyu ve açık tonlu gerçek ahşap NFC kartvizit. Lazerle yakılmış logo, her kartta kendine özgü doku, tek dokunuşla paylaşılan dijital profil.",
+      "Koyu ve açık tonlu gerçek ahşap NFC kartvizit. UV baskı logo, her kartta kendine özgü doku, tek dokunuşla paylaşılan dijital profil.",
     image: "/rehber/ahsap-kartvizit.jpg",
     imageAlt: "Koyu ahşap NFC kartvizit telefona dokunuyor",
     published: "2026-10-25",
@@ -171,9 +171,9 @@ const BASE_GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "Lazerle yakılmış logo",
+        heading: "Ahşap üzerine UV baskı logo",
         paragraphs: [
-          "Dijivizit logosu ve temassız işareti ahşabın yüzeyine lazerle yakılarak işlenir; 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz yakılır. Mürekkep kullanılmadığı için silinmez; zamanla ahşapla birlikte olgunlaşır.",
+          "Dijivizit logosu ve temassız işareti ahşabın yüzeyine UV baskıyla uygulanır; 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz basılır. Ahşabın damarı baskının çevresinde görünür kalır.",
         ],
       },
       {
@@ -553,14 +553,14 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "6. Kartvizit",
         paragraphs: [
-          "Son adım, insanlara sizi hatırlatacak karttır. NFC kartvizitte bilgileriniz profilde durduğu için ilk aylarda değişen telefon numarası ya da adres yüzünden kartları çöpe atmazsınız. Dijivizit kartlarında logo metale lazerle kazınır, ahşaba lazerle yakılır, mat siyah PVC'de mat yüzeye işlenir; isminiz ve bilgileriniz profilde durur, tek dokunuşla paylaşılır.",
+          "Son adım, insanlara sizi hatırlatacak karttır. NFC kartvizitte bilgileriniz profilde durduğu için ilk aylarda değişen telefon numarası ya da adres yüzünden kartları çöpe atmazsınız. Dijivizit kartlarında logo UV baskıyla uygulanır; isminiz ve bilgileriniz profilde durur, tek dokunuşla paylaşılır.",
         ],
       },
     ],
     faq: [
       {
         q: "Kartvizit için logonun hazır olması gerekir mi?",
-        a: "Hayır. Standart Dijivizit kartlarında Dijivizit logosu bulunur, bilgileriniz ise profilde durur; logonuzu hazır olduğunda profilinize eklersiniz. 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz karta kazınır ya da yakılır.",
+        a: "Hayır. Standart Dijivizit kartlarında Dijivizit logosu bulunur, bilgileriniz ise profilde durur; logonuzu hazır olduğunda profilinize eklersiniz. 10 ve üzeri adetteki kurumsal siparişlerde firma logonuz karta basılır.",
       },
     ],
   },
@@ -722,14 +722,14 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Malzeme: PVC, metal, ahşap",
         paragraphs: [
-          "PVC kartlar en hafif ve en uygun fiyatlı seçenektir; piyasada çoğunlukla baskıyla renklendirilir. Metal kartlar ağırlığı ve dokusuyla ilk izlenimde fark yaratır; lazerle kazındığı için yüzeydeki işaretler silinmez. Ahşap kartlar doğal bir görünüm sunar ve her kartın damarı farklıdır.",
+          "PVC kartlar en hafif ve en uygun fiyatlı seçenektir; piyasada çoğunlukla baskıyla renklendirilir. Metal kartlar ağırlığı ve dokusuyla ilk izlenimde fark yaratır. Ahşap kartlar doğal bir görünüm sunar ve her kartın damarı farklıdır.",
         ],
         link: { href: "/rehber/metal-kartvizit", label: "Metal kartvizit rehberi" },
       },
       {
         heading: "Dijivizit'te neler dahil?",
         paragraphs: [
-          "Dijivizit kartları siyah, gold ve gümüş metal, koyu ve açık ahşap ile mat siyah PVC kaplamalarda üretilir. Metal ve ahşapta logo lazerle işlenir; mat siyah PVC'de logo ve temassız işareti kadife dokulu mat yüzeye işlenir. Her kartla birlikte profil linki ve QR kod da verilir. Fiyatlara KDV ve kargo dahildir, 1 yıl Pro dahildir. Panelden profilinizi güncellersiniz, kayıp kartı kapatırsınız ve kartınızın kaç kez, hangi şehirlerden açıldığını görürsünüz.",
+          "Dijivizit kartları siyah, gold ve gümüş metal, koyu ve açık ahşap ile mat siyah PVC kaplamalarda üretilir. Logo ve temassız işareti kartların hepsinde UV baskıyla uygulanır. Her kartla birlikte profil linki ve QR kod da verilir. Fiyatlara KDV ve kargo dahildir, 1 yıl Pro dahildir. Panelden profilinizi güncellersiniz, kayıp kartı kapatırsınız ve kartınızın kaç kez, hangi şehirlerden açıldığını görürsünüz.",
         ],
         link: { href: "/kartvizit", label: "Fiyatları görün" },
       },

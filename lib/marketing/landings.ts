@@ -77,7 +77,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Malzemeler: metal, ahşap ve PVC",
         paragraphs: [
-          "Metal kartlarda logo ve temassız işareti yüzeye lazerle kazınır, ahşap kartlarda lazerle yakılır. Baskı ve mürekkep olmadığı için silinmez, solmaz. Mat siyah PVC kartta logo ve temassız işareti mat yüzeye işlenir; kart hafif, ince ve daha uygun fiyatlıdır. Altı kaplama var: mat siyah PVC, siyah metal, gümüş, gold, koyu ahşap ve açık ahşap.",
+          "Logo ve temassız işareti kartların ön yüzüne UV baskıyla uygulanır. Mat siyah PVC kart hafif, ince ve daha uygun fiyatlıdır. Altı kaplama var: mat siyah PVC, siyah metal, gümüş, gold, koyu ahşap ve açık ahşap.",
           "İletişim bilgileriniz dijital profilinizde durur; numaranız ya da unvanınız değiştiğinde kartı yeniden bastırmanız gerekmez, profili güncellemeniz yeter.",
         ],
       },
@@ -368,7 +368,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Neden Dijivizit?",
         list: [
-          "Metal kartlarda lazer kazıma, ahşapta lazerle yakma; silinmez",
+          "Ön yüzde UV baskı logo ve temassız işareti",
           "Her siparişte profil linki ve QR kod; NFC'si olmayan telefonlarda ekrandan okutulur",
           "Türkçe panel, Türkçe destek; Eskişehir'de üretim",
           "Ekip paneli ve kart devri: çalışan değişince kart yeniden basılmaz",
@@ -418,7 +418,7 @@ export const LANDINGS: Landing[] = [
     term: "Metal kartvizit",
     title: "Metal Kartvizit | Siyah, Gold, Gümüş NFC Kartvizit | Dijivizit",
     description:
-      "Metal kartvizit: mat siyah, fırçalanmış gümüş ve gold NFC kart; logo lazerle kazınır. Dokundur, profilin açılsın. 72 saatte teslim, kargo ücretsiz.",
+      "Metal kartvizit: mat siyah, fırçalanmış gümüş ve gold NFC kart; logo UV baskı. Dokundur, profilin açılsın. 72 saatte teslim, kargo ücretsiz.",
     h1: "Metal kartvizit",
     lead: "Ağırlığı ve soğuk dokusuyla elden ele geçtiği anda fark edilen kart. İçinde NFC çip; bilgileriniz kartta değil, her zaman güncel dijital profilinizde.",
     finishes: ["black", "silver", "gold"],
@@ -426,12 +426,12 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Üç metal kaplama",
         list: [
-          "Mat siyah metal: açık gri lazer kazıma, en sade ve kurumsal seçenek",
-          "Fırçalanmış gümüş: ince yatay fırça izleri, koyu lazer kazıma",
+          "Mat siyah metal: açık renk UV baskı, en sade ve kurumsal seçenek",
+          "Fırçalanmış gümüş: ince yatay fırça izleri, koyu UV baskı",
           "Fırçalanmış gold: sarı pirinç tonunda, belirgin fırça dokusu",
         ],
         paragraphs: [
-          "Üçünde de Dijivizit logosu ve temassız işareti yüzeye lazerle kazınır; baskı olmadığı için silinmez, solmaz. 10 ve üzeri adetteki kurumsal siparişlerde logo yerine firma logonuz işlenir.",
+          "Üçünde de Dijivizit logosu ve temassız işareti yüzeye UV baskıyla uygulanır. 10 ve üzeri adetteki kurumsal siparişlerde logo yerine firma logonuz işlenir.",
         ],
       },
       {
@@ -458,7 +458,7 @@ export const LANDINGS: Landing[] = [
     ],
     compare: [
       ["Dayanıklılık", "Kâğıt yıpranır", "Metal, yıllarca aynı"],
-      ["Yazı", "Mürekkep baskı", "Lazer kazıma, silinmez"],
+      ["Yazı", "Kâğıda baskı", "Kart yüzeyine UV baskı"],
       ["Bilgi değişince", "Yeniden baskı", "Profili güncellemek yeter"],
       ["Paylaşım", "Elden", "Dokundur ya da QR okut"],
     ],
@@ -469,7 +469,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "Metal kartvizit çizilir mi?",
-        a: "Günlük kullanımda yüzeyde ince izler oluşabilir; fırçalanmış kaplamalar bu izleri daha az gösterir. Lazer kazıma silinmez.",
+        a: "Günlük kullanımda yüzeyde ince izler oluşabilir; fırçalanmış kaplamalar bu izleri daha az gösterir. Anahtar gibi sert nesnelerle aynı cebe koymamanız baskıyı korur.",
       },
       {
         q: "Metal kartın üzerine adım yazılıyor mu?",
@@ -492,7 +492,7 @@ export const LANDINGS: Landing[] = [
     term: "Ahşap kartvizit",
     title: "Ahşap Kartvizit | Koyu ve Açık Ahşap NFC Kartvizit | Dijivizit",
     description:
-      "Ahşap kartvizit: gerçek koyu ve açık ahşap NFC kart, logo lazerle yakılır, her kartın damar dokusu farklı. Link ve QR kod da sizde, uygulama gerekmez.",
+      "Ahşap kartvizit: gerçek koyu ve açık ahşap NFC kart, UV baskı logo, her kartın damar dokusu farklı. Link ve QR kod da sizde, uygulama gerekmez.",
     h1: "Ahşap kartvizit",
     lead: "Gerçek ahşaptan, her biri kendi damar dokusuyla. Sıcak ve doğal bir ilk izlenim; içinde NFC çip, yanında profil linki ve QR kodunuz.",
     finishes: ["wood", "wood-light"],
@@ -500,11 +500,11 @@ export const LANDINGS: Landing[] = [
       {
         heading: "İki ahşap tonu",
         list: [
-          "Koyu ahşap: ceviz tonunda, logo koyu iz olarak yakılır",
+          "Koyu ahşap: ceviz tonunda, UV baskı logo",
           "Açık ahşap: meşe tonunda, daha aydınlık ve sade",
         ],
         paragraphs: [
-          "Logo ve temassız işareti lazerle yakılır; mürekkep yoktur, silinmez. Ahşap doğal bir malzeme olduğu için iki kart birbirinin aynısı olmaz.",
+          "Logo ve temassız işareti UV baskıyla uygulanır. Ahşap doğal bir malzeme olduğu için iki kart birbirinin aynısı olmaz.",
         ],
       },
       {
@@ -621,7 +621,7 @@ export const LANDINGS: Landing[] = [
         heading: "Kurumsal siparişte neler var?",
         list: [
           "10 ve üzeri adette %20 indirim",
-          "Firma logonuz karta işlenir (metal ve ahşapta lazerle)",
+          "Firma logonuz karta UV baskıyla basılır",
           "Ekip paneli: kartları çalışanlara atayın, profilleri tek yerden yönetin",
           "Kart devri: çalışan ayrılınca kart yeniden basılmaz, yeni kişiye geçer",
           "Ekip analitiği ve ziyaretçilerin bıraktığı kişiler",

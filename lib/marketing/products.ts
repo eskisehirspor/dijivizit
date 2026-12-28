@@ -56,9 +56,9 @@ export function productDescription(finish: Finish): string {
   }
   const base =
     finish.material === "metal"
-      ? `${finish.note} Logo ve temassız işareti lazerle kazınır; baskı olmadığı için silinmez.`
+      ? `${finish.note} Logo ve temassız işareti UV baskıdır.`
       : finish.material === "pvc"
-        ? `${finish.note} Hafif ve ince; logo ve temassız işareti mat yüzeye işlenir.`
+        ? `${finish.note} Hafif ve ince; logo ve temassız işareti UV baskıdır.`
         : `${finish.note} Gerçek ahşap; her kartın damar dokusu kendine özgüdür.`;
   return `${base} Telefona dokundurunca dijital profiliniz açılır; NFC'si olmayan telefonlar için profil linkiniz ve QR kodunuz da hazır. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz.`;
 }
@@ -78,10 +78,10 @@ export function productFeatures(finish: Finish): string[] {
   }
   const surface =
     finish.material === "metal"
-      ? "Logo ve temassız işareti metal yüzeye lazerle kazınır; silinmez, solmaz."
+      ? "Logo ve temassız işareti metal yüzeye UV baskıyla uygulanır."
       : finish.material === "pvc"
         ? "Mat siyah PVC yüzey; logo ve temassız işareti kartın üzerinde, sade ve şık."
-        : "Logo ve temassız işareti ahşaba lazerle yakılır; mürekkep yoktur, silinmez.";
+        : "Logo ve temassız işareti ahşap yüzeye UV baskıyla uygulanır.";
   return [
     surface,
     "İçindeki NFC çip sayesinde telefona dokundurunca dijital profiliniz açılır.",

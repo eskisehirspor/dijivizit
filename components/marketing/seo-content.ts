@@ -76,7 +76,7 @@ export const COMPARISON: readonly (readonly [string, string, string, string])[] 
 export const CARD_SPECS = [
   ["Ölçü", "Banka kartı ölçüsü, 85,6 × 54 mm (PVC); cüzdanın kart bölmesine girer."],
   ["Kaplamalar", "Mat siyah PVC, siyah metal, gümüş, gold, koyu ve açık ahşap."],
-  ["Baskı", "Yalnızca ön yüz: solda logo, sağda NFC işareti. Metalde lazer kazıma, ahşapta yakma."],
+  ["Baskı", "Yalnızca ön yüz, UV baskı: solda logo, sağda NFC işareti."],
   ["Pil", "Yok. NFC çip enerjisini dokunulan telefondan alır."],
   ["Uyumluluk", "iPhone XS ve sonrası, NFC'li Android telefonlar; diğerleri için QR kod ve link."],
   [
@@ -133,7 +133,7 @@ export const FAQ = [
   },
   {
     q: "Hangi kaplama seçenekleri var?",
-    a: "Mat siyah PVC, kumlu mat siyah metal, parlak gümüş, ayna parlaklığında gold, koyu ceviz ve açık meşe ahşap. Baskı yalnızca ön yüzdedir: solda logo, sağda NFC işareti. Metalde logo lazerle kazınır, ahşapta yakılır, PVC'de mat yüzeye işlenir; NFC hepsinde aynı şekilde çalışır. 10 ve üzeri kurumsal siparişte firma logon işlenir.",
+    a: "Mat siyah PVC, kumlu mat siyah metal, parlak gümüş, ayna parlaklığında gold, koyu ceviz ve açık meşe ahşap. Baskı yalnızca ön yüzdedir: solda logo, sağda NFC işareti. Logo hepsinde UV baskıdır; NFC hepsinde aynı şekilde çalışır. 10 ve üzeri kurumsal siparişte firma logon basılır.",
   },
   {
     q: "Karşımdakinin bilgilerini de alabilir miyim?",

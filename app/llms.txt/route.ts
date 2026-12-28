@@ -41,7 +41,7 @@ export function GET() {
     "- Profilde telefon, WhatsApp, e-posta, sosyal medya, web sitesi, konum, IBAN, fatura bilgileri ve belgeler (katalog, fiyat listesi, PDF) bulunabilir.",
     "- Kart sahibine özel: görüntülenme analitiği (şehir, cihaz, kaynak), ziyaretçilerin bilgi bıraktığı form, kişi listesi ve takip hatırlatmaları, kâğıt kartvizit tarama, Apple Wallet kartı.",
     "- Gizlilik: profil adresi kişinin adını değil rastgele bir kodu içerir; kaybolan kart panelden kapatılabilir; veriler KVKK'ya göre işlenir.",
-    "- Metal kartlarda logo lazerle kazınır, ahşap kartlarda lazerle yakılır; mat siyah PVC kartta logo ve temassız işareti mat yüzeye işlenir. Kişisel bilgiler kartta değil profilde durur.",
+    "- Logo ve temassız işareti metal, ahşap ve PVC kartların ön yüzüne UV baskıyla uygulanır. Kişisel bilgiler kartta değil profilde durur.",
     `- İletişim: ${CONTACT.phoneDisplay} (WhatsApp), ${CONTACT.orderEmail}, ${CONTACT.addressLines.join(", ")}.`,
     "",
     "## Ana sayfalar",
