@@ -27,6 +27,10 @@ const schema = z.object({
     .string()
     .regex(/^[a-z0-9]{8,40}$/)
     .optional(),
+  campaign: z
+    .string()
+    .regex(/^[\w.-]{1,60}$/)
+    .optional(),
 });
 
 /**
@@ -67,6 +71,7 @@ export async function POST(request: Request) {
         country: ctx.country,
         device,
         session: e.session ?? null,
+        campaign: e.campaign ?? null,
       });
   } catch {
     // analytics must never fail a page

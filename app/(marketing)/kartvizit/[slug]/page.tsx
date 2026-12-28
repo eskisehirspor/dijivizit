@@ -16,6 +16,7 @@ import {
   productJsonLd,
   productUrl,
 } from "@/lib/marketing/products";
+import { AppScreens } from "@/components/marketing/app-screens";
 import { MobileBuyBar, WhatsAppQuestion } from "@/components/marketing/buy-actions";
 import { BuyButton } from "@/components/marketing/buy-button";
 import { TrackViewItem } from "@/components/marketing/track-view-item";
@@ -35,6 +36,22 @@ import {
   unitPrice,
 } from "@/lib/orders/finishes";
 import { SaleBanner, SalePrice } from "@/components/marketing/sale";
+
+/** What happens after paying, for visitors who land here straight from an ad. */
+const AFTER_ORDER = [
+  {
+    title: "Kartla öde",
+    body: "Ödeme Shopier'in güvenli sayfasında alınır. Onay e-postan hemen gelir.",
+  },
+  {
+    title: "Profilini kur",
+    body: "Telefon, WhatsApp, IBAN, belgeler. Birkaç dakika sürer; sonra dilediğin an değiştirirsin.",
+  },
+  {
+    title: "Kartın gelsin, dokundur",
+    body: `Kartın profiline bağlı olarak ${PROMISES.delivery}nde ücretsiz kargoyla gelir. Kullanıma hazırdır.`,
+  },
+] as const;
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -120,6 +137,11 @@ export default async function ProductPage({ params }: Params) {
           <h1 className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
             {finish.name}
           </h1>
+          {digital ? null : (
+            <p className="text-lg leading-snug text-pretty">
+              Telefona dokundur, profilin açılsın. Numaran tek dokunuşla rehbere kaydolsun.
+            </p>
+          )}
           {digital ? (
             <>
               <p className="text-3xl font-semibold tracking-tight">
@@ -214,6 +236,32 @@ export default async function ProductPage({ params }: Params) {
           )}
         </div>
       </div>
+
+      {digital ? null : (
+        <>
+          <section className="mt-16 sm:mt-24">
+            <h2 className="text-2xl font-semibold tracking-tight text-balance sm:text-4xl">
+              Kartı dokundurunca bu açılır.
+            </h2>
+            <p className="mt-3 max-w-xl leading-relaxed text-muted-foreground">
+              Karşındaki uygulama indirmez. Numaran değişse de kartın aynı kalır.
+            </p>
+            <AppScreens className="mt-8 sm:mt-12" />
+          </section>
+          <section className="mt-16 flex flex-col gap-6 sm:mt-24">
+            <h2 className="text-2xl font-semibold tracking-tight">Sipariş verince ne olur?</h2>
+            <ol className="grid gap-6 sm:grid-cols-3 sm:gap-10">
+              {AFTER_ORDER.map((step, i) => (
+                <li key={step.title} className="flex flex-col gap-2 border-t border-border/60 pt-4">
+                  <span className="font-mono text-sm text-muted-foreground">{i + 1}</span>
+                  <h3 className="text-lg font-semibold tracking-tight">{step.title}</h3>
+                  <p className="leading-relaxed text-pretty text-muted-foreground">{step.body}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        </>
+      )}
 
       <div className="mt-20 grid gap-12 lg:grid-cols-2">
         <section className="flex flex-col gap-4">

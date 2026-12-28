@@ -1040,6 +1040,7 @@ export type Database = {
       }
       site_events: {
         Row: {
+          campaign: string | null
           country: string | null
           created_at: string
           device: string | null
@@ -1052,6 +1053,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          campaign?: string | null
           country?: string | null
           created_at?: string
           device?: string | null
@@ -1063,6 +1065,7 @@ export type Database = {
           type: string
         }
         Update: {
+          campaign?: string | null
           country?: string | null
           created_at?: string
           device?: string | null

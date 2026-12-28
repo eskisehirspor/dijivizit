@@ -19,9 +19,18 @@ function gtag(...args: unknown[]) {
 
 type Fbq = (...args: unknown[]) => void;
 
+/**
+ * Pixel events that happen before the visitor answers the cookie banner (the
+ * landing page's product view, for one). Kept in memory only, sent if they
+ * accept, dropped if they decline.
+ */
+let waiting: unknown[][] = [];
+let declined = false;
+
 function fbq(...args: unknown[]) {
   const w = window as unknown as { fbq?: Fbq };
-  w.fbq?.(...args);
+  if (w.fbq) w.fbq(...args);
+  else if (!declined && META_PIXEL_ID && waiting.length < 10) waiting.push(args);
 }
 
 type SiteEvent =
@@ -50,6 +59,20 @@ function sessionId(): string | undefined {
 }
 
 /**
+ * The ad campaign this visit came from (utm_campaign on the landing link),
+ * kept for the tab so the checkout click can be credited to it.
+ */
+function campaign(): string | undefined {
+  try {
+    const tag = new URLSearchParams(location.search).get("utm_campaign");
+    if (tag && /^[\w.-]{1,60}$/.test(tag)) sessionStorage.setItem("dv-c", tag);
+    return sessionStorage.getItem("dv-c") ?? undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/**
  * First-party, cookie-free event for the owner dashboard (/api/t). Sent for
  * every visitor; holds no personal data.
  */
@@ -61,6 +84,7 @@ export function siteEvent(type: SiteEvent, item?: string) {
       item,
       ref: type === "pageview" && document.referrer ? document.referrer : undefined,
       session: sessionId(),
+      campaign: campaign(),
     });
     if (!navigator.sendBeacon?.("/api/t", body)) {
       void fetch("/api/t", { method: "POST", body, keepalive: true });
@@ -163,6 +187,8 @@ export function loadMetaPixel() {
   document.head.appendChild(s);
   fbq("init", META_PIXEL_ID);
   fbq("track", "PageView");
+  for (const args of waiting) fbq(...args);
+  waiting = [];
 }
 
 /** Client-side navigation inside the marketing site. */
@@ -171,7 +197,9 @@ export function trackPageView() {
 }
 
 export function setConsent(granted: boolean) {
+  declined = !granted;
   if (granted) loadMetaPixel();
+  else waiting = [];
   const v = granted ? "granted" : "denied";
   gtag("consent", "update", {
     analytics_storage: v,
