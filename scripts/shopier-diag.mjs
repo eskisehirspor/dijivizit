@@ -26,7 +26,7 @@ for (const h of Array.isArray(hooks.body) ? hooks.body : (hooks.body?.data ?? []
 if (!Array.isArray(hooks.body) && !hooks.body?.data)
   console.log(JSON.stringify(hooks.body).slice(0, 400));
 
-const orders = await get("/orders?limit=5&sort=dateCreated&order=desc");
+const orders = await get("/orders?limit=5&sort=dateDesc");
 console.log("orders", orders.status);
 const list = Array.isArray(orders.body) ? orders.body : (orders.body?.data ?? []);
 for (const o of list) {
