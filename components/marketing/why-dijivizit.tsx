@@ -17,21 +17,6 @@ import { cn } from "@/lib/utils";
 /** What Dijivizit does that the usual NFC card services do not, all live in the panel. */
 const FEATURES = [
   {
-    icon: KanbanSquare,
-    title: "Satış hattı",
-    body: "Tanıştığınız her kişi bir aşamada: yeni, görüşme, teklif, kazanıldı. Kanban ya da liste, beklenen tutarla.",
-  },
-  {
-    icon: Mic,
-    title: "AI sesli not",
-    body: "Görüşmeden sonra konuşarak anlatın; not, etiket, hatırlatma ve WhatsApp mesajı hazırlanır, siz onaylarsınız.",
-  },
-  {
-    icon: QrCode,
-    title: "Fuar ve kampanya takibi",
-    body: "Her stand, broşür ve reklama ayrı QR. Hangisinin kişi ve satış getirdiğini rakamla görün.",
-  },
-  {
     icon: UserPlus,
     title: "Karşılıklı tanışma",
     body: 'Kartınızı okutan kişi "Bilgilerimi bırak" ile adını ve numarasını iletir; ona da kartvizitiniz e-postayla gider.',
@@ -40,6 +25,21 @@ const FEATURES = [
     icon: BellRing,
     title: "Takip hatırlatma",
     body: "Günü gelince sabah e-postanıza düşer; WhatsApp mesajı, kişinin adıyla hazır şablondan açılır.",
+  },
+  {
+    icon: Mic,
+    title: "AI sesli not",
+    body: "Görüşmeden sonra konuşarak anlatın; not, etiket, hatırlatma ve WhatsApp mesajı hazırlanır, siz onaylarsınız.",
+  },
+  {
+    icon: KanbanSquare,
+    title: "Satış hattı",
+    body: "Tanıştığınız her kişi bir aşamada: yeni, görüşme, teklif, kazanıldı. Kanban ya da liste, beklenen tutarla.",
+  },
+  {
+    icon: QrCode,
+    title: "Fuar ve kampanya takibi",
+    body: "Her stand, broşür ve reklama ayrı QR. Hangisinin kişi ve satış getirdiğini rakamla görün.",
   },
   {
     icon: Users,

@@ -76,9 +76,9 @@ const CAPTIONS: SequenceCaption[] = [
     start: 0,
     end: 0.14,
     kicker: "Dijital kartvizit · NFC kartvizit",
-    title: "Tanıştığın her kişi, bir iş fırsatı.",
+    title: "Kartını ver, müşteriyi kaçırma.",
     heading: "h1",
-    body: "Kartın bir dokunuşla profilini açar. Gerisini Dijivizit takip eder.",
+    body: "Dokundur, profilin açılsın. Karşındaki numarasını bıraksın, ne zaman arayacağını Dijivizit hatırlatsın.",
     place: "hero",
     actions: [
       { label: "Ücretsiz başla", href: `${APP_ORIGIN}/register`, primary: true },
@@ -279,6 +279,14 @@ export default function HomePage() {
                   <p className="text-base leading-relaxed text-pretty text-muted-foreground">
                     {item.body}
                   </p>
+                  {"href" in item ? (
+                    <Link
+                      href={item.href}
+                      className="w-fit text-sm font-medium underline underline-offset-4"
+                    >
+                      {item.linkLabel}
+                    </Link>
+                  ) : null}
                 </li>
               ))}
             </ul>

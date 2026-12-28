@@ -9,6 +9,8 @@ export const USE_CASES = [
   },
   {
     title: "Satış ve emlak",
+    href: "/dijital-kartvizit/emlakci",
+    linkLabel: "Emlakçılar için Dijivizit",
     body: "Müşteriyle tanıştığın anda telefon, WhatsApp ve konum tek dokunuşla onun rehberinde. Takip edilmeyen kartvizit kalmaz.",
   },
   {

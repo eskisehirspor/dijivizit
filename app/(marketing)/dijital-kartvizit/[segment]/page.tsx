@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 
+import { EmlakPage } from "@/components/marketing/emlak-page";
 import { LandingPage, landingMetadata } from "@/components/marketing/landing-page";
 import { SEGMENTS, getSegment } from "@/lib/marketing/segments";
 
@@ -19,5 +20,6 @@ export async function generateMetadata({ params }: Params) {
 export default async function SegmentPage({ params }: Params) {
   const s = getSegment((await params).segment);
   if (!s) notFound();
+  if (s.slug === "dijital-kartvizit/emlakci") return <EmlakPage landing={s} />;
   return <LandingPage landing={s} />;
 }

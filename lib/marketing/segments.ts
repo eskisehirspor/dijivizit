@@ -18,7 +18,7 @@ const BASE_SEGMENTS: Landing[] = [
     parent: PARENT,
     kind: "meslek",
     term: "Emlakçılar için",
-    title: "Emlakçılar için Dijital Kartvizit | Dijivizit",
+    title: "Emlakçılar için Dijital Kartvizit ve NFC Kart | Dijivizit",
     description:
       "Emlakçılar için dijital kartvizit: portföy PDF'i, WhatsApp, ofis konumu ve yetki belgesi tek profilde. Gösterimde dokundurun, alıcı sizi rehberine kaydetsin.",
     h1: "Emlakçılar için dijital kartvizit",

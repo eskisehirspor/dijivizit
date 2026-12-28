@@ -52,6 +52,7 @@ const FOOTER_LINKS = [
 
 /** Smaller pages that would otherwise lose their only site-wide link. */
 const FOOTER_SECONDARY_LINKS = [
+  { href: "/dijital-kartvizit/emlakci", label: "Emlakçılar için" },
   { href: "/ahsap-kartvizit", label: "Ahşap kartvizit" },
   { href: "/pvc-kartvizit", label: "PVC kartvizit" },
   { href: "/kartvizit", label: "NFC kartvizit fiyatları" },
