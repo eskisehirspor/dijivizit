@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { MARKETING_ORIGIN } from "@/lib/hosts";
+import { AppScreens } from "@/components/marketing/app-screens";
+import { APP_ORIGIN, MARKETING_ORIGIN } from "@/lib/hosts";
 import { GUIDES } from "@/lib/marketing/guides";
 import { LANDINGS, type Landing } from "@/lib/marketing/landings";
 import { SEGMENTS } from "@/lib/marketing/segments";
@@ -9,7 +10,13 @@ import { TOOLS } from "@/lib/marketing/tools";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
 import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
-import { CARD_FINISHES, FINISHES, formatTry } from "@/lib/orders/finishes";
+import { FINISHES, formatTry, isDigital } from "@/lib/orders/finishes";
+import { routes } from "@/lib/routes";
+
+const PRIMARY =
+  "inline-flex h-12 items-center rounded-full bg-neutral-950 px-7 text-base font-medium text-white transition-colors hover:bg-neutral-800";
+const SECONDARY =
+  "inline-flex h-12 items-center rounded-full border border-border px-7 text-base font-medium transition-colors hover:bg-muted";
 
 export function landingMetadata(l: Landing): Metadata {
   const url = `/${l.slug}`;
@@ -94,7 +101,9 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
     ],
   };
 
-  const minPrice = Math.min(...CARD_FINISHES.map((f) => f.price));
+  const cards = products.filter((f) => !isDigital(f));
+  const minPrice = Math.min(...cards.map((f) => f.price));
+  const onePrice = cards.every((f) => f.price === minPrice);
 
   return (
     <article className="mx-auto w-full max-w-6xl px-6 pt-32 pb-28 sm:pt-40">
@@ -126,28 +135,45 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
           {l.lead}
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-2">
-          <Link
-            href="/siparis"
-            className="inline-flex h-12 items-center rounded-full bg-neutral-950 px-7 text-base font-medium text-white transition-colors hover:bg-neutral-800"
-          >
-            Sipariş ver
-          </Link>
-          <Link
-            href="/kartvizit"
-            className="inline-flex h-12 items-center rounded-full border border-border px-7 text-base font-medium transition-colors hover:bg-muted"
-          >
-            Fiyatlar
-          </Link>
+          {l.intent === "free" ? (
+            <>
+              <a href={`${APP_ORIGIN}${routes.register}`} className={PRIMARY}>
+                Ücretsiz oluştur
+              </a>
+              <a href="#modeller" className={SECONDARY}>
+                NFC kartları gör
+              </a>
+            </>
+          ) : l.slug === "kurumsal-kartvizit" ? (
+            <>
+              <Link href="/siparis" className={PRIMARY}>
+                Teklif iste
+              </Link>
+              <a href="#modeller" className={SECONDARY}>
+                Kartları gör
+              </a>
+            </>
+          ) : (
+            <>
+              <a href="#modeller" className={PRIMARY}>
+                Kartını seç
+              </a>
+              <Link href="/kartvizit" className={SECONDARY}>
+                Tüm fiyatlar
+              </Link>
+            </>
+          )}
           <span className="text-sm text-muted-foreground">
-            Kartlar {formatTry(minPrice)}’den başlar · dijital kartvizit (link + QR) ücretsiz · KDV
-            dahil
+            {l.finishes
+              ? `${formatTry(minPrice)}${onePrice ? "" : "’den başlar"} · KDV ve kargo dahil · 1 yıl Pro dahil`
+              : `Dijital kartvizit ücretsiz · NFC kartlar ${formatTry(minPrice)}’den başlar, KDV ve kargo dahil`}
           </span>
         </div>
         <PromiseStrip className="pt-4" />
         <SaleBanner className="mt-2" />
       </header>
 
-      <section aria-labelledby="modeller" className="mt-16">
+      <section aria-labelledby="modeller" className="mt-16 scroll-mt-24">
         <h2 id="modeller" className="sr-only">
           {l.term} modelleri
         </h2>
@@ -180,6 +206,53 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
           ))}
         </ul>
       </section>
+
+      {l.choices ? (
+        <section className="mt-20 flex flex-col gap-6">
+          <h2 className="text-2xl font-semibold tracking-tight">{l.choices.heading}</h2>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[520px] border-collapse text-left">
+              <thead>
+                <tr className="border-b border-border text-sm text-muted-foreground">
+                  {l.choices.head.map((h) => (
+                    <th key={h} scope="col" className="py-3 pr-6 font-medium">
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {l.choices.rows.map(([name, ...cells]) => (
+                  <tr key={name} className="border-b border-border/60">
+                    <th scope="row" className="py-4 pr-6 font-medium">
+                      {name}
+                    </th>
+                    {cells.map((c) => (
+                      <td key={c} className="py-4 pr-6">
+                        {c}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
+
+      {l.screens ? (
+        <section className="mt-24 border-t border-border/60 pt-16">
+          <div className="flex max-w-2xl flex-col gap-3">
+            <h2 className="text-3xl font-semibold tracking-tight text-balance">
+              {l.screens.heading}
+            </h2>
+            <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
+              {l.screens.body}
+            </p>
+          </div>
+          <AppScreens className="mt-10" />
+        </section>
+      ) : null}
 
       <WhyDijivizit className="mt-24 border-t border-border/60 pt-16" />
 

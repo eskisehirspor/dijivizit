@@ -44,7 +44,7 @@ function NfcCardPromo() {
           Kartları ve fiyatları gör
         </Link>
         <Link
-          href="/nfc-kartvizit"
+          href="/kartvizit#nasil-calisir"
           className="inline-flex h-11 items-center rounded-full border border-white/25 px-5 text-sm font-medium transition-transform active:scale-[0.98]"
         >
           Nasıl çalışır?

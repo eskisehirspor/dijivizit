@@ -65,11 +65,16 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return Object.entries(MERGED_GUIDES).map(([slug, destination]) => ({
-      source: `/rehber/${slug}`,
-      destination,
-      permanent: true,
-    }));
+    return [
+      // Google ranks /kartvizit for "nfc kartvizit"; the old duplicate page
+      // hands its links over instead of splitting the term.
+      { source: "/nfc-kartvizit", destination: "/kartvizit", permanent: true },
+      ...Object.entries(MERGED_GUIDES).map(([slug, destination]) => ({
+        source: `/rehber/${slug}`,
+        destination,
+        permanent: true,
+      })),
+    ];
   },
   images: {
     remotePatterns: supabaseImagePatterns(),

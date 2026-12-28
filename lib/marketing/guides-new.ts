@@ -22,6 +22,7 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/dijital-kartvizit-nedir.jpg",
     imageAlt: "Telefon ekranında açılmış Dijivizit mobil kartvizit profili",
     published: "2026-11-07",
+    updated: "2026-12-28",
     sections: [
       {
         heading: "Kısaca",
@@ -81,7 +82,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Cep kartviziti ücretli mi?",
-        a: "Dijivizit NFC kart alana 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartsız, yalnızca link ve QR kodla kullanmak isterseniz dijital profil aylık 59,90 TL'dir.",
+        a: "Dijivizit NFC kart alana 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartsız, yalnızca link ve QR kodla kullanım ücretsizdir.",
       },
     ],
   },
@@ -887,6 +888,7 @@ export const NEW_GUIDES: Guide[] = [
     imageAlt:
       "Siyah NFC kartvizit telefonun arkasına yaklaştırılmış, ekranda dijital kartvizit profili açık",
     published: "2026-11-05",
+    updated: "2026-12-28",
     sections: [
       {
         heading: "Kısa cevap",
@@ -907,9 +909,9 @@ export const NEW_GUIDES: Guide[] = [
           "NFC yalnızca birkaç santimetre mesafede çalışır ve okuma noktası telefona göre değişir.",
         ],
         list: [
-          "iPhone: arka yüzün üst kısmı, kameraların yakını",
-          "Çoğu Android: arka yüzün ortası",
-          "Mesafe: 1–4 cm; kartı 1–2 saniye sabit tutun",
+          "iPhone: telefonun üst kısmı, ön kameranın olduğu yer",
+          "Android: telefonun arkası, kameranın yakını; okumazsa kartı yavaşça ortaya doğru kaydırın",
+          "Mesafe: kartı telefona değdirin ve 2 saniye sabit tutun",
           "Ekran açık olmalı; iPhone'da kamera ya da Cüzdan açıkken okuma çalışmayabilir",
         ],
       },
@@ -952,7 +954,7 @@ export const NEW_GUIDES: Guide[] = [
     faq: [
       {
         q: "iPhone NFC kartvizit okumuyor, ne yapmalıyım?",
-        a: "Ekranın açık olduğundan emin olun, kartı arka yüzün üst kısmına, kameraların yakınına tutun ve kılıfı çıkarıp deneyin. iPhone 7, 8 ve X'te Denetim Merkezi'ndeki NFC Etiketi Okuyucu'yu kullanın. Olmazsa profilinizin QR kodunu kendi ekranınızdan okutun.",
+        a: "Ekranın açık olduğundan emin olun, kartı telefonun üst kısmına, ön kameranın olduğu yere 2 saniye tutun ve kılıfı çıkarıp deneyin. iPhone 7, 8 ve X'te Denetim Merkezi'ndeki NFC Etiketi Okuyucu'yu kullanın. Olmazsa profilinizin QR kodunu kendi ekranınızdan okutun.",
       },
       {
         q: "Kart bildirimi çıkıyor ama profil açılmıyorsa?",
@@ -2370,7 +2372,7 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "Oppo'da NFC açık ama kart okunmuyor, ne yapmalıyım?",
-        a: "Ekran kilidini açın, kartı arka yüzün ortasına 1-2 saniye sabit tutun ve kılıfı çıkarıp deneyin. Olmazsa profilin QR kodunu okutun.",
+        a: "Ekran kilidini açın, kartı telefonun arkasında kameranın yakınına 2 saniye tutun, okumazsa ortaya doğru kaydırın; kılıfı da çıkarıp deneyin. Olmazsa profilin QR kodunu okutun.",
       },
       {
         q: "NFC açık kalırsa pil tüketir mi?",
@@ -2460,6 +2462,7 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-nedir.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-11-13",
+    updated: "2026-12-28",
     sections: [
       {
         heading: "Kısa cevap",
@@ -2507,7 +2510,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizit nasıl okutulur?",
         paragraphs: [
-          "iPhone'da NFC anteni üst kenara yakındır. Kartı arka yüzün üst kısmına, kameraların hemen altına yaklaştırın ve 1-2 saniye sabit tutun. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir; okumazsa kılıfı çıkarıp deneyin ya da QR koda geçin. Dijivizit kartlarıyla birlikte profil linkiniz ve QR kodunuz da verilir.",
+          "iPhone'da NFC anteni üst kenara yakındır. Kartı ön kameranın olduğu üst kısma tutup 2 saniye bekleyin. Android'de NFC açık olmalıdır; kartı telefonun arkasında kameranın yakınına tutun. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir; okumazsa kılıfı çıkarıp deneyin ya da QR koda geçin. Dijivizit kartlarıyla birlikte profil linkiniz ve QR kodunuz da verilir.",
         ],
         link: { href: "/rehber/nfc-kartvizit-okumuyor", label: "NFC kartvizit okumuyor mu?" },
       },

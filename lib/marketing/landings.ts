@@ -12,6 +12,10 @@ import { FINISHES, PRICING, formatTry } from "@/lib/orders/finishes";
 const PVC_PRICE = FINISHES.find((f) => f.material === "pvc")!.price;
 const WOOD_PRICE = FINISHES.find((f) => f.material === "wood")!.price;
 const METAL_PRICE = FINISHES.find((f) => f.material === "metal")!.price;
+const PRO_MONTHLY = formatTry(PRICING.profileMonthlyFee);
+const PRO_YEARLY = formatTry(PRICING.digitalYearlyFee);
+/** "PVC 1.600 TL, ahşap ..., metal ..." for running text. */
+const CARD_PRICES = `ahşapta ${formatTry(WOOD_PRICE)}, mat siyah PVC'de ${formatTry(PVC_PRICE)}, siyah, gümüş ve gold metalde ${formatTry(METAL_PRICE)}`;
 
 export type LandingSection = {
   heading: string;
@@ -42,6 +46,12 @@ export type Landing = {
   kind?: "meslek" | "sehir";
   /** Only these products in the grid and the ItemList (material pages). */
   finishes?: string[];
+  /** "free": visitors come to create a profile, so signing up is the first button. */
+  intent?: "free" | "card";
+  /** Real profile screens under the product grid, with this heading. */
+  screens?: { heading: string; body: string };
+  /** A short comparison of the options on this page. */
+  choices?: { heading: string; head: string[]; rows: string[][] };
 };
 
 export const LANDINGS: Landing[] = [
@@ -62,7 +72,7 @@ export const LANDINGS: Landing[] = [
         ],
         list: [
           "Karşınızdakinin telefonunun kilidi açık olsun.",
-          "iPhone'da kartı telefonun üst kenarına, Android'de arkasının ortasına yaklaştırın.",
+          "Kartı iPhone'da ön kameranın olduğu üst kısma, Android'de telefonun arkasında kameranın yakınına tutup 2 saniye bekleyin.",
           "Ekranda çıkan bildirime dokunun; profiliniz açılır.",
           "“Rehberime Kaydet” ile tüm bilgileriniz tek seferde telefon rehberine eklenir.",
         ],
@@ -77,7 +87,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Malzemeler: metal, ahşap ve PVC",
         paragraphs: [
-          "Logo ve temassız işareti kartların ön yüzüne UV baskıyla uygulanır. Mat siyah PVC kart hafif, ince ve daha uygun fiyatlıdır. Altı kaplama var: mat siyah PVC, siyah metal, gümüş, gold, koyu ahşap ve açık ahşap.",
+          "Logo ve temassız işareti kartların ön yüzüne UV baskıyla uygulanır. Altı kaplama var: koyu ahşap, açık ahşap, mat siyah PVC, siyah metal, gümüş ve gold. En uygun fiyatlısı ahşap, en ince ve hafifi PVC, en ağır ve gösterişlisi metaldir.",
           "İletişim bilgileriniz dijital profilinizde durur; numaranız ya da unvanınız değiştiğinde kartı yeniden bastırmanız gerekmez, profili güncellemeniz yeter.",
         ],
       },
@@ -122,7 +132,15 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "NFC kartvizit nereden alınır?",
-        a: "Kartı ve dijital profili birlikte sunan markalardan alabilirsiniz. Dijivizit'te sipariş bu sitedeki formdan verilir; profil ücretsiz başlar, kartla 1 yıl Pro dahildir; kargo ve KDV fiyata dahildir.",
+        a: "Kartı ve dijital profili birlikte sunan markalardan alabilirsiniz. Dijivizit'te kartı bu siteden seçersiniz, ödeme Shopier'in güvenli sayfasında kartla alınır. KDV, kargo ve 1 yıl Pro fiyata dahildir; kart 3–5 iş gününde gelir.",
+      },
+      {
+        q: "NFC kartvizitin aylık ücreti var mı?",
+        a: `Kart tek seferlik ödenir ve 1 yıl Pro dahildir. Süre dolunca kartınız ve profiliniz ücretsiz planda çalışmaya devam eder; Pro'yu sürdürmek isterseniz aylık ${PRO_MONTHLY} karşılığıdır, otomatik çekim yapılmaz.`,
+      },
+      {
+        q: "NFC kartvizitin üzerinde adım yazar mı?",
+        a: "Standart kartlarda Dijivizit logosu ve temassız işareti bulunur; adınız, unvanınız ve iletişim bilgileriniz profilinizde görünür. Bu sayede unvanınız değişince kart eskimez. 10 ve üzeri kurumsal siparişte firma logonuz basılır.",
       },
       {
         q: "NFC kartvizit fiyatları ne kadar?",
@@ -148,6 +166,11 @@ export const LANDINGS: Landing[] = [
       "Dijital kartvizit nedir, nasıl oluşturulur, fiyatı ne kadar? Telefon, WhatsApp, sosyal medya ve IBAN tek sayfada; NFC kart, QR ya da linkle paylaşın; ücretsiz başlayın.",
     h1: "Dijital kartvizit",
     lead: "Bütün iletişim bilgileriniz, sosyal hesaplarınız, IBAN'ınız ve belgeleriniz tek bir sayfada. Bağlantıyla, QR kodla ya da NFC kartla paylaşılır; bilgileriniz değiştiğinde siz güncellersiniz, herkes yenisini görür.",
+    intent: "free",
+    screens: {
+      heading: "Dijital kartvizit örneği",
+      body: "Karşınızdakinin telefonunda açılan sayfa budur. Uygulama indirmez; sizi tek dokunuşla arar, yazar ya da rehberine kaydeder.",
+    },
     sections: [
       {
         heading: "Dijital kartvizit nedir?",
@@ -200,6 +223,7 @@ export const LANDINGS: Landing[] = [
           "4. Profilinizi yayınlayın; bağlantınız ve QR kodunuz hemen hazırdır",
           "5. İsterseniz NFC kart sipariş edin; kart 3–5 iş günü içinde teslim edilir ve profilinize bağlı gelir",
         ],
+        link: { href: "/dijital-kartvizit-olustur", label: "Kendi bilgilerinizle canlı önizleyin" },
       },
       {
         heading: "NFC kart mı, QR kod mu, uygulama mı?",
@@ -211,8 +235,10 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Dijital kartvizit fiyatları",
         paragraphs: [
-          "NFC kartla birlikte 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, siyah, gümüş ve gold metalde 2.799 TL'dir; KDV ve kargo dahildir. Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir. 10 ve üzeri adette %20 indirim uygulanır.",
+          `Kartsız dijital kartvizit ücretsizdir: profil, link, QR kod, bilgi bırakma formu ve 25 kişiye kadar kişi listesi için süre sınırı yoktur. Sınırsız kişi, satış aşamaları ve AI sesli not isteyenler için Pro aylık ${PRO_MONTHLY} karşılığıdır (yıllık ${PRO_YEARLY}).`,
+          `NFC kart isterseniz fiyat ${CARD_PRICES}'dir; KDV, kargo ve 1 yıl Pro dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
         ],
+        link: { href: "/dijital-kartvizit-fiyatlari", label: "Dijital kartvizit fiyatları" },
       },
       {
         heading: "Dijital kartvizit güvenilir mi?",
@@ -244,8 +270,12 @@ export const LANDINGS: Landing[] = [
     ],
     faq: [
       {
+        q: "Ücretsiz dijital kartvizit var mı?",
+        a: "Evet. Dijivizit'te profil, link, QR kod ve bilgi bırakma formu ücretsizdir ve süre sınırı yoktur; kredi kartı istenmez. Kişi listeniz ücretsiz planda 25 kişiyle sınırlıdır.",
+      },
+      {
         q: "Dijital kartvizit fiyatları ne kadar?",
-        a: "Dijivizit'te NFC kartla birlikte 1 yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV ve kargo dahil). Kartsız, yalnızca link ve QR kodla kullanım aylık 59,90 TL'dir.",
+        a: `Kartsız dijital kartvizit ücretsizdir; Pro aylık ${PRO_MONTHLY} karşılığıdır (yıllık ${PRO_YEARLY}). NFC kart isterseniz fiyat ${CARD_PRICES}'dir; KDV, kargo ve 1 yıl Pro dahildir.`,
       },
       {
         q: "Sanal kartvizit, mobil kartvizit ve dijital kartvizit aynı şey mi?",
@@ -292,6 +322,10 @@ export const LANDINGS: Landing[] = [
       "Akıllı kartvizit: NFC çipli metal, ahşap ya da PVC kart, link, QR kod ve güncel dijital profil. Rehbere tek dokunuşla kayıt, analitik ve ekip yönetimi.",
     h1: "Akıllı kartvizit",
     lead: "Akıllı kartvizit üç şeyin birleşimidir: telefona dokundurulan NFC kart, her telefonda çalışan QR kod ve bilgilerinizi taşıyan dijital profil. Dijivizit üçünü birlikte verir.",
+    screens: {
+      heading: "Kartı dokundurunca bu açılır",
+      body: "Akıllı kartvizitin akıllı kısmı profildir: güncel bilgileriniz, IBAN'ınız ve belgeleriniz tek sayfada.",
+    },
     sections: [
       {
         heading: "Akıllı kartvizit ne işe yarar?",
@@ -416,12 +450,24 @@ export const LANDINGS: Landing[] = [
   {
     slug: "metal-kartvizit",
     term: "Metal kartvizit",
-    title: "Metal Kartvizit | Siyah, Gold, Gümüş NFC Kartvizit | Dijivizit",
-    description:
-      "Metal kartvizit: mat siyah, fırçalanmış gümüş ve gold NFC kart; logo UV baskı. Dokundur, profilin açılsın. 3–5 iş gününde teslim, kargo ücretsiz.",
+    title: "Metal Kartvizit: Siyah, Gold, Gümüş NFC Kart ve Fiyatı | Dijivizit",
+    description: `Metal kartvizit ${formatTry(METAL_PRICE)}: mat siyah, fırçalanmış gümüş ve gold NFC kart. Dokundur, profilin açılsın. KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim.`,
     h1: "Metal kartvizit",
     lead: "Ağırlığı ve soğuk dokusuyla elden ele geçtiği anda fark edilen kart. İçinde NFC çip; bilgileriniz kartta değil, her zaman güncel dijital profilinizde.",
     finishes: ["black", "silver", "gold"],
+    choices: {
+      heading: "Hangi metal kart size uygun?",
+      head: ["Kart", "Görünüş", "Baskı", "Yakıştığı yer"],
+      rows: [
+        ["Siyah metal", "Mat, tek renk", "Açık renk UV", "Kurumsal ve sade bir ilk izlenim"],
+        ["Gümüş metal", "İnce yatay fırça izi", "Koyu UV", "Mühendislik, danışmanlık, teknoloji"],
+        ["Gold metal", "Sarı pirinç tonu", "Koyu UV", "Emlak, kuyum, davet ve etkinlik"],
+      ],
+    },
+    screens: {
+      heading: "Metal kartı dokundurunca bu açılır",
+      body: "Kart etkiler, profil iş görür: numaranız tek dokunuşla karşınızdakinin rehberine kaydolur.",
+    },
     sections: [
       {
         heading: "Üç metal kaplama",
@@ -452,7 +498,8 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Metal kartların fiyatı KDV dahil sitede yazar; kargo ücretsizdir, kart 3–5 iş günü içinde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder. 14 gün cayma hakkınız vardır.",
+          `Siyah, gümüş ve gold metal kartvizitin tanesi ${formatTry(METAL_PRICE)}'dir; KDV ve kargo dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirimle tanesi ${formatTry(METAL_PRICE * (1 - PRICING.bulkDiscountPercent / 100))} olur. Kart 3–5 iş günü içinde teslim edilir.`,
+          "1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder. 14 gün cayma hakkınız vardır.",
         ],
       },
     ],
@@ -477,7 +524,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "Metal kartvizit fiyatı ne kadar?",
-        a: "Güncel fiyat bu sayfada ve Fiyatlar sayfasında yazar; KDV dahil, kargo ücretsizdir. 10 ve üzeri adette %20 indirim uygulanır.",
+        a: `Metal NFC kartvizit ${formatTry(METAL_PRICE)}'dir; siyah, gümüş ve gold aynı fiyattır. KDV, kargo ve 1 yıl Pro dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
       },
     ],
     guides: [
@@ -490,12 +537,23 @@ export const LANDINGS: Landing[] = [
   {
     slug: "ahsap-kartvizit",
     term: "Ahşap kartvizit",
-    title: "Ahşap Kartvizit | Koyu ve Açık Ahşap NFC Kartvizit | Dijivizit",
-    description:
-      "Ahşap kartvizit: gerçek koyu ve açık ahşap NFC kart, UV baskı logo, her kartın damar dokusu farklı. Link ve QR kod da sizde, uygulama gerekmez.",
+    title: "Ahşap Kartvizit: Koyu ve Açık Ahşap NFC Kart, Fiyatı | Dijivizit",
+    description: `Ahşap kartvizit ${formatTry(WOOD_PRICE)}: gerçek koyu ve açık ahşap NFC kart, her birinin damarı farklı. Dokundur, profilin açılsın. KDV dahil, kargo ücretsiz.`,
     h1: "Ahşap kartvizit",
     lead: "Gerçek ahşaptan, her biri kendi damar dokusuyla. Sıcak ve doğal bir ilk izlenim; içinde NFC çip, yanında profil linki ve QR kodunuz.",
     finishes: ["wood", "wood-light"],
+    choices: {
+      heading: "Koyu mu, açık mı?",
+      head: ["Kart", "Ton", "İzlenim", "Yakıştığı yer"],
+      rows: [
+        ["Koyu ahşap", "Ceviz", "Resmî, kontrastlı", "Mimarlık, danışmanlık, butik otel"],
+        ["Açık ahşap", "Meşe", "Aydınlık, sade", "Kafe, atölye, terapi ve eğitim"],
+      ],
+    },
+    screens: {
+      heading: "Ahşap kartı dokundurunca bu açılır",
+      body: "Doğal bir kart, güncel bir profil: numaranız değişse de kartınız aynı kalır.",
+    },
     sections: [
       {
         heading: "İki ahşap tonu",
@@ -525,7 +583,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Ahşap kartlar metal kartlardan daha uygun fiyatlıdır; fiyat KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim. Kartla birlikte 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.",
+          `Koyu ve açık ahşap kartvizitin tanesi ${formatTry(WOOD_PRICE)}'dir; Dijivizit'in en uygun fiyatlı NFC kartıdır. KDV ve kargo dahildir, kart 3–5 iş gününde teslim edilir. 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.`,
         ],
       },
     ],
@@ -537,6 +595,10 @@ export const LANDINGS: Landing[] = [
       {
         q: "Ahşap kart ıslanırsa ne olur?",
         a: "Kısa süreli temas sorun olmaz; uzun süre suda bırakmayın. Kart okunmaz hale gelirse bize yazın.",
+      },
+      {
+        q: "Ahşap kartvizit fiyatı ne kadar?",
+        a: `Koyu ve açık ahşap NFC kartvizit ${formatTry(WOOD_PRICE)}'dir; KDV, kargo ve 1 yıl Pro dahildir. ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
       },
       {
         q: "Koyu mu açık ahşap mı?",
@@ -577,7 +639,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Ekipler için",
         paragraphs: [
-          "PVC kart, kalabalık satış ve saha ekipleri için ekonomik bir seçenektir. 10 ve üzeri adette %20 indirim uygulanır, firma logonuz karta işlenir; kartları ekip panelinden yönetirsiniz.",
+          "PVC kart ince ve hafif olduğu için kalabalık satış ve saha ekiplerinde rahat taşınır; metalden daha uygun fiyatlıdır. 10 ve üzeri adette %20 indirim uygulanır, firma logonuz karta işlenir; kartları ekip panelinden yönetirsiniz.",
         ],
       },
       {
@@ -598,7 +660,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "PVC kartın fiyatı ne kadar?",
-        a: "Mat siyah PVC kart 1.600 TL'dir (KDV ve kargo dahil); metal kartlardan daha uygundur.",
+        a: `Mat siyah PVC kart ${formatTry(PVC_PRICE)}'dir (KDV, kargo ve 1 yıl Pro dahil); metal kartlardan daha uygundur.`,
       },
     ],
     guides: [
