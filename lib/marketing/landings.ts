@@ -645,7 +645,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          "Fiyat KDV dahil, kargo ücretsiz, kart 3–5 iş gününde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; kart okunmazsa ücretsiz değişim.",
+          "Fiyat KDV dahil, kargo ücretsiz, kart 3–5 iş gününde teslim edilir. Kartla birlikte 1 yıl Pro dahildir; kart okunmazsa ücretsiz değişim. PVC kartta 30 gün para iade vardır: memnun kalmazsanız kartı geri gönderirsiniz (firma logolu kartlar hariç).",
         ],
       },
     ],
@@ -657,6 +657,10 @@ export const LANDINGS: Landing[] = [
       {
         q: "NFC'si olmayan telefonlar PVC kartı okuyabilir mi?",
         a: "Kartın üzerinde QR kod yoktur; NFC'si olmayan telefonlar için profilinizin QR kodunu kendi ekranınızdan okutur ya da linki paylaşırsınız.",
+      },
+      {
+        q: "PVC kartı beğenmezsem iade edebilir miyim?",
+        a: "Evet. Kartı teslim aldıktan sonra 30 gün içinde gerekçe göstermeden iade edebilirsiniz; kargo ücretini biz öderiz ve ödediğiniz tutar iade edilir. Firma logolu kartlar hariçtir; metal ve ahşap kartlarda süre 14 gündür.",
       },
       {
         q: "PVC kartın fiyatı ne kadar?",

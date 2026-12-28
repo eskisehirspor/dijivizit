@@ -253,6 +253,14 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
         ],
       },
       {
+        heading: "PVC kartta 30 gün para iade",
+        items: [
+          "Siyah mat PVC kartı teslim aldığınız günden itibaren 30 gün içinde, gerekçe göstermeden iade edebilirsiniz. Bu, yasal 14 günlük cayma hakkınıza ek olarak verdiğimiz bir haktır ve onu kısıtlamaz.",
+          "İade bildirimi, anlaşmalı kargo ve ücret iadesi cayma hakkındaki koşullarla aynıdır; kargo ücretini biz öderiz.",
+          "Metal ve ahşap kartlarda süre 14 gündür. Firma logonuzla üretilen kartlar bu hakkın dışındadır.",
+        ],
+      },
+      {
         heading: "Ücret iadesi",
         paragraphs: [
           "Cayma bildiriminiz bize ulaştıktan sonra en geç 14 gün içinde ödediğiniz tutarın tamamını, ödemeyi yaptığınız yöntemle iade ederiz. Kartınıza yansıma süresi bankanıza göre değişebilir.",

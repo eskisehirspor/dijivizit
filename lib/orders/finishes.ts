@@ -141,6 +141,11 @@ export const PROMISES = {
   digitalDeliveryHours: 2,
 } as const;
 
+/** Money-back window in days: the legal 14, extended to 30 for the PVC card. */
+export function returnDays(finish: Finish): number {
+  return finish.material === "pvc" ? 30 : 14;
+}
+
 export function finishLabel(id: FinishId): string {
   return FINISHES.find((f) => f.id === id)!.label;
 }

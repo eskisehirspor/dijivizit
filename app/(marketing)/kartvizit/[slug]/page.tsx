@@ -28,6 +28,7 @@ import {
   PROMISES,
   analyticsItem,
   chargePerUnit,
+  returnDays,
   formatPrice,
   formatTry,
   getFinishBySlug,
@@ -197,6 +198,15 @@ export default async function ProductPage({ params }: Params) {
                   ? `Ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin alınır. Kart yok, kargo yok; hemen teslim: link ve QR kodunuz ${PROMISES.digitalDeliveryHours} saat içinde e-postanızda.`
                   : `Kargo ücretsiz, ${PROMISES.delivery}nde teslim. Kart okunmazsa ücretsiz değişim.`}
               </p>
+              {finish.material === "pvc" ? (
+                <p className="w-fit rounded-xl border border-border px-4 py-3 text-sm">
+                  <strong className="font-semibold">{returnDays(finish)} gün para iade.</strong>{" "}
+                  Memnun kalmazsan kartı geri gönder, paranı iade edelim.{" "}
+                  <Link href="/yasal/teslimat-ve-iade" className="underline underline-offset-4">
+                    Koşullar
+                  </Link>
+                </p>
+              ) : null}
               <p className="leading-relaxed text-foreground/85">{finish.note}</p>
               {buyUrl ? (
                 <div className="flex flex-col gap-3">

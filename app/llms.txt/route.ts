@@ -32,7 +32,7 @@ export function GET() {
     "",
     `- Kart seçenekleri: ${CARD_FINISHES.map((f) => `${f.name} (${formatTry(f.price)})`).join(", ")}. Fiyatlara KDV dahil, Türkiye'nin her yerine kargo ücretsiz.`,
     `- Kartsız dijital kartvizit (link + QR): ücretsiz planla anında; Pro aylık ${formatTry(digital.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} peşin.`,
-    `- Kartlar ${PROMISES.delivery} içinde teslim edilir; kart okunmazsa ücretsiz yenisi gönderilir; 14 gün cayma hakkı vardır.`,
+    `- Kartlar ${PROMISES.delivery} içinde teslim edilir; kart okunmazsa ücretsiz yenisi gönderilir; 14 gün cayma hakkı vardır, PVC kartta 30 gün para iade.`,
     `- Ücretsiz plan süresizdir: profil, link, QR kod, bilgi bırakma formu, 25 kişi. Pro (sınırsız kişi, satış aşamaları, kampanya QR takibi, AI sesli not) aylık ${formatTry(PRICING.profileMonthlyFee)}, yıllık ${formatTry(PRICING.digitalYearlyFee)}. NFC kartla ${PRICING.profileFreeYears} yıl Pro dahildir.`,
     `- ${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim; bu siparişlerde kartlara firma logosu işlenir, istenirse her karta kişiye özel QR kod da basılır. Ekip kartları tek panelden yönetilir.`,
     "- Telefon uyumu: güncel iPhone modelleri ve NFC özelliği olan Android telefonlar kartı uygulama olmadan okur. NFC yoksa ya da kapalıysa kart sahibi profil linkini veya QR kodunu kendi ekranından gösterir.",

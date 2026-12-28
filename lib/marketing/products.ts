@@ -6,7 +6,14 @@
  */
 import { FREE_CONTACT_LIMIT } from "@/lib/plan";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
-import { PRICING, PROMISES, formatTry, isDigital, type Finish } from "@/lib/orders/finishes";
+import {
+  PRICING,
+  PROMISES,
+  formatTry,
+  isDigital,
+  type Finish,
+  returnDays,
+} from "@/lib/orders/finishes";
 
 export function productUrl(finish: Finish): string {
   return `${MARKETING_ORIGIN}/kartvizit/${finish.slug}`;
@@ -105,6 +112,9 @@ export function pricingTerms(finish?: Finish): string[] {
     PRICING.freeShipping ? "Kargo ücretsizdir." : "",
     `${PROMISES.delivery}nde teslim.`,
     "Kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+    finish?.material === "pvc"
+      ? `${returnDays(finish)} gün para iade: memnun kalmazsan kartı geri gönder, ödediğin tutar iade edilir (firma logolu kartlar hariç).`
+      : "",
     `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
     `Kartla ${PRICING.profileFreeYears} yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
     "Kart istemeyenler için dijital kartvizit (link + QR) ücretsizdir.",
@@ -136,12 +146,12 @@ export function productJsonLd(finish: Finish) {
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@id": `${MARKETING_ORIGIN}/#organization` },
-      // See /yasal/teslimat-ve-iade: 14-day withdrawal, return shipping paid by us.
+      // See /yasal/teslimat-ve-iade: 14 days (30 for PVC), return shipping paid by us.
       hasMerchantReturnPolicy: {
         "@type": "MerchantReturnPolicy",
         applicableCountry: "TR",
         returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
-        merchantReturnDays: 14,
+        merchantReturnDays: returnDays(finish),
         ...(isDigital(finish)
           ? {}
           : {
