@@ -13,6 +13,8 @@ export type SequenceSource = {
 };
 
 export type SequenceCaption = {
+  /** Skipped on phones, where the sequence is shorter. */
+  desktopOnly?: boolean;
   start: number;
   end: number;
   kicker?: string;
@@ -61,15 +63,15 @@ export function ScrollSequence({
   mobile,
   captions,
   heightVh = 520,
-  mobileHeightVh = 320,
+  staticOnPhones = false,
   children,
 }: {
   desktop: SequenceSource;
   mobile?: SequenceSource;
   captions: SequenceCaption[];
   heightVh?: number;
-  /** Shorter scroll on phones so the page is not endless. */
-  mobileHeightVh?: number;
+  /** Phones get the first frame as a still hero: no scroll film, no extra downloads. */
+  staticOnPhones?: boolean;
   children?: React.ReactNode;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
@@ -86,6 +88,7 @@ export function ScrollSequence({
 
     const portrait = window.matchMedia("(max-aspect-ratio: 11/10)").matches;
     const source = portrait && mobile ? mobile : desktop;
+    const still = staticOnPhones && window.matchMedia("(max-width: 639px)").matches;
     const frames: (HTMLImageElement | null)[] = new Array(source.count).fill(null);
     // The image currently on the canvas. Repaint whenever the best loaded
     // frame for the scroll position changes (scrolling, or a closer frame
@@ -114,17 +117,21 @@ export function ScrollSequence({
     const paint = (img: HTMLImageElement) => {
       drawn = img;
       // object-fit: cover
-      const scale = Math.max(canvas.width / source.width, canvas.height / source.height);
+      const dpr = canvas.width / Math.max(1, canvas.clientWidth);
+      // The still hero is shorter than the frame: keep the frame at full size
+      // from the top, so the card stays below the buttons.
+      const height = still ? Math.max(window.innerHeight, 844) * dpr : canvas.height;
+      const scale = Math.max(canvas.width / source.width, height / source.height);
       const w = source.width * scale;
       const h = source.height * scale;
-      ctx.drawImage(img, (canvas.width - w) / 2, (canvas.height - h) / 2, w, h);
+      ctx.drawImage(img, (canvas.width - w) / 2, still ? 0 : (canvas.height - h) / 2, w, h);
     };
 
     const tick = () => {
       raf = 0;
       const rect = section.getBoundingClientRect();
       const span = Math.max(1, section.offsetHeight - window.innerHeight);
-      const p = Math.min(1, Math.max(0, -rect.top / span));
+      const p = still ? 0 : Math.min(1, Math.max(0, -rect.top / span));
       setProgress(p);
       const img = nearestLoaded(Math.round(p * (source.count - 1)));
       if (img && img !== drawn) paint(img);
@@ -182,6 +189,7 @@ export function ScrollSequence({
     };
 
     void load(order[0]!).then(() => {
+      if (still) return;
       const startCoarse = () =>
         idle(() => {
           queue.unshift(...coarse);
@@ -191,7 +199,7 @@ export function ScrollSequence({
       else window.addEventListener("load", startCoarse, { once: true });
     });
     const onFirstScroll = () => {
-      queueFine();
+      if (!still) queueFine();
       window.removeEventListener("scroll", onFirstScroll);
     };
     window.addEventListener("scroll", onFirstScroll, { passive: true });
@@ -212,20 +220,27 @@ export function ScrollSequence({
       window.removeEventListener("scroll", onFirstScroll);
       window.removeEventListener("resize", onResize);
     };
-  }, [desktop, mobile]);
+  }, [desktop, mobile, staticOnPhones]);
 
   return (
     <section
       ref={sectionRef}
-      className="relative h-[var(--seq-h-m)] sm:h-[var(--seq-h)]"
+      className={cn(
+        "relative sm:h-[var(--seq-h)]",
+        staticOnPhones ? "h-[max(86svh,660px)]" : "h-[320vh]",
+      )}
       style={
         {
           "--seq-h": `${heightVh}vh`,
-          "--seq-h-m": `${mobileHeightVh}vh`,
         } as React.CSSProperties
       }
     >
-      <div className="sticky top-0 h-svh w-full overflow-hidden bg-[#c9c6c1]">
+      <div
+        className={cn(
+          "sticky top-0 w-full overflow-hidden bg-[#c9c6c1] sm:h-svh",
+          staticOnPhones ? "h-full" : "h-svh",
+        )}
+      >
         <canvas
           ref={canvasRef}
           className="absolute inset-0 size-full"
@@ -234,7 +249,12 @@ export function ScrollSequence({
         />
         {/* Soft scrims keep copy legible over the brightest frames. */}
         <div className="pointer-events-none absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-white/50 to-transparent" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-80 bg-gradient-to-t from-white/85 via-white/40 to-transparent land:h-56 land:from-white/55 land:via-transparent" />
+        <div
+          className={cn(
+            "pointer-events-none absolute inset-x-0 bottom-0 h-80 bg-gradient-to-t from-white/85 via-white/40 to-transparent land:h-56 land:from-white/55 land:via-transparent",
+            staticOnPhones && "max-sm:hidden",
+          )}
+        />
 
         {captions.map((caption) => {
           const opacity = fade(progress, caption.start, caption.end);
@@ -244,6 +264,7 @@ export function ScrollSequence({
               aria-hidden={opacity < 0.5}
               className={cn(
                 "pointer-events-none absolute flex max-w-xl flex-col gap-3 px-6 text-balance",
+                caption.desktopOnly && "max-sm:hidden",
                 caption.place === "top" &&
                   "inset-x-0 top-24 mx-auto items-center text-center sm:top-28",
                 // Hero: above the card on phones, beside it on wide screens
@@ -321,7 +342,7 @@ export function ScrollSequence({
         {children}
 
         <div
-          className="pointer-events-none absolute inset-x-0 bottom-6 flex justify-center text-xs font-medium tracking-widest text-neutral-600 uppercase transition-opacity duration-500"
+          className="pointer-events-none absolute inset-x-0 bottom-6 flex justify-center text-xs font-medium tracking-widest text-neutral-600 uppercase transition-opacity duration-500 max-sm:hidden"
           style={{ opacity: progress < 0.03 ? 1 : 0 }}
           aria-hidden="true"
         >

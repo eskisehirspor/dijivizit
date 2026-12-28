@@ -10,6 +10,7 @@ import {
   UserPlus,
   Users,
 } from "lucide-react";
+import Link from "next/link";
 
 import { PROMISES } from "@/lib/orders/finishes";
 import { cn } from "@/lib/utils";
@@ -89,13 +90,19 @@ export function WhyDijivizit({
         <Heading className="text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">
           Kartvizitten fazlası, sadece Dijivizit&apos;te.
         </Heading>
-        <p className="text-lg leading-relaxed text-pretty text-muted-foreground">
+        <p className="hidden text-lg leading-relaxed text-pretty text-muted-foreground sm:block">
           Kart herkesin elinde var. Kartı verdikten sonra olanlar bizde farklı.
         </p>
       </div>
       <ul className="grid gap-px overflow-hidden rounded-3xl border border-border/60 bg-border/60 sm:grid-cols-2 lg:grid-cols-3">
-        {FEATURES.map(({ icon: Icon, title, body }) => (
-          <li key={title} className="flex gap-4 bg-background p-5 sm:flex-col sm:gap-3 sm:p-8">
+        {FEATURES.map(({ icon: Icon, title, body }, i) => (
+          <li
+            key={title}
+            className={cn(
+              "gap-4 bg-background p-5 sm:flex sm:flex-col sm:gap-3 sm:p-8",
+              i < 3 ? "flex" : "hidden",
+            )}
+          >
             <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-neutral-950 text-white sm:size-10">
               <Icon className="size-5" aria-hidden="true" />
             </span>
@@ -108,6 +115,12 @@ export function WhyDijivizit({
           </li>
         ))}
       </ul>
+      <Link
+        href="/ozellikler"
+        className="-mt-3 w-fit text-sm font-medium underline underline-offset-4 sm:hidden"
+      >
+        Tüm özellikler, gerçek ekranlarla
+      </Link>
       <PromiseStrip className="border-t border-border/60 pt-8" />
     </section>
   );

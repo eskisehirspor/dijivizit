@@ -99,7 +99,7 @@ export function SiteHeader() {
           </Link>
           <Link
             href="/#iletisim"
-            className="rounded-full px-2.5 py-2 text-sm font-medium whitespace-nowrap text-neutral-800 transition-colors hover:bg-white/50 sm:px-4"
+            className="rounded-full px-2.5 py-2 text-sm font-medium whitespace-nowrap text-neutral-800 transition-colors hover:bg-white/50 max-[379px]:hidden sm:px-4"
           >
             İletişim
           </Link>
