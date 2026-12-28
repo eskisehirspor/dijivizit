@@ -849,6 +849,7 @@ const BASE_SEGMENTS: Landing[] = [
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
       "qr-kod-kartvizit",
       "tanisma-sonrasi-takip-mesaji",
+      "networking-nasil-yapilir",
     ],
     siblings: [
       "dijital-kartvizit/sigorta-acentesi",

@@ -76,6 +76,7 @@ export const TOOLS: Tool[] = [
       "qr-kod-kartvizit",
       "qr-kod-nasil-okutulur",
       "statik-dinamik-qr-kod-farki",
+      "qr-kod-boyutu",
       "kartvizit-nasil-yapilir",
       "nfc-kartvizit-mi-kagit-kartvizit-mi",
     ],

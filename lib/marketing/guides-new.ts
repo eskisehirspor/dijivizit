@@ -3857,4 +3857,231 @@ export const NEW_GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "qr-kod-boyutu",
+    label: "QR kod boyutu",
+    title: "QR Kod Boyutu Ne Olmalı? Kartvizit, Broşür ve Afiş",
+    description:
+      "QR kod boyutu ne olmalı? Kartvizit, broşür ve afiş için okutma mesafesine göre ölçü, sessiz alan, renk ve baskı dosyası; basmadan önce kontrol listesi.",
+    image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
+    imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
+    published: "2026-12-28",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Kartvizitte QR kodun kenarı en az 2 cm olmalı; 2,5 cm daha rahat okunur. Daha uzaktan okutulacak yerlerde yaygın pratik kural, kod kenarının okutma mesafesinin yaklaşık onda biri olmasıdır: 1 metreden okutulacak bir kod için yaklaşık 10 cm, 3 metre için 30 cm. Kodun çevresinde boş bir kenar bırakın, açık zemin üzerine koyu renk kullanın ve basmadan önce birkaç telefonla deneyin.",
+        ],
+      },
+      {
+        heading: "Okutma mesafesine göre ölçü",
+        paragraphs: [
+          "Telefon kamerası kodu ne kadar uzaktan görüyorsa kare desenlerin o kadar büyük olması gerekir. Aşağıdaki ölçüler başlangıç noktasıdır; içi çok dolu bir kod ya da loş bir ortam için bir ölçü büyütün:",
+        ],
+        list: [
+          "Kartvizit ve yaka kartı (elde, 20–30 cm): kenar 2–2,5 cm.",
+          "Broşür, menü, ürün etiketi (30–50 cm): kenar 3–5 cm.",
+          "Masa kartı ve tezgâh standı (50 cm–1 m): kenar 5–10 cm.",
+          "Vitrin ve fuar standı panosu (1–2 m): kenar 10–20 cm.",
+          "Afiş ve roll-up (2–3 m): kenar 20–30 cm.",
+        ],
+        link: { href: "/rehber/fuarda-kartvizit", label: "Fuar standı için kartvizit ve QR kod" },
+      },
+      {
+        heading: "Kodun içeriği boyutu nasıl etkiler?",
+        paragraphs: [
+          "QR kod küçük karelerden (modül) oluşur. Koda ne kadar çok bilgi yazılırsa modül sayısı o kadar artar; aynı 2 cm'lik alana daha çok ve daha küçük kare sığdırılır, kod da zor okunur hâle gelir. En küçük QR kod 21 × 21 modüldür, uzun bir içerik ise bunun birkaç katına çıkabilir.",
+          "Bu yüzden kısa bir link taşıyan kod, içine ad, unvan, iki telefon, adres ve web sitesi yazılmış bir kişi kartı (vCard) kodundan daha küçük basılabilir. Kartvizitinizde yer darsa kodu bir profil linkine yönlendirmek, bütün bilgileri kodun içine yazmaktan daha temiz bir sonuç verir.",
+        ],
+        link: {
+          href: "/rehber/statik-dinamik-qr-kod-farki",
+          label: "Statik ve dinamik QR kod farkı",
+        },
+      },
+      {
+        heading: "Sessiz alan: kodun çevresindeki boşluk",
+        paragraphs: [
+          "Telefon, kodun nerede başlayıp bittiğini çevresindeki boş kenardan anlar. QR kod standardı (ISO/IEC 18004) kodun dört bir yanında en az 4 modül genişliğinde boşluk öngörür. Kodu kartın kenarına, bir fotoğrafın ya da desenli bir zeminin üstüne dayamak, ölçüsü doğru olsa bile okunmasını zorlaştırır.",
+          "Pratikte kodun çevresinde, kodun kendi kenarının yaklaşık onda biri kadar beyaz alan bırakmak işinizi görür. Kod kutusunun etrafına çerçeve ya da yazı yaklaştırmayın.",
+        ],
+      },
+      {
+        heading: "Renk, logo ve zemin",
+        paragraphs: [
+          "En güvenli seçim beyaz zemin üzerine siyah ya da çok koyu renkli koddur. Renkli kod kullanabilirsiniz, ama kod koyu, zemin açık olmalı ve aradaki fark belirgin kalmalıdır. Ters renkli (koyu zeminde açık) kodları bazı telefonlar okuyamaz.",
+          "Ortaya logo koymak mümkündür, çünkü QR kodlarda bir hata düzeltme payı vardır: en yüksek seviyede (H) kodun yaklaşık yüzde 30'u kapansa bile okunabilir. Logolu kodu biraz daha büyük basın ve logonun kodun dört köşesindeki büyük kare işaretlere taşmamasına dikkat edin.",
+        ],
+        list: [
+          "Parlak selefonlu yüzeyde ışık yansıması kodu okunmaz yapabilir; mat yüzey daha güvenlidir.",
+          "Metal ve ahşap gibi yüzeylere kazınan kodlarda kontrast düşer; kodu büyütün ve mutlaka deneme baskısı yapın.",
+          "Kodu kıvrılan bir yüzeye (şişe, kupa) koyacaksanız düz bir alana ve küçük tutun ki kamera tek seferde görebilsin.",
+        ],
+        link: { href: "/rehber/kartvizit-kagidi", label: "Kartvizit kâğıdı ve selefon seçimi" },
+      },
+      {
+        heading: "Baskıya hangi dosyayı vermeli?",
+        paragraphs: [
+          "Kartvizit gibi küçük işlerde yüksek çözünürlüklü bir PNG yeterlidir. Afiş, roll-up ya da vitrin gibi büyük baskılarda SVG gibi vektörel bir dosya tercih edin; vektör dosya her ölçüde keskin kalır, büyütülen küçük bir PNG ise kenarlarda bulanıklaşabilir. Kodu tasarım programına yerleştirirken genişlik ve yüksekliği birlikte ölçekleyin; yalnızca birini değiştirmek kodu bozar.",
+          "Dijivizit'teki ücretsiz QR kartvizit aracı kodu 1024 piksellik PNG olarak indirir; kartvizit, broşür ve sunum için yeterlidir. Dijital kartvizit panelindeki profil QR kodunu ise hem PNG hem SVG olarak indirebilir, rengini, nokta stilini ve ortadaki logoyu değiştirebilirsiniz. Seçtiğiniz renk çok açık kalırsa panel bazı telefonların okuyamayabileceği konusunda uyarır.",
+        ],
+        link: { href: "/qr-kartvizit-olustur", label: "Ücretsiz QR kartvizit oluştur" },
+      },
+      {
+        heading: "Basmadan önce kontrol listesi",
+        paragraphs: [
+          "Hatalı basılmış kodun geri dönüşü yoktur. Birkaç dakikalık kontrol yeterlidir:",
+        ],
+        list: [
+          "Kodu gerçek ölçüsünde kâğıda bastırın; ekranda değil, kâğıtta okutun.",
+          "En az bir iPhone ve bir Android telefonla, gerçek okutma mesafesinden deneyin.",
+          "Kodun açtığı link ya da kişi kartı doğru mu, yazım hatası var mı kontrol edin.",
+          "Çevresinde boşluk kaldığından ve kartın kesim payına girmediğinden emin olun.",
+          'Kodun yanına ne açtığını yazın: "Rehbere kaydet", "Menü için okutun" gibi.',
+        ],
+        link: { href: "/rehber/qr-kod-nasil-okutulur", label: "QR kod nasıl okutulur?" },
+      },
+      {
+        heading: "Kartvizitte yer yoksa: NFC",
+        paragraphs: [
+          "Kartvizitinizin bir yüzünde QR koda yer ayırmak istemiyorsanız NFC kartvizit başka bir yol sunar: kart telefona dokundurulduğunda dijital profiliniz açılır, karşınızdaki kişi sizi tek dokunuşla rehberine kaydeder. NFC'si kapalı ya da olmayan telefonlar için profilinizin QR kodunu kendi telefon ekranınızdan okutabilirsiniz; o durumda ölçü sorunu da kalmaz.",
+        ],
+        link: { href: "/nfc-kartvizit", label: "NFC kartvizit modelleri" },
+      },
+    ],
+    faq: [
+      {
+        q: "Kartvizitte QR kod kaç cm olmalı?",
+        a: "Kenarı en az 2 cm olmalı; 2,5 cm daha rahat okunur. Kodun içinde çok bilgi varsa ya da logo eklediyseniz biraz daha büyütün.",
+      },
+      {
+        q: "QR kod en küçük kaç cm basılabilir?",
+        a: "Kısa bir link taşıyan kod, iyi bir baskıyla 2 cm'nin altında da okunabilir; ancak telefon kamerasına ve baskı kalitesine göre sorun çıkma ihtimali artar. Kartvizit ve broşür için 2 cm'yi alt sınır kabul etmek güvenlidir.",
+      },
+      {
+        q: "Afişte QR kod ne kadar büyük olmalı?",
+        a: "Yaygın pratik kurala göre kod kenarı okutma mesafesinin yaklaşık onda biri olmalıdır. 2 metreden okutulacak bir afişte bu yaklaşık 20 cm eder.",
+      },
+      {
+        q: "QR kod renkli olabilir mi?",
+        a: "Olabilir. Kod koyu, zemin açık olmalı ve aradaki kontrast belirgin kalmalıdır. Açık renkli ya da ters renkli kodları bazı telefonlar okuyamaz; basmadan önce deneyin.",
+      },
+    ],
+  },
+  {
+    slug: "networking-nasil-yapilir",
+    label: "Networking nasıl yapılır?",
+    title: "Networking Nedir, Nasıl Yapılır? İş Çevresi Kurma Rehberi",
+    description:
+      "Networking nedir, nasıl yapılır? Etkinlik öncesi hazırlık, sohbet açma, kartvizit paylaşma ve takip adımlarıyla iş çevresi kurmanın uygulanabilir rehberi.",
+    image: "/rehber/nfc-kartvizit-nedir.jpg",
+    imageAlt: "İş toplantısında siyah metal NFC kartvizit karşı tarafa uzatılıyor",
+    published: "2026-12-28",
+    sections: [
+      {
+        heading: "Kısa cevap",
+        paragraphs: [
+          "Networking, işinize ya da kariyerinize katkı sağlayabilecek insanlarla tanışmak ve bu ilişkileri zaman içinde sürdürmektir. Amaç tek seferde satış yapmak ya da iş bulmak değil, sizi hatırlayan ve gerektiğinde aklına ilk siz gelen bir çevre oluşturmaktır. İyi networking üç adımdan oluşur: hazırlıklı gitmek, karşınızdakini dinleyerek tanışmak ve tanışmadan sonra takip etmek. Çoğu kişi ilk ikisini yapar, üçüncüsünü atlar.",
+        ],
+      },
+      {
+        heading: "Nerede networking yapılır?",
+        paragraphs: [
+          "Networking yalnızca resmi etkinliklerde olmaz; iş konuşmasının açılabildiği her ortam fırsattır. Kendi sektörünüzdeki ve müşterilerinizin bulunduğu ortamları seçin:",
+        ],
+        list: [
+          "Fuarlar ve sektör kongreleri",
+          "Ticaret ve sanayi odalarının, meslek odalarının ve derneklerin toplantıları",
+          "Girişimcilik buluşmaları, seminerler ve eğitimler",
+          "Mezun ağları ve üniversite etkinlikleri",
+          "LinkedIn gibi profesyonel ağlar ve sektör toplulukları",
+          "Gündelik ortamlar: müşteri ziyaretleri, ortak çalışma alanları, düğünler",
+        ],
+        link: { href: "/rehber/fuarda-kartvizit", label: "Fuarda networking rehberi" },
+      },
+      {
+        heading: "Etkinlikten önce hazırlık",
+        paragraphs: [
+          "Hazırlık, etkinlikte rastgele dolaşmak yerine doğru kişilerle konuşmanızı sağlar. Yarım saatlik bir hazırlık bile yeterlidir:",
+        ],
+        list: [
+          "Hedef belirleyin: kaç kişiyle ve kimlerle tanışmak istediğinizi önceden düşünün; üç kaliteli sohbet, otuz kartvizitten değerlidir.",
+          "Katılımcı ya da konuşmacı listesi yayınlandıysa göz atın ve özellikle tanışmak istediklerinizi not edin.",
+          "Kendinizi 30 saniyede anlatan kısa bir tanıtım hazırlayın.",
+          "Kartvizitinizi kontrol edin: bilgiler güncel mi, yeterince yanınızda var mı, dijital kartvizitiniz telefonunuzda açık mı?",
+          "Telefonunuzun şarjını ve internetini kontrol edin; QR ve NFC paylaşımı için ikisi de gerekir.",
+        ],
+        link: { href: "/rehber/asansor-konusmasi", label: "Asansör konuşması nasıl hazırlanır?" },
+      },
+      {
+        heading: "Sohbeti açmak ve sürdürmek",
+        paragraphs: [
+          'Etkinlikte en zor an ilk cümledir. Ortama dair basit bir soru çoğu zaman yeter: "Sunumu nasıl buldunuz?", "Buraya hangi firmadan geldiniz?" Yalnız duran ya da yeni gelmiş birine yaklaşmak, kalabalık bir grubun arasına girmekten daha kolaydır.',
+          'Sohbette konuşmaktan çok dinleyin. Karşınızdakinin ne yaptığını, şu an neyle uğraştığını ve neye ihtiyacı olduğunu sorun. Kendinizi anlatma sırası geldiğinde kısa tutun ve sohbeti onun anlattıklarına bağlayın. Bir kişiyle 5–10 dakika konuştuktan sonra "Sizi daha fazla tutmayayım, tanıştığımıza çok sevindim" diyerek nazikçe ayrılabilirsiniz.',
+        ],
+      },
+      {
+        heading: "Kartvizit paylaşmak",
+        paragraphs: [
+          'Kartvizit, sohbetin sonunda iletişimin kopmaması için verilir; tanışır tanışmaz herkese kart dağıtmak etkili değildir. Kartı verirken neden iletişimde kalmak istediğinizi bir cümleyle söyleyin: "Bahsettiğim örnekleri göndereyim, kartım burada."',
+          "Kâğıt kartvizit çoğu zaman bir çekmecede kaybolur. NFC kartvizit karşınızdakinin telefonuna dokundurulduğunda dijital profiliniz açılır, tek dokunuşla sizi rehberine kaydeder; telefonunda NFC yoksa ya da kapalıysa profilinizin QR kodunu kendi ekranınızdan okutur. Karşınızdakinin kartını aldığınızda da kartın arkasına ya da telefonunuza nerede tanıştığınızı ve ne konuştuğunuzu hemen not edin.",
+        ],
+        link: {
+          href: "/rehber/kartvizit-nasil-verilir",
+          label: "Kartvizit nasıl verilir? Görgü kuralları",
+        },
+      },
+      {
+        heading: "Tanışmadan sonra: takip",
+        paragraphs: [
+          "Networking'in asıl sonucu etkinlikten sonra alınır. Tanıştığınız kişiye aynı gün ya da ertesi iş günü kısa bir mesaj gönderin: nerede tanıştığınızı hatırlatın, konuştuğunuz konuyu anın ve tek bir sonraki adım önerin. LinkedIn'de bağlantı isteği gönderiyorsanız da kısa, kişisel bir not ekleyin.",
+          "İlişki tek mesajla bitmez. Karşınızdakinin işine yarayabilecek bir yazıyı, etkinliği ya da kişiyi paylaşmak, aylar sonra bile sizi hatırlatır. Karşılık beklemeden yardımcı olmak, iyi bir iş çevresinin en sağlam temelidir.",
+        ],
+        link: {
+          href: "/rehber/tanisma-sonrasi-takip-mesaji",
+          label: "Tanışma sonrası takip mesajı örnekleri",
+        },
+      },
+      {
+        heading: "Sık yapılan hatalar",
+        paragraphs: [],
+        list: [
+          "Her sohbeti satış konuşmasına çevirmek.",
+          "Etkinlik boyunca yalnızca tanıdıklarla vakit geçirmek.",
+          "Telefona gömülüp karşınızdakini dinlememek.",
+          "Kartvizit toplayıp hiçbirine dönmemek.",
+          "Yalnızca bir şeye ihtiyaç duyduğunuzda insanları aramak.",
+          "Tanıştığınız kişiyi izin almadan toplu bir e-posta listesine eklemek.",
+        ],
+      },
+      {
+        heading: "Tanıştığınız kişileri düzenli tutmak",
+        paragraphs: [
+          'Birkaç etkinlikten sonra kimin kim olduğunu hatırlamak zorlaşır. Dijivizit\'te sizin kartınızı okutan kişi profilinizdeki "Bilgilerimi bırak" ile adını ve numarasını iletebilir; ona da sizin kartvizitiniz e-postayla gider. Bu kişiler Kişiler listenize düşer; her birine not ekleyip "1 hafta sonra ara" gibi bir takip hatırlatması kurabilirsiniz. Ücretsiz planda 25 kişiye kadar liste tutulur; sınırsız kişi, aldığınız kâğıt kartvizitin fotoğrafından bilgilerin okunması ve fuar kampanyaları Pro plandadır.',
+          "Henüz bir dijital kartvizitiniz yoksa ücretsiz dijital kartvizit oluşturucuyla birkaç dakikada profilinizi hazırlayabilirsiniz. Sahada çok insanla tanışan satış ekipleri için hazırladığımız sayfaya da göz atabilirsiniz.",
+        ],
+        link: {
+          href: "/dijital-kartvizit/satis-temsilcisi",
+          label: "Satış temsilcileri için dijital kartvizit",
+        },
+      },
+    ],
+    faq: [
+      {
+        q: "Networking ne demek?",
+        a: "Networking, İngilizcede ağ kurmak anlamına gelir; iş ya da kariyer için insanlarla tanışmak ve bu ilişkileri zaman içinde sürdürmektir. Türkçede iş çevresi oluşturmak ya da ilişki ağı kurmak olarak da söylenir.",
+      },
+      {
+        q: "Networking etkinliğinde kaç kişiyle tanışmalıyım?",
+        a: "Belirli bir sayı yoktur. Birkaç kişiyle gerçekten konuşup takip etmek, çok sayıda kartvizit toplayıp hiçbirine dönmemekten daha verimlidir.",
+      },
+      {
+        q: "İçe dönük biri nasıl networking yapar?",
+        a: "Küçük etkinlikleri seçin, önceden birkaç soru hazırlayın ve yalnız duran kişilerle konuşmaya başlayın. Bire bir sohbetler ve etkinlik sonrası yazılı takip, içe dönük kişiler için genellikle daha rahattır.",
+      },
+      {
+        q: "Networking için kartvizit hâlâ gerekli mi?",
+        a: "İletişim bilgisini hızlıca paylaşmanın bir yolu gerekir; bu kâğıt kartvizit, NFC kartvizit ya da QR kodlu dijital profil olabilir. Önemli olan, karşınızdakinin sizi kolayca kaydedebilmesi ve sonra bulabilmesidir.",
+      },
+    ],
+  },
 ];
