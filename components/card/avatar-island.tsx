@@ -33,6 +33,7 @@ export function AvatarIsland({
   const photo = useRef<HTMLDivElement>(null);
   const pill = useRef<HTMLDivElement>(null);
   const shade = useRef<HTMLSpanElement>(null);
+  const drop = useRef<HTMLDivElement>(null);
   const labelText = useRef<HTMLSpanElement>(null);
   const travelRef = useRef(200);
   const [on, setOn] = useState(false);
@@ -82,7 +83,7 @@ export function AvatarIsland({
     const draw = () => {
       frame = 0;
       const p = Math.min(1, Math.max(0, window.scrollY / travelRef.current)).toFixed(4);
-      for (const el of [photo.current, shade.current, pill.current])
+      for (const el of [photo.current, shade.current, pill.current, drop.current])
         el?.style.setProperty("--isl-p", p);
     };
     const onScroll = () => {
@@ -124,13 +125,21 @@ export function AvatarIsland({
       {on
         ? createPortal(
             <div aria-hidden="true" style={vars}>
+              <svg width="0" height="0" className="absolute">
+                <filter id="dv-goo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur in="SourceGraphic" stdDeviation="6" />
+                  <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9" />
+                </filter>
+              </svg>
               <div className="dv-isl-band" data-on={wide || undefined} />
-              <div
-                ref={pill}
-                className="dv-isl-pill"
-                data-wide={wide || undefined}
-                style={{ top: ISLAND_Y - PILL / 2, height: PILL }}
-              >
+              {/* Small liquid layer: the pill and a black drop that follows the
+                  photo for the last part of its trip, merged by the goo filter.
+                  Kept small so the filter stays cheap. */}
+              <div className="dv-isl-goo">
+                <div ref={pill} className="dv-isl-pill" />
+                <div ref={drop} className="dv-isl-drop" />
+              </div>
+              <div className="dv-isl-name" data-wide={wide || undefined}>
                 <span ref={labelText} className="dv-isl-label">
                   {name}
                 </span>
