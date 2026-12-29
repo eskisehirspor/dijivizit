@@ -14,7 +14,7 @@ const WOOD_PRICE = FINISHES.find((f) => f.material === "wood")!.price;
 const METAL_PRICE = FINISHES.find((f) => f.material === "metal")!.price;
 const PRO_MONTHLY = formatTry(PRICING.profileMonthlyFee);
 const PRO_YEARLY = formatTry(PRICING.digitalYearlyFee);
-/** "PVC 1.600 TL, ahşap ..., metal ..." for running text. */
+/** "PVC 1.399 TL, ahşap ..., metal ..." for running text. */
 const CARD_PRICES = `ahşapta ${formatTry(WOOD_PRICE)}, mat siyah PVC'de ${formatTry(PVC_PRICE)}, siyah, gümüş ve gold metalde ${formatTry(METAL_PRICE)}`;
 
 export type LandingSection = {
@@ -583,7 +583,7 @@ export const LANDINGS: Landing[] = [
       {
         heading: "Fiyat ve teslimat",
         paragraphs: [
-          `Koyu ve açık ahşap kartvizitin tanesi ${formatTry(WOOD_PRICE)}'dir; Dijivizit'in en uygun fiyatlı NFC kartıdır. KDV ve kargo dahildir, kart 3–5 iş gününde teslim edilir. 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.`,
+          `Koyu ve açık ahşap kartvizitin tanesi ${formatTry(WOOD_PRICE)}'dir. KDV ve kargo dahildir, kart 3–5 iş gününde teslim edilir. 1 yıl Pro dahildir; sonra profil ücretsiz planda çalışmaya devam eder.`,
         ],
       },
     ],

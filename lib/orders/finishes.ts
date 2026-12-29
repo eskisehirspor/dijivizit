@@ -7,7 +7,7 @@ export const FINISHES = [
     slug: "siyah-metal",
     name: "Siyah Metal NFC Kartvizit",
     material: "metal",
-    price: 2799,
+    price: 2999,
   },
   {
     id: "silver",
@@ -16,7 +16,7 @@ export const FINISHES = [
     slug: "gumus-metal",
     name: "Gümüş Metal NFC Kartvizit",
     material: "metal",
-    price: 2799,
+    price: 2999,
   },
   {
     id: "gold",
@@ -25,7 +25,7 @@ export const FINISHES = [
     slug: "gold-metal",
     name: "Gold Metal NFC Kartvizit",
     material: "metal",
-    price: 2799,
+    price: 2999,
   },
   {
     id: "wood",
@@ -34,7 +34,7 @@ export const FINISHES = [
     slug: "koyu-ahsap",
     name: "Koyu Ahşap NFC Kartvizit",
     material: "wood",
-    price: 1399,
+    price: 1599,
   },
   {
     id: "wood-light",
@@ -43,7 +43,7 @@ export const FINISHES = [
     slug: "acik-ahsap",
     name: "Açık Ahşap NFC Kartvizit",
     material: "wood",
-    price: 1399,
+    price: 1599,
   },
   {
     id: "pvc-black",
@@ -52,7 +52,7 @@ export const FINISHES = [
     slug: "siyah-mat-pvc",
     name: "Siyah Mat PVC NFC Kartvizit",
     material: "pvc",
-    price: 1600,
+    price: 1399,
   },
   {
     id: "digital",
@@ -82,7 +82,7 @@ export function isDigital(finish: Finish): boolean {
 /** Physical cards only, for pickers and renders that show a card. */
 export const CARD_FINISHES = FINISHES.filter((f) => f.material !== "digital");
 
-/** "2.799 TL" for cards; the card-less profile is free ("Ücretsiz"), and an
+/** "2.999 TL" for cards; the card-less profile is free ("Ücretsiz"), and an
  * explicit amount for it is the monthly Pro price ("59,90 TL/ay"). */
 export function formatPrice(finish: Finish, amount?: number): string {
   if (isDigital(finish)) return amount === undefined ? "Ücretsiz" : `${formatTry(amount)}/ay`;
@@ -108,14 +108,14 @@ export function analyticsItem(finish: Finish) {
 /**
  * Year-end sale banner and struck-through prices. The previous prices are the
  * ones actually charged before the 30 Nov 2026 price cut, so the discount is
- * real; PVC is not on sale. Ends 31 Dec 2026: the `prices-2027` branch turns it off
- * and sets the new prices (see .github/workflows/price-change-2027.yml).
+ * real; PVC is not on sale. Ended 31 Dec 2026. A new sale needs previous
+ * prices that were really charged, so update PREVIOUS_PRICE before turning it on.
  */
-export const SALE = {
-  active: true,
+export const SALE: { active: boolean; label: string; lastDay: string } = {
+  active: false,
   label: "Büyük Yıl Sonu İndirimi",
   lastDay: "31 Aralık",
-} as const;
+};
 
 const PREVIOUS_PRICE: Partial<Record<Finish["material"], number>> = { metal: 4000, wood: 2500 };
 
@@ -176,7 +176,7 @@ export function unitPrice(finish: Finish, quantity: number): number {
   return Math.round(finish.price * (1 - discount) * 100) / 100;
 }
 
-/** "2.799 TL", "59,90 TL". */
+/** "2.999 TL", "59,90 TL". */
 export function formatTry(amount: number): string {
   const decimals = Number.isInteger(amount) ? 0 : 2;
   return `${amount.toLocaleString("tr-TR", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })} TL`;

@@ -17,17 +17,17 @@ const wood = FINISHES.find((f) => f.id === "wood")!;
 
 describe("finish pricing", () => {
   it("charges the list price below the bulk threshold", () => {
-    expect(unitPrice(black, 1)).toBe(2799);
-    expect(unitPrice(wood, 9)).toBe(1399);
+    expect(unitPrice(black, 1)).toBe(2999);
+    expect(unitPrice(wood, 9)).toBe(1599);
   });
 
   it("applies the bulk discount from 10 cards", () => {
-    expect(unitPrice(black, 10)).toBe(2239.2);
-    expect(unitPrice(wood, 25)).toBe(1119.2);
+    expect(unitPrice(black, 10)).toBe(2399.2);
+    expect(unitPrice(wood, 25)).toBe(1279.2);
   });
 
   it("formats Turkish lira", () => {
-    expect(formatTry(2799)).toBe("2.799 TL");
+    expect(formatTry(2999)).toBe("2.999 TL");
     expect(formatTry(59.9)).toBe("59,90 TL");
   });
 
@@ -38,7 +38,7 @@ describe("finish pricing", () => {
 
   it("puts the list price in the product structured data", () => {
     const ld = productJsonLd(black);
-    expect(ld.offers.price).toBe("2799.00");
+    expect(ld.offers.price).toBe("2999.00");
     expect(ld.offers.priceCurrency).toBe("TRY");
   });
 });
@@ -49,7 +49,7 @@ describe("digital product", () => {
   it("is free, Pro is monthly, and it stays out of the card picker", () => {
     expect(formatPrice(digital)).toBe("Ücretsiz");
     expect(formatPrice(digital, digital.price)).toBe("59,90 TL/ay");
-    expect(formatPrice(black)).toBe("2.799 TL");
+    expect(formatPrice(black)).toBe("2.999 TL");
     expect(isDigital(digital)).toBe(true);
     expect(CARD_FINISHES.some((f) => (f.id as string) === "digital")).toBe(false);
   });
@@ -68,8 +68,8 @@ describe("digital product", () => {
 describe("order totals", () => {
   it("charges cards per piece and the digital card a year up front", () => {
     const digital = FINISHES.find((f) => f.id === "digital")!;
-    expect(orderTotal(black, 2)).toBe(5598);
-    expect(orderTotal(black, 10)).toBe(22392);
+    expect(orderTotal(black, 2)).toBe(5998);
+    expect(orderTotal(black, 10)).toBe(23992);
     expect(orderTotal(digital, 1)).toBe(718.8);
     expect(orderTotal(digital, 10)).toBe(5750.4);
   });

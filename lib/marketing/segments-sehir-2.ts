@@ -264,7 +264,7 @@ export const MORE_SEHIR: Landing[] = [
         heading: "Kayseri'ye sipariş ve teslimat",
         paragraphs: [
           "Dijivizit'in Kayseri'de şubesi yoktur; siparişler online verilir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
-          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.399 TL'dir. 10 ve üzeri adette firma logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
+          "Ahşap kartlar mobilya ve dekorasyon firmalarının ürünleriyle uyumlu bir seçenektir; koyu ve açık ahşap 1.599 TL'dir. 10 ve üzeri adette firma logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Kartsız dijital kartvizit ücretsiz hesap açınca hemen hazır olur.",
         ],
       },
     ],
@@ -275,7 +275,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Mobilya firmamıza hangi kart uygun?",
-        a: "Koyu ve açık ahşap kartlar 1.399 TL'dir ve ahşap ürünlerle uyumludur. Daha ağır bir his isteyenler siyah, gümüş ya da gold metal kartı (2.799 TL) seçer; mat siyah PVC 1.600 TL'dir.",
+        a: "Koyu ve açık ahşap kartlar 1.599 TL'dir ve ahşap ürünlerle uyumludur. Daha ağır bir his isteyenler siyah, gümüş ya da gold metal kartı (2.999 TL) seçer; mat siyah PVC 1.399 TL'dir.",
       },
       {
         q: "Temsilcimiz değişince kart ne olur?",
@@ -496,7 +496,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -713,7 +713,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Otelimizin logosuyla ahşap kart yaptırabilir miyiz?",
-        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 1.399 TL'dir.",
+        a: "Evet, 10 ve üzeri adetteki kurumsal siparişlerde logonuz ahşaba UV baskıyla basılır ve %20 indirim uygulanır. Koyu ve açık ahşap kartlar 1.599 TL'dir.",
       },
       {
         q: "Sezon bitince kartlar ne olur?",
@@ -781,7 +781,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -854,7 +854,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Fiyat listemiz değişince kartları yeniden bastırmamız gerekir mi?",
@@ -922,7 +922,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -995,7 +995,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -1067,7 +1067,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
@@ -1138,7 +1138,7 @@ export const MORE_SEHIR: Landing[] = [
       },
       {
         q: "Hangi kart seçenekleri var?",
-        a: "Mat siyah PVC 1.600 TL, koyu ve açık ahşap 1.399 TL, siyah, gümüş ve gold metal 2.799 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
+        a: "Mat siyah PVC 1.399 TL, koyu ve açık ahşap 1.599 TL, siyah, gümüş ve gold metal 2.999 TL'dir. Kartsız dijital kartvizitin ücretsiz planı vardır; Pro yıllık 718,80 TL'dir.",
       },
       {
         q: "Kartın üzerinde adım yazar mı?",
