@@ -23,7 +23,7 @@ import { APP_ORIGIN, MARKETING_ORIGIN } from "@/lib/hosts";
 import { CONTENT_UPDATED, formatContentUpdated } from "@/lib/marketing/content-updated";
 import { routes } from "@/lib/routes";
 
-const TITLE = "Dijivizit | NFC Kartvizit ve Dijital Kartvizit";
+const TITLE = "Dijital Kartvizit ve NFC Kartvizit | Dijivizit";
 const DESCRIPTION =
   "Dijital kartvizit ve NFC kartvizit: telefona dokundur, profilin açılsın; tanıştığın kişileri satış hattında takip et. Ücretsiz başla. Metal, ahşap ve PVC kart, 3–5 iş gününde teslim.";
 

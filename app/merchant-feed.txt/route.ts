@@ -43,7 +43,8 @@ export function GET() {
   const rows = CARD_FINISHES.map((f) => {
     const row: Record<(typeof COLS)[number], string> = {
       id: feedItemId(f),
-      title: f.name,
+      // Shoppers search "nfc kartvizit", "dijital kartvizit" and "akıllı kartvizit" alike.
+      title: `${f.name}, Akıllı Dijital Kartvizit, Dijivizit`,
       description: productDescription(f),
       link: productUrl(f),
       image_link: feedImage(f),
