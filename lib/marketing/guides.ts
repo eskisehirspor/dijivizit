@@ -40,6 +40,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-nedir.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-10-25",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısaca NFC kartvizit",
@@ -55,7 +56,7 @@ const BASE_GUIDES: Guide[] = [
           "NFC (Near Field Communication), birkaç santimetre mesafede çalışan temassız bir iletişim teknolojisidir. Banka kartıyla temassız ödeme yaparken kullandığınız teknolojinin aynısıdır.",
         ],
         list: [
-          "Kartı telefonun üst arka kısmına yaklaştırırsınız.",
+          "Kartı iPhone'da ön kameranın olduğu üst kısma, Android'de arkadaki kameranın yakınına tutup 2 saniye beklersiniz.",
           "Telefon karttaki bağlantıyı okur ve ekranda bir bildirim gösterir.",
           "Bildirime dokununca profiliniz tarayıcıda açılır.",
           'Karşı taraf "Rehbere Kaydet" ile bilgilerinizi tek dokunuşla telefonuna kaydeder.',
@@ -90,7 +91,7 @@ const BASE_GUIDES: Guide[] = [
     faq: [
       {
         q: "NFC kartvizit iPhone'da çalışır mı?",
-        a: "Evet. Güncel iPhone modelleri NFC etiketlerini arka planda okur; kartı telefonun üst arka kısmına yaklaştırmak yeterlidir. Eski modellerde profilinizin QR kodunu kendi telefonunuzdan okutabilirsiniz.",
+        a: "Evet. Güncel iPhone modelleri NFC etiketlerini arka planda okur; kartı ön kameranın olduğu üst kısma tutup 2 saniye beklemek yeterlidir. Eski modellerde profilinizin QR kodunu kendi telefonunuzdan okutabilirsiniz.",
       },
       {
         q: "Kartın pili var mı, şarj etmem gerekir mi?",
@@ -111,7 +112,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/metal-kartvizit.jpg",
     imageAlt: "Mat siyah metal Dijivizit NFC kartvizit",
     published: "2026-10-25",
-    updated: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Metal kartvizit neden farklı?",
@@ -138,8 +139,18 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Metal kart NFC'yi engellemez mi?",
         paragraphs: [
-          "Metal yüzeyler sıradan NFC etiketlerinin sinyalini zayıflatabilir. Dijivizit metal kartlarında metal yüzey için tasarlanmış NFC yapısı kullanılır; kart telefonun üst arka kısmına yaklaştırıldığında okunur. Her ihtimale karşı profilinizin QR kodu da sizdedir; ekranınızdan okutulunca aynı profil açılır.",
+          "Metal yüzeyler sıradan NFC etiketlerinin sinyalini zayıflatabilir. Dijivizit metal kartlarında metal yüzey için tasarlanmış NFC yapısı kullanılır; kart iPhone'da ön kameranın olduğu üst kısma, Android'de arkadaki kameranın yakınına tutulduğunda okunur. Her ihtimale karşı profilinizin QR kodu da sizdedir; ekranınızdan okutulunca aynı profil açılır.",
         ],
+      },
+    ],
+    faq: [
+      {
+        q: "Metal kartvizit mi, ahşap mı, PVC mi almalıyım?",
+        a: "Ağırlığıyla akılda kalmasını istiyorsanız metal, sıcak ve doğal bir görünüm için ahşap, sade ve hafif bir kart için mat siyah PVC uygundur. Üçü de aynı profili açar.",
+      },
+      {
+        q: "Metal NFC kartvizit iPhone'da çalışır mı?",
+        a: "Evet. iPhone XS, XR ve sonrası kendiliğinden okur; kartı ön kameranın olduğu üst kısma tutup 2 saniye bekleyin.",
       },
     ],
   },
@@ -253,35 +264,70 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-hangi-telefonlarda-calisir.jpg",
     imageAlt: "Gold NFC kartvizit telefona yaklaştırılıyor",
     published: "2026-10-25",
+    updated: "2026-12-29",
     sections: [
       {
-        heading: "iPhone",
+        heading: "Kısa cevap",
         paragraphs: [
-          "Güncel iPhone modelleri NFC etiketlerini arka planda okur; herhangi bir ayar açmanız ya da uygulama indirmeniz gerekmez. Ekran açıkken kartı telefonun üst arka kısmına, kameraların yakınına yaklaştırın. Ekranın üstünde beliren bildirime dokunduğunuzda profil açılır.",
+          "NFC kartvizit, iPhone XS, XR ve sonraki iPhone'larda ayar açmadan, NFC özelliği olan Android telefonlarda ise NFC açıkken okunur. Karşı tarafın uygulama indirmesi gerekmez. Telefonda NFC yoksa aynı profil QR kod ya da linkle açılır.",
         ],
+        link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },
       {
-        heading: "Android",
+        heading: "Hangi iPhone'larda çalışır?",
+        paragraphs: [],
+        list: [
+          "iPhone XS, XR ve sonrası: kendiliğinden okur, açılacak bir ayar yoktur",
+          "iPhone 7, 8 ve X: Denetim Merkezi'ndeki NFC Etiketi Okuyucu'ya dokunarak okur",
+          "iPhone 6s ve öncesi: NFC etiketi okumaz; QR kod kullanın",
+        ],
+        link: { href: "/rehber/iphone-nfc-acma", label: "iPhone'da NFC nasıl açılır?" },
+      },
+      {
+        heading: "Hangi Android telefonlarda çalışır?",
         paragraphs: [
-          'NFC özelliği olan Android telefonlarda NFC\'nin açık olması yeterlidir. Ayarlar içinde "Bağlantılar" ya da "Bağlı cihazlar" bölümünden NFC\'yi açabilirsiniz; hızlı ayarlar panelinde de çoğu zaman bir NFC düğmesi bulunur. NFC anteni genellikle telefonun arka yüzünün ortasındadır.',
+          "Marka fark etmez; telefonda NFC donanımı olması ve NFC'nin açık olması gerekir. Özellikle uygun fiyatlı modellerde aynı telefonun NFC'li ve NFC'siz sürümleri satılabildiği için model adına değil, telefonun kendisine bakın: Ayarlar'da arama kutusuna NFC yazın. Sonuç çıkmıyorsa telefonda büyük ihtimalle NFC yoktur.",
+        ],
+        link: { href: "/rehber/telefonda-nfc-nasil-acilir", label: "Telefonda NFC nasıl açılır?" },
+      },
+      {
+        heading: "Kart telefonun neresine tutulur?",
+        paragraphs: [],
+        list: [
+          "iPhone: ön kameranın olduğu üst kısma tutup 2 saniye bekleyin",
+          "Android: arkadaki kameranın yakınına tutun; okumazsa arka yüzün ortasını deneyin",
+          "İkisinde de ekran açık ve kilit açılmış olsun, ekranda çıkan bildirime dokunun",
         ],
       },
       {
         heading: "Kart okunmuyorsa",
         paragraphs: [],
         list: [
-          "Telefonun ekranının açık ve kilidinin açık olduğundan emin olun.",
-          "Kartı 1-2 saniye sabit tutun; hızlıca sürtmeyin.",
-          "Kalın veya metal içeren telefon kılıfları okumayı zorlaştırabilir.",
+          "Kartı sürtmeden, 2 saniye sabit tutun.",
+          "Kalın, metal plakalı ya da mıknatıslı kılıfı çıkarıp deneyin.",
           "Android'de NFC'nin açık olduğunu kontrol edin.",
-          "Hiçbiri olmazsa profilinizin QR kodunu kendi telefonunuzdan okutun ya da linki paylaşın.",
+          "iPhone'da kamera, Cüzdan ve uçak modunun kapalı olduğuna bakın.",
+          "Olmazsa profilinizin QR kodunu kendi telefonunuzdan okutun ya da linki gönderin.",
         ],
+        link: { href: "/rehber/nfc-kartvizit-okumuyor", label: "NFC kartvizit okumuyor mu?" },
+      },
+    ],
+    faq: [
+      {
+        q: "Karşımdaki kişinin telefonunda NFC yoksa ne olur?",
+        a: "Aynı profili QR kodla ya da linkle açar. Her Dijivizit kullanıcısının profiline ait bir QR kodu ve linki vardır; kendi telefonunuzun ekranından gösterebilirsiniz.",
       },
       {
-        heading: "QR kod her zaman yedekte",
-        paragraphs: [
-          "Her Dijivizit kullanıcısı, aynı profile açılan bir QR kod ve link alır. QR kodu kendi telefonunuzun ekranından gösterdiğinizde, NFC'si olmayan eski telefonlar dahil, kamerası olan her telefon profilinizi açabilir.",
-        ],
+        q: "NFC kartvizit için iki telefonda da uygulama gerekir mi?",
+        a: "Hayır. Kart, profil linkini telefona iletir ve profil tarayıcıda açılır. Ne sizin ne de karşınızdakinin uygulama indirmesi gerekir.",
+      },
+      {
+        q: "NFC kartvizit internet olmadan çalışır mı?",
+        a: "Kart internetsiz de okunur ve link telefona gelir; ama profil bir web sayfası olduğu için açılması internet ister.",
+      },
+      {
+        q: "Metal kartvizit de her telefonda okunur mu?",
+        a: "Dijivizit metal kartlarında metal yüzey için tasarlanmış NFC yapısı vardır ve kart aynı telefonlarda okunur. Kartı aynı noktaya tutup 2 saniye beklemeniz yeterlidir.",
       },
     ],
   },
@@ -294,7 +340,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/kurumsal-dijital-kartvizit.jpg",
     imageAlt: "Kurumsal ekip için Dijivizit NFC kartvizitler",
     published: "2026-10-25",
-    updated: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Ekipler için tek tip, her zaman güncel",
@@ -314,10 +360,40 @@ const BASE_GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Seçerken sorulacak sorular",
+        paragraphs: ["Teklif aldığınız her firmaya şu soruları sorun:"],
+        list: [
+          "Çalışan ayrılınca kart yeniden basılmadan başkasına devredilebiliyor mu?",
+          "Kaybolan kart uzaktan kapatılabiliyor mu?",
+          "Kart ücretinin yanında aylık ya da yıllık profil ücreti var mı, otomatik çekiliyor mu?",
+          "Fuarda tanışılan kişilerin bilgileri nerede toplanıyor?",
+          "Kartın üzerine firma logosu kaç adetten itibaren basılıyor?",
+          "Fiyata KDV ve kargo dahil mi?",
+        ],
+        link: {
+          href: "/rehber/dijital-kartvizit-karsilastirma",
+          label: "NFC kartvizit firmaları karşılaştırması",
+        },
+      },
+      {
         heading: "Nasıl ilerliyoruz?",
         paragraphs: [
           "Kurumsal taleplerde önce ekibinizin büyüklüğünü ve tercih ettiğiniz kaplamayı konuşuruz. 10 ve üzeri adetteki siparişlerde firma logonuzu karta işleyecek şekilde tasarımı hazırlar, onayınızın ardından üretime geçeriz. Tek yapmanız gereken bizimle iletişime geçmek.",
         ],
+      },
+    ],
+    faq: [
+      {
+        q: "Çalışan işten ayrılınca dijital kartviziti ne olur?",
+        a: "Dijivizit'te kart ekip panelinden yeni çalışana devredilir; yeniden baskı gerekmez. Kaybolan kartı da panelden kapatabilirsiniz.",
+      },
+      {
+        q: "Kaç adetten itibaren kurumsal indirim var?",
+        a: "10 ve üzeri adette %20 indirim uygulanır ve kartlara Dijivizit logosu yerine firma logonuz basılır.",
+      },
+      {
+        q: "20 kişilik bir ekip için hangi kart uygun?",
+        a: "Sahada her gün kullanılacaksa PVC, müşteri toplantılarında ağırlığı hissedilsin isteniyorsa metal, doğal bir görünüm isteniyorsa ahşap seçilebilir. Hepsi aynı panelde çalışır; ekip içinde farklı kaplamalar bir arada kullanılabilir.",
       },
     ],
   },
@@ -574,7 +650,7 @@ const BASE_GUIDES: Guide[] = [
     imageAlt:
       "Siyah NFC kartvizit telefonun arkasına yaklaştırılmış, ekranda dijital kartvizit profili açık",
     published: "2026-11-02",
-    updated: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısaca",
@@ -586,7 +662,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "iPhone'da NFC",
         paragraphs: [
-          "iPhone XS ve sonraki modeller NFC etiketlerini arka planda kendiliğinden okur. Ekran açıkken kartı telefonun üst arka kısmına, kameraların yakınına tutun; ekranın üstünde çıkan bildirime dokunun.",
+          "iPhone XS ve sonraki modeller NFC etiketlerini arka planda kendiliğinden okur. Ekran açıkken kartı ön kameranın olduğu üst kısma tutup 2 saniye bekleyin; ekranın üstünde çıkan bildirime dokunun.",
           'iPhone 7, 8 ve X modellerinde Denetim Merkezi\'ne "NFC Etiketi Okuyucu" düğmesini ekleyip ona dokunarak kartı okutabilirsiniz: Ayarlar > Denetim Merkezi > NFC Etiketi Okuyucu.',
         ],
         link: { href: "/rehber/iphone-nfc-acma", label: "iPhone'da NFC: ayrıntılı rehber" },
@@ -649,7 +725,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Kart nereye tutulur?",
         paragraphs: [
-          "NFC anteni iPhone'da üst arka kısımda, çoğu Android telefonda arka yüzün ortasındadır. Kartı yavaşça bu bölgeye yaklaştırın ve 1-2 saniye sabit tutun. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
+          "NFC anteni iPhone'da üst kenara yakındır; kartı ön kameranın olduğu üst kısma tutun. Android'de yeri modele göre değişir: önce arkadaki kameranın yakınını, olmazsa arka yüzün ortasını deneyin. Kartı 2 saniye sabit tutun. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
         ],
       },
       {

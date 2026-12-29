@@ -2345,6 +2345,7 @@ export const NEW_GUIDES: Guide[] = [
     imageAlt:
       "Siyah NFC kartvizit telefonun arkasına yaklaştırılmış, ekranda dijital kartvizit profili açık",
     published: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
@@ -2381,7 +2382,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizit nasıl okutulur?",
         paragraphs: [
-          "NFC açıkken ekranın kilidini açın ve kartı telefonun arka yüzünün orta ya da üst-orta kısmına yaklaştırın; okuma noktası modele göre biraz değişir. Kartı 1-2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
+          "NFC açıkken ekranın kilidini açın ve kartı arkadaki kameranın yakınına tutun; okumazsa arka yüzün ortasını deneyin, okuma noktası modele göre biraz değişir. Kartı 2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
         ],
         link: { href: "/rehber/nfc-kartvizit-okumuyor", label: "NFC kartvizit okumuyor mu?" },
       },
@@ -2417,6 +2418,7 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-hangi-telefonlarda-calisir.jpg",
     imageAlt: "Gold NFC kartvizit telefona yaklaştırılıyor",
     published: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
@@ -2454,7 +2456,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizit nasıl okutulur?",
         paragraphs: [
-          "NFC açıkken ekranın kilidini açın ve kartı telefonun arka yüzünün orta ya da üst-orta kısmına yaklaştırın; okuma noktası modele göre biraz değişir. Kartı 1-2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
+          "NFC açıkken ekranın kilidini açın ve kartı arkadaki kameranın yakınına tutun; okumazsa arka yüzün ortasını deneyin, okuma noktası modele göre biraz değişir. Kartı 2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. Kalın, metal plakalı ya da mıknatıslı kılıflar okumayı zorlaştırabilir.",
         ],
         link: { href: "/rehber/nfc-kartvizit-okumuyor", label: "NFC kartvizit okumuyor mu?" },
       },
@@ -2490,12 +2492,12 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-nedir.jpg",
     imageAlt: "Siyah metal NFC kartvizit telefonun arkasına dokunuyor, ekranda dijital profil açık",
     published: "2026-11-13",
-    updated: "2026-12-28",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "iPhone'da NFC'yi açıp kapatan bir ayar yoktur. iPhone XS, XR ve sonraki modeller NFC etiketlerini arka planda kendiliğinden okur; ekran açıkken kartı telefonun üst arka kısmına yaklaştırmanız yeterlidir. iPhone 7, 8 ve X'te ise Denetim Merkezi'ndeki NFC Etiketi Okuyucu'ya dokunarak okutursunuz.",
+          "iPhone'da NFC'yi açıp kapatan bir ayar yoktur. iPhone XS, XR ve sonraki modeller NFC etiketlerini arka planda kendiliğinden okur; ekran açıkken kartı ön kameranın olduğu üst kısma tutup 2 saniye beklemeniz yeterlidir. iPhone 7, 8 ve X'te ise Denetim Merkezi'ndeki NFC Etiketi Okuyucu'ya dokunarak okutursunuz.",
         ],
       },
       {
@@ -2503,7 +2505,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Ekranı açın.",
-          "Kartı telefonun üst arka kısmına, kameraların yakınına yaklaştırın.",
+          "Kartı ön kameranın olduğu üst kısma tutup 2 saniye bekleyin.",
           "Ekranın üstünde çıkan bildirime dokunun; telefon kilitliyse önce kilidi açmanız istenir.",
           "Profil tarayıcıda açılır.",
         ],
@@ -2531,7 +2533,7 @@ export const NEW_GUIDES: Guide[] = [
         list: [
           "Ayarlar > Denetim Merkezi'ne girin ve NFC Etiketi Okuyucu'yu ekleyin.",
           "Denetim Merkezi'ni açıp NFC Etiketi Okuyucu'ya dokunun.",
-          "Kartı telefonun üst arka kısmına tutun.",
+          "Kartı ön kameranın olduğu üst kısma tutun.",
         ],
         link: { href: "/kartvizit", label: "NFC kartvizit modelleri" },
       },
@@ -2557,11 +2559,11 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         q: "iPhone 11, 12, 13 ve sonrasında NFC nasıl açılır?",
-        a: "Açmanız gerekmez. Bu modeller arka planda okur; kartı ekran açıkken üst arka kısma yaklaştırın ve çıkan bildirime dokunun.",
+        a: "Açmanız gerekmez. Bu modeller arka planda okur; kartı ekran açıkken ön kameranın olduğu üst kısma tutun ve çıkan bildirime dokunun.",
       },
       {
         q: "iPhone NFC kartvizit okumuyor, ne yapmalıyım?",
-        a: "Kameranın ve Cüzdan'ın kapalı olduğundan, uçak modunun açık olmadığından emin olun; kartı üst arka kısma tutun ve kılıfı çıkarıp deneyin. Olmazsa profilin QR kodunu okutun.",
+        a: "Kameranın ve Cüzdan'ın kapalı olduğundan, uçak modunun açık olmadığından emin olun; kartı ön kameranın olduğu üst kısma tutun ve kılıfı çıkarıp deneyin. Olmazsa profilin QR kodunu okutun.",
       },
       {
         q: "iPhone ile NFC karta yazılabilir mi?",
@@ -2578,6 +2580,7 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/dijital-kartvizit-nedir.jpg",
     imageAlt: "Siyah NFC kartvizit telefona dokunduruluyor, ekranda dijital kartvizit profili açık",
     published: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
@@ -2614,7 +2617,7 @@ export const NEW_GUIDES: Guide[] = [
       {
         heading: "NFC kartvizit nasıl okutulur?",
         paragraphs: [
-          "NFC açıkken ekranın kilidini açın ve kartı telefonun arka yüzünün orta ya da üst-orta kısmına yaklaştırın; okuma noktası modele göre biraz değişir. Kartı 1-2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. NFC bir güncellemeden sonra çalışmayı bıraktıysa sistem güncellemelerini kontrol edin.",
+          "NFC açıkken ekranın kilidini açın ve kartı arkadaki kameranın yakınına tutun; okumazsa arka yüzün ortasını deneyin, okuma noktası modele göre biraz değişir. Kartı 2 saniye sabit tutun, ekranda çıkan bildirime dokununca profil tarayıcıda açılır. NFC bir güncellemeden sonra çalışmayı bıraktıysa sistem güncellemelerini kontrol edin.",
         ],
         link: { href: "/rehber/nfc-kartvizit-okumuyor", label: "NFC kartvizit okumuyor mu?" },
       },
