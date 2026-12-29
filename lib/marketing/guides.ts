@@ -163,7 +163,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/ahsap-kartvizit.jpg",
     imageAlt: "Koyu ahşap NFC kartvizit telefona dokunuyor",
     published: "2026-10-25",
-    updated: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Doğal bir ilk izlenim",
@@ -192,6 +192,25 @@ const BASE_GUIDES: Guide[] = [
         paragraphs: [
           "Mimarlar, tasarımcılar, kafe ve restoran sahipleri, butik markalar, doğal ve sürdürülebilir ürünlerle çalışan girişimciler ahşap kartviziti sıklıkla tercih eder. Kurumsal ekipler için de metal ve ahşap kartlar aynı sistemle birlikte kullanılabilir.",
         ],
+      },
+      {
+        heading: "Bakımı nasıl yapılır?",
+        paragraphs: [],
+        list: [
+          "Kuru ya da hafif nemli yumuşak bezle silin; kimyasal temizleyici kullanmayın.",
+          "Uzun süre suda bırakmayın; kısa süreli temasta hemen kurulayın.",
+          "Kalorifer üstü ya da yazın araç ön camı gibi doğrudan ısı alan yerlerde bırakmayın.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Ahşap kartvizit kırılır ya da ıslanırsa ne olur?",
+        a: "Cüzdanda taşınmaya uygundur ama bükmemek ve suda bırakmamak gerekir. Bilgileriniz kartta değil profilde durduğu için kart zarar görse bile hiçbir bilginiz kaybolmaz; yeni kart aynı profile bağlanır.",
+      },
+      {
+        q: "Ahşap kartvizit mi, kâğıt kartvizit mi?",
+        a: "Yüzlerce kişiye dağıtacaksanız kâğıt uygundur. Kartı kendinizde tutup karşınızdakinin telefonuna dokunduracaksanız tek bir ahşap NFC kart yeterlidir; bilgileriniz değişince yeniden bastırmazsınız.",
       },
     ],
   },
@@ -468,6 +487,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi.jpg",
     imageAlt: "Toplantı masasında siyah NFC kartvizit karşıdaki kişiye uzatılıyor",
     published: "2026-10-28",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
@@ -491,7 +511,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Maliyet",
         paragraphs: [
-          "Kâğıt kartvizitin tanesi ucuzdur ama tükenir ve her değişiklikte yeniden basılır. NFC kartvizit tek seferlik bir alımdır ve yıllarca kullanılır. Hangisinin daha ekonomik olduğu, ne kadar sık kartvizit dağıttığınıza ve bilgilerinizin ne sıklıkla değiştiğine bağlıdır.",
+          "Kâğıt kartvizitin tanesi ucuzdur ama tükenir ve her değişiklikte yeniden basılır. NFC kartvizit bir kez alınır ve yıllarca kullanılır. 29 Aralık 2026'da baktığımız matbaalarda 1000 adet standart baskı 350 TL ile 1.205 TL arasındaydı (KDV hariç); Dijivizit NFC kartlar 1.399 TL ile 2.799 TL arasında, KDV ve kargo dahil. Hangisinin daha ekonomik olduğu, ne kadar sık kartvizit dağıttığınıza ve bilgilerinizin ne sıklıkla değiştiğine bağlıdır.",
         ],
       },
       {
@@ -513,6 +533,14 @@ const BASE_GUIDES: Guide[] = [
     ],
     faq: [
       {
+        q: "NFC kartım varken kâğıt kartvizit bastırmaya devam etmeli miyim?",
+        a: "Fuarda standa bırakmak ya da kargoya koymak için az miktarda kâğıt kartvizit işe yarar. Yüz yüze tanışmalarda NFC kart yeterlidir. Kâğıt kartvizitin arkasına profilinizin QR kodunu eklerseniz ikisi de aynı güncel bilgiye götürür.",
+      },
+      {
+        q: "NFC kartı karşımdakine veriyor muyum?",
+        a: "Hayır. Kart sizde kalır; karşınızdakinin telefonuna dokundurursunuz, profiliniz onun ekranında açılır. Bu yüzden kişi başına tek kart yeterlidir.",
+      },
+      {
         q: "NFC kartvizit her telefonda açılır mı?",
         a: "Güncel iPhone'lar ve NFC'si açık Android telefonlar kartı doğrudan okur. NFC'si olmayan telefonlar için profilinizin QR kodunu kendi ekranınızdan okutabilir ya da linki paylaşabilirsiniz.",
       },
@@ -527,6 +555,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/qr-kod-kartvizit.jpg",
     imageAlt: "Deri kartlıktan çıkarılan siyah Dijivizit NFC kartvizit",
     published: "2026-10-28",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Hemen dene",
@@ -573,6 +602,14 @@ const BASE_GUIDES: Guide[] = [
       },
     ],
     faq: [
+      {
+        q: "Statik QR ile dinamik QR kartvizit arasındaki fark ne?",
+        a: "Statik kodda bilgileriniz kodun içindedir; değişirse yeni kod basmanız gerekir. Dinamik kod profilinize gider; bilgiyi panelden değiştirirsiniz, basılı kod aynı kalır. Dijivizit profil QR'ı dinamiktir, üyeliksiz ücretsiz araç ise statik kod üretir.",
+      },
+      {
+        q: "Sadece QR kod yeter mi, NFC karta gerek var mı?",
+        a: "Uzaktan paylaşım, broşür ve e-posta imzası için QR kod ve link yeterlidir ve ücretsizdir. Her gün yüz yüze tanışıyorsanız NFC kart daha hızlıdır; karşınızdakinin kamerayı açması gerekmez.",
+      },
       {
         q: "QR kod bir süre sonra çalışmaz hâle gelir mi?",
         a: "Dijivizit profil QR kodunuz profilinize bağlıdır. Profil bilgilerini değiştirdiğinizde kod değişmez; okutan kişi her zaman güncel profilinizi görür.",
@@ -830,7 +867,7 @@ const BASE_GUIDES: Guide[] = [
     image: "/rehber/en-iyi-dijital-kartvizit-nasil-secilir.jpg",
     imageAlt: "Elde tutulan mat siyah Dijivizit NFC kartvizit",
     published: "2026-11-02",
-    updated: "2026-11-05",
+    updated: "2026-12-29",
     sections: [
       {
         heading: 'Herkes için tek bir "en iyi" yok',
@@ -886,8 +923,16 @@ const BASE_GUIDES: Guide[] = [
     ],
     faq: [
       {
+        q: "Tek seferlik ödemeli kart mı, abonelikli kart mı?",
+        a: "Ödeme şeklinden çok, süre dolunca ne olduğuna bakın: profil kapanıyor mu, kart çalışmaya devam ediyor mu? Dijivizit kartlarında 1 yıl Pro dahildir, sonra kart ve profil ücretsiz planda çalışmaya devam eder; otomatik çekim yoktur.",
+      },
+      {
+        q: "Dijital kartvizit alırken satıcıya ne sormalıyım?",
+        a: "Yıllık ücret var mı, kart kaybolursa kapatılabiliyor mu, kart okunmazsa değiştiriliyor mu, fiyata KDV ve kargo dahil mi, iade süresi kaç gün: bu beş sorunun yanıtı yazılı olmalı.",
+      },
+      {
         q: "Ücretsiz dijital kartvizit yeterli mi?",
-        a: "Ücretsiz profiller bağlantı paylaşmak için yeterli olabilir. Fiziksel NFC kart, rehbere kayıt, analitik, kart kapatma ve ekip yönetimi gerektiğinde genellikle ücretli bir hizmet gerekir.",
+        a: "Çoğu kişi için evet. Dijivizit'in ücretsiz planında profil, link, QR kod, rehbere kayıt, bilgi bırakma formu, analitik ve 25 kişilik kişi listesi vardır. Fiziksel NFC kart ayrıca satın alınır; sınırsız kişi ve satış takibi için Pro gerekir.",
       },
       {
         q: "Metal mi ahşap mı daha iyi?",

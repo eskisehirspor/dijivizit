@@ -95,6 +95,7 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
     imageAlt: "Telefon ekranında Dijivizit dijital kartvizit profili",
     published: "2026-11-03",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
@@ -131,9 +132,9 @@ export const NEW_GUIDES: Guide[] = [
         link: { href: "/qr-kartvizit-olustur", label: "Ücretsiz QR kartvizit oluştur" },
       },
       {
-        heading: "Ücretli dijital kartvizit neyi değiştirir?",
+        heading: "Ücretsiz profil açmak neyi değiştirir?",
         paragraphs: [
-          "Ücretli dijital kartvizitte QR kod ve bağlantı, internette duran profilinize gider. Bilgilerinizi panelden değiştirirsiniz; QR kod ve bağlantı hiç değişmez, okutan herkes güncel hâlini görür.",
+          "Üye olup ücretsiz profil açtığınızda QR kod ve bağlantı, internette duran profilinize gider. Bilgilerinizi panelden değiştirirsiniz; QR kod ve bağlantı hiç değişmez, okutan herkes güncel hâlini görür.",
         ],
         list: [
           "Fotoğraf, WhatsApp, LinkedIn, Instagram, web sitesi, adres, IBAN ve PDF belgeler tek profilde",
@@ -156,8 +157,11 @@ export const NEW_GUIDES: Guide[] = [
       },
       {
         heading: "Hangisi size uygun?",
-        paragraphs: [
-          "Bilgileriniz yıllardır aynıysa ve tek ihtiyacınız kâğıt kartvizite rehbere kaydeden bir QR kod eklemekse ücretsiz araç yeterlidir. Bilgileriniz değişiyorsa, sosyal medya ve belgelerinizi de paylaşmak istiyorsanız ya da kartvizitinizin işe yarayıp yaramadığını görmek istiyorsanız ücretli dijital kartvizit daha doğru bir tercihtir.",
+        paragraphs: ["Üç seçenek var; ilk ikisi ücretsizdir:"],
+        list: [
+          "Üyeliksiz QR kod: bilgileriniz hiç değişmiyorsa ve kâğıt kartvizite QR eklemek yeterliyse",
+          "Ücretsiz profil: bilgileriniz değişiyorsa, sosyal medya ve belgelerinizi paylaşmak, kaç kez açıldığını görmek istiyorsanız",
+          "Pro: 25'ten fazla kişiyi takip ediyor, satış aşamalarını ve fuar sonuçlarını görmek istiyorsanız",
         ],
         link: { href: "/kartvizit", label: "Tüm fiyatları görün" },
       },
@@ -1067,12 +1071,12 @@ export const NEW_GUIDES: Guide[] = [
     image: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi.jpg",
     imageAlt: "Toplantı masasında siyah NFC kartvizit karşıdaki kişiye uzatılıyor",
     published: "2026-11-05",
-    updated: "2026-11-13",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "Kâğıt kartvizit fiyatı adet, kâğıt, baskı yönü ve selefon gibi ek işlemlere göre değişir; 1000 adetlik standart baskı Kasım 2026'da baktığımız Türk matbaa sayfalarında birkaç yüz TL ile 1.000 TL arasında. NFC kartvizit ise tek kart olarak satılır: Dijivizit'te 1.399 TL ile 2.799 TL arasında, KDV ve kargo dahil.",
+          "Kâğıt kartvizit fiyatı adet, kâğıt, baskı yönü ve selefon gibi ek işlemlere göre değişir; 1000 adetlik standart baskı 29 Aralık 2026'da baktığımız matbaa sayfalarında 350 TL ile 1.205 TL arasında, KDV hariç. NFC kartvizit ise tek kart olarak satılır: Dijivizit'te 1.399 TL ile 2.799 TL arasında, KDV ve kargo dahil.",
         ],
         link: { href: "/dijital-kartvizit-fiyatlari", label: "Dijital kartvizit fiyatları" },
       },
@@ -1089,14 +1093,15 @@ export const NEW_GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "Matbaa sayfalarında gördüğümüz fiyatlar (Kasım 2026)",
+        heading: "1000 adet kartvizit fiyatları (Aralık 2026)",
         paragraphs: [
-          "Aşağıdaki rakamlar, Kasım 2026'da Türkiye'deki matbaa ve hizmet sitelerinde yayınlanmış fiyatlardır. Fiyatlar şehre, matbaaya ve kampanyalara göre hızla değişir; sipariş vermeden önce güncel teklif alın.",
+          "Aşağıdaki fiyatları 29 Aralık 2026'da firmaların kendi sayfalarında gördük. Kâğıt ve işlem farklı olduğu için birebir karşılaştırma değildir; sipariş vermeden önce güncel fiyata bakın.",
         ],
         list: [
-          "Printer Ofset (İzmir) 2026 fiyat rehberi: 1000 adet, 300 gr kuşe, çift yön renkli ve mat selefonlu kartvizit için 600–1.000 TL + KDV",
-          "Karekod.org, Ocak 2026'da güncellenen Bursa matbaa fiyatları yazısı: 1000 adet standart kartvizit 245 TL (KDV bilgisi belirtilmemiş)",
-          "Armut: kartvizit baskı hizmeti talebin ayrıntısına göre 500–4.000 TL",
+          "İstanbul Ofset: standart 9x5 cm, 1000 adet 350 TL'den başlıyor, KDV hariç; tasarım ayrıca 200 TL + KDV",
+          "Ceptematbaa: 250 gr bristol, 1000 adet 488 TL + KDV",
+          "Bidolubaskı: mat kuşe standart kartvizit, 1000 adet 1.205 TL + KDV; 100 adet 183 TL + KDV",
+          "Armut (İstanbul): kartvizit baskı işi genelde 500–2.000 TL",
         ],
       },
       {
@@ -1115,19 +1120,19 @@ export const NEW_GUIDES: Guide[] = [
         link: { href: "/kartvizit", label: "NFC kartvizit fiyatları" },
       },
       {
-        heading: "Hangisi daha ekonomik?",
+        heading: "3 yıllık hesap: hangisi daha ekonomik?",
         paragraphs: [
-          "Tek başına bakıldığında 1000 kâğıt kartvizit, bir NFC karttan ucuzdur. Fark, bilgileriniz değiştiğinde ve kartvizitin ne kadar işe yaradığında ortaya çıkar:",
+          "Numaranız ya da unvanınız 3 yılda iki kez değişirse 1000'lik kâğıt kartviziti toplam üç kez bastırırsınız: yukarıdaki fiyatlarla 1.050 TL ile 3.615 TL arası, KDV hariç. Ahşap NFC kart ise bir kez 1.399 TL'dir ve profil ücretsiz planda çalışmaya devam eder. Bilgileriniz hiç değişmiyorsa kâğıt daha ucuza gelir.",
         ],
         list: [
-          "Unvan, numara ya da adres değiştiğinde kâğıt kartvizitin kalan stoğu kullanılamaz; NFC kartta yalnızca profil güncellenir.",
-          "Kâğıt kartvizitin bilgileri karşı tarafın rehberine elle girilir; NFC kartta tek dokunuşla kaydedilir.",
-          "Kâğıt kartvizitin kaç kişi tarafından kullanıldığını bilemezsiniz; dijital profilde görüntülenmeleri görürsünüz.",
-          "Fuarda standdan alınan ya da broşür gibi dağıtılan kartlar için kâğıt kartvizit hâlâ mantıklı olabilir; ikisini birlikte kullanmak da mümkündür.",
+          "Bilgi değişince: kâğıtta kalan stok boşa gider, NFC kartta yalnızca profil güncellenir",
+          "Kayıt: kâğıttaki numara rehbere elle yazılır, NFC kartta tek dokunuşla kaydedilir",
+          "Takip: dijital profilde kaç kez açıldığını görürsünüz, kâğıtta göremezsiniz",
+          "Toplu dağıtım: broşür gibi yüzlerce kart bırakacaksanız kâğıt daha mantıklıdır; ikisi birlikte de kullanılabilir",
         ],
         link: {
           href: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi",
-          label: "NFC mi kâğıt mı? Karşılaştırma",
+          label: "NFC kartvizit mi, kâğıt kartvizit mi?",
         },
       },
       {
@@ -1140,8 +1145,12 @@ export const NEW_GUIDES: Guide[] = [
     ],
     faq: [
       {
+        q: "Tek kişi için kartvizit yaptırmanın en ucuz yolu nedir?",
+        a: "Hiç para harcamadan ücretsiz bir dijital profil açıp linkinizi ve QR kodunuzu paylaşabilirsiniz. Elden vermek istiyorsanız en ucuzu az adetli kâğıt baskıdır; bilgileriniz sık değişiyorsa tek bir NFC kart uzun vadede daha hesaplı olabilir.",
+      },
+      {
         q: "1000 adet kartvizit kaç TL?",
-        a: "Kasım 2026'da baktığımız Türk matbaa sayfalarında 1000 adet standart kartvizit için birkaç yüz TL ile 1.000 TL arasında fiyatlar yayınlanmıştı. Kâğıt, selefon, KDV ve kargo fiyatı değiştirir; güncel teklif alın.",
+        a: "29 Aralık 2026'da baktığımız matbaa sayfalarında 1000 adet standart kartvizit 350 TL ile 1.205 TL arasındaydı, KDV hariç. Kâğıt, çift yön baskı, selefon ve tasarım fiyatı değiştirir.",
       },
       {
         q: "NFC kartvizit kaç TL?",
