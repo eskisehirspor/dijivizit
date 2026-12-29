@@ -1548,6 +1548,30 @@ export const SEGMENTS: Landing[] = [
   ...THIRD_SEHIR,
 ];
 
+/**
+ * City pages nobody finds through search: they stay reachable for visitors with
+ * the link, but are noindex and left out of the sitemap and link lists, so the
+ * site does not carry pages that differ mostly by city name.
+ */
+const UNLISTED = new Set(
+  [
+    "sanliurfa",
+    "kahramanmaras",
+    "erzurum",
+    "van",
+    "kutahya",
+    "afyonkarahisar",
+    "canakkale",
+    "edirne",
+    "ordu",
+  ].map((city) => `dijital-kartvizit/${city}`),
+);
+
+export const isListed = (l: Pick<Landing, "slug">) => !UNLISTED.has(l.slug);
+
+/** What search engines and the site's own link lists see. */
+export const LISTED_SEGMENTS = SEGMENTS.filter(isListed);
+
 export function getSegment(segment: string): Landing | undefined {
   return SEGMENTS.find((s) => s.slug === `dijital-kartvizit/${segment}`);
 }

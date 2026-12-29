@@ -2,7 +2,7 @@ import { CONTACT } from "@/lib/contact";
 import { MARKETING_ORIGIN } from "@/lib/hosts";
 import { GUIDES } from "@/lib/marketing/guides";
 import { LANDINGS } from "@/lib/marketing/landings";
-import { SEGMENTS } from "@/lib/marketing/segments";
+import { LISTED_SEGMENTS } from "@/lib/marketing/segments";
 import { TOOLS } from "@/lib/marketing/tools";
 import {
   CARD_FINISHES,
@@ -63,7 +63,7 @@ export function GET() {
     "",
     "## Meslek ve şehre göre dijital kartvizit",
     "",
-    ...SEGMENTS.map((s) => `- [${s.h1}](${u(`/${s.slug}`)})`),
+    ...LISTED_SEGMENTS.map((s) => `- [${s.h1}](${u(`/${s.slug}`)})`),
     "",
     "## Rehber",
     "",

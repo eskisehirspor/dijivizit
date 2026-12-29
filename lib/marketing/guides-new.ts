@@ -1880,17 +1880,30 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "dijital-kartvizit-karsilastirma",
     label: "Dijital kartvizit karşılaştırma",
-    title: "Dijital Kartvizit Karşılaştırma 2026: Türk Markaları",
+    title: "NFC Kartvizit Firmaları Karşılaştırma: 7 Marka, Fiyatlar",
     description:
-      "Dijital kartvizit karşılaştırma 2026: Trowas, Cool Card, Ticicard, vTag, Parsvizit ve Dijivizit; kart malzemeleri, fiyatlar, abonelik ve ekip özellikleri.",
+      "NFC ve dijital kartvizit firmaları: Trowas, Cool Card, Dijiname, Ticicard, vTag, Parsvizit ve Dijivizit. Aralık 2026 fiyatları, malzeme, abonelik ve ekip.",
     image: "/rehber/en-iyi-dijital-kartvizit-nasil-secilir.jpg",
     imageAlt: "Elde tutulan mat siyah Dijivizit NFC kartvizit",
     published: "2026-11-05",
+    updated: "2026-12-29",
     sections: [
       {
         heading: "Kısa cevap",
         paragraphs: [
-          "Bu karşılaştırmayı Dijivizit hazırladı. Tek bir en iyi dijital kartvizit yok: bazı markalar kartı tek seferlik satar, bazıları aylık plan sunar; ekip paneli ve fiyatlar farklıdır. Aşağıda Kasım 2026 itibarıyla firmaların sitelerinde yazan bilgileri, yorum katmadan, seçim kriterleriyle birlikte bulacaksınız.",
+          "Bu karşılaştırmayı Dijivizit hazırladı. Tek bir en iyi dijital kartvizit yok: bazı markalar kartı tek seferlik satar, bazıları aylık plan sunar; ekip paneli ve fiyatlar farklıdır. Aşağıda firmaların kendi sitelerinde yazan bilgileri bulacaksınız; fiyatları 29 Aralık 2026'da tek tek kontrol ettik.",
+        ],
+      },
+      {
+        heading: "Hangi NFC kartvizit firması kime uygun?",
+        paragraphs: ["En iyi firma, neye ihtiyacınız olduğuna göre değişir:"],
+        list: [
+          "En düşük fiyatlı plastik kart: Trowas, Ticicard ve Dijiname'de 999 TL'lik seçenekler var; Dijivizit PVC'de bu fiyata inmiyor",
+          "En çok kart çeşidi: Dijiname; simli, şeffaf, hologram, varaklı ve birçok renkte metal kart satıyor",
+          "Kart almadan ücretsiz profil: Dijivizit ve vTag'de süresiz ücretsiz plan var",
+          "Hiç abonelik istemeyenler: Dijiname, kart alındıktan sonra aylık ödeme olmadığını yazıyor; Cool Card tek ödemeyle ömür boyu kullanım ifadesini kullanıyor",
+          "Tanıştığı kişiyi müşteriye çevirmek isteyenler: Dijivizit'te bilgi formu, kişi listesi ve takip hatırlatması aynı panelde",
+          "Fuar ve etkinlik ekipleri: Ticicard'da dijital yaka kartı var",
         ],
       },
       {
@@ -1898,7 +1911,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Kartlar: beyaz, siyah ve gümüş kartlar; siyah, altın, gümüş ve rose gold metal; 24K gold; bambu",
-          'Fiyat: beyaz, siyah, gümüş 999 TL; metal kartlar 2.999 TL (metal gümüş "çok yakında" olarak listeleniyor); bambu 1.299 TL; 24K gold 6.990 TL',
+          "Fiyat: beyaz, siyah, gümüş 999 TL; metal kartlar 2.999 TL; bambu 1.299 TL; 24K gold 6.990 TL",
           "Abonelik: sitede belirtilmemiş",
           "Ekip: Trowas Teams adıyla ekip kartlarını tek panelden yönetme",
           "Uygulama: App Store ve Google Play'de Trowas Pro uygulaması var; karşı tarafın NFC ile okutması için uygulama gerekmediği belirtiliyor",
@@ -1918,11 +1931,22 @@ export const NEW_GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Dijiname",
+        paragraphs: [],
+        list: [
+          "Kartlar: beyaz, şeffaf, simli, hologram ve varak baskılı PVC; metalik kartlar; siyah, beyaz, mavi, kırmızı, gümüş, gold ve rose gold metal; 24K altın; kartsız sanal kart",
+          "Fiyat: beyaz PVC 999 TL, simli 1.199 TL, varaklı siyah PVC 1.799 TL, metal 2.999 TL, 24K altın 4.999 TL, sanal kart 699 TL; KDV ve kargo dahil olduğu yazıyor",
+          "Abonelik: kart alındıktan sonra aylık ödeme olmadığı belirtiliyor",
+          "Ekip: kurumsal satış sayfası var",
+          "NFC ve QR: ikisi de var",
+        ],
+      },
+      {
         heading: "Ticicard",
         paragraphs: [],
         list: [
           "Kartlar: mat siyah PVC, bambu ahşap, siyah, gold, silver ve rose gold metal, simli kartlar; ayrıca yaka kartı, anahtarlık ve etiket",
-          "Fiyat: her ürün için iki fiyat yan yana gösteriliyor (örneğin metal kartlarda 2.499 TL ve 2.699 TL, mat siyah PVC'de 999 TL ve 1.149 TL)",
+          "Fiyat: her ürün için iki fiyat yan yana gösteriliyor (örneğin siyah, gold ve silver metalde 2.499 TL ve 2.699 TL, rose gold metalde 2.299 TL ve 2.699 TL, mat siyah PVC'de 999 TL ve 1.149 TL)",
           "Abonelik: sitede belirtilmemiş",
           "Ekip: kurumsal talep sayfası ve personel kartlarının merkezden yönetimi anlatılıyor",
           "Uygulama: gerekmediği belirtiliyor",
@@ -1934,7 +1958,7 @@ export const NEW_GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Kartlar: fiziksel NFC kart; malzeme ana sayfada belirtilmemiş",
-          'Fiyat: dijital kartvizit "₺199\'dan" başlayan fiyatla listeleniyor',
+          'Fiyat: dijital kartvizit "₺500 + KDV\'den" başlayan fiyatla listeleniyor',
           "Abonelik: ücretsiz plan (0 TL), Standart 79 TL/ay, Pro+ 129 TL/ay; 100+ çalışanlı firmalar için özel fiyat; yıllık ödemede indirim",
           "Ekip: 10–50 kişilik ekipler için kişi başı 79 TL/ay, ekip yönetim paneli ve departman bazlı raporlama",
           "Uygulama: karşı taraf için gerekmediği belirtiliyor; iOS uygulaması var",
@@ -1945,8 +1969,8 @@ export const NEW_GUIDES: Guide[] = [
         heading: "Parsvizit",
         paragraphs: [],
         list: [
-          "Kartlar: beyaz dikey NFC dijital kartvizit; ayrıca Google yorum, Instagram ve Facebook takip kartları ile standlar",
-          "Fiyat: beyaz dikey NFC dijital kartvizit 1.499 TL",
+          "Kartlar: beyaz, mat siyah ve gümüş gri, dikey ya da yatay; özel tasarım seçeneği; ayrıca Google yorum, Instagram ve Facebook takip kartları ile standlar",
+          "Fiyat: NFC dijital kartvizitler 1.499 TL (1.749 TL'den indirimli gösteriliyor)",
           "Abonelik: sitede belirtilmemiş",
           "Ekip: kurumsal paketteki kartların online yönetimi, analitik, iletişim formu ve randevu modülü",
           "Uygulama: sitede belirtilmemiş",
@@ -1988,16 +2012,20 @@ export const NEW_GUIDES: Guide[] = [
     ],
     faq: [
       {
+        q: "En iyi NFC kartvizit firması hangisi?",
+        a: "Tek bir doğru cevap yok. En ucuz plastik kartı arıyorsanız Trowas, Ticicard ve Dijiname'ye; geniş kart çeşidi için Dijiname'ye; ücretsiz profil, bilgi formu ve müşteri takibini bir arada istiyorsanız Dijivizit'e bakın. Bu sayfayı Dijivizit hazırladığı için son kararı firmaların kendi sitelerini de inceleyerek verin.",
+      },
+      {
         q: "Dijital kartvizit fiyatları ne kadar?",
-        a: "Kasım 2026'da baktığımız sitelerde plastik ve PVC kartlar 999 TL ile 2.500 TL, metal kartlar 2.499 TL ile 4.000 TL arasında listeleniyordu; vTag'de dijital kartvizit \"₺199'dan\" başlıyor ve aylık planlar ayrıca ücretlendiriliyor. Toplam maliyete yıllık profil ücretini, KDV'yi ve kargoyu da ekleyin.",
+        a: "29 Aralık 2026'da baktığımız sitelerde PVC kartlar 999 TL ile 1.799 TL, metal kartlar 2.299 TL ile 2.999 TL arasındaydı; 24K altın kartlar 4.999 TL ve üzerinde. vTag'de dijital kartvizit 500 TL + KDV'den başlıyor, aylık planlar ayrıca ücretlendiriliyor. Toplam maliyete yıllık profil ücretini, KDV'yi ve kargoyu da ekleyin.",
       },
       {
         q: "Abonelik ücreti olmayan dijital kartvizit var mı?",
-        a: 'Cool Card sitesinde "1 kez öder, ömür boyu kullanırsınız" ifadesi yer alıyor. Diğer markaların bazılarında abonelik bilgisi ana sayfada belirtilmemiş; satın almadan önce firmaya sorun.',
+        a: 'Dijiname, kart alındıktan sonra aylık ödeme olmadığını yazıyor; Cool Card sitesinde "1 kez öder, ömür boyu kullanırsınız" ifadesi yer alıyor. Diğer markaların bazılarında abonelik bilgisi ana sayfada belirtilmemiş; satın almadan önce firmaya sorun.',
       },
       {
         q: "Bu karşılaştırma tarafsız mı?",
-        a: 'Karşılaştırmayı Dijivizit hazırladı. Diğer markalar için yalnızca 5 Kasım 2026\'da kendi Türkçe ana sayfalarında herkese açık olarak gördüğümüz bilgileri yazdık; göremediğimiz bilgiyi tahmin etmedik ve "sitede belirtilmemiş" diye not ettik. Fiyatlar ve kampanyalar sık değişir; satın almadan önce firmanın kendi sitesinden doğrulayın. Hatalı ya da eskimiş bir bilgi görürseniz bize yazın, düzeltelim.',
+        a: 'Karşılaştırmayı Dijivizit hazırladı. Diğer markalar için yalnızca 5 Kasım ve 29 Aralık 2026\'da kendi sitelerinde herkese açık olarak gördüğümüz bilgileri yazdık; göremediğimiz bilgiyi tahmin etmedik ve "sitede belirtilmemiş" diye not ettik. Fiyatlar ve kampanyalar sık değişir; satın almadan önce firmanın kendi sitesinden doğrulayın. Hatalı ya da eskimiş bir bilgi görürseniz bize yazın, düzeltelim.',
       },
       {
         q: "Dijivizit'te ekip özellikleri var mı?",

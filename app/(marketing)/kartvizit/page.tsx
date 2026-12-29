@@ -9,12 +9,12 @@ import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit
 import { CARD_FINISHES, FINISHES, PRICING, formatTry, unitPrice } from "@/lib/orders/finishes";
 import { GUIDES } from "@/lib/marketing/guides";
 import { getLanding } from "@/lib/marketing/landings";
-import { SEGMENTS } from "@/lib/marketing/segments";
+import { LISTED_SEGMENTS } from "@/lib/marketing/segments";
 
 /** The NFC kartvizit explainer lives here too: Google ranks this page for the term. */
 const nfc = getLanding("nfc-kartvizit");
 const nfcGuides = nfc.guides.flatMap((slug) => GUIDES.find((g) => g.slug === slug) ?? []);
-const cities = SEGMENTS.filter((s) => s.kind === "sehir");
+const cities = LISTED_SEGMENTS.filter((s) => s.kind === "sehir");
 
 /** The material pages go deeper on one card each. */
 const MATERIALS = [

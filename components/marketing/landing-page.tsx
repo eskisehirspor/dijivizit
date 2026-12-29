@@ -5,7 +5,7 @@ import { AppScreens } from "@/components/marketing/app-screens";
 import { APP_ORIGIN, MARKETING_ORIGIN } from "@/lib/hosts";
 import { GUIDES } from "@/lib/marketing/guides";
 import { LANDINGS, type Landing } from "@/lib/marketing/landings";
-import { SEGMENTS } from "@/lib/marketing/segments";
+import { LISTED_SEGMENTS, isListed } from "@/lib/marketing/segments";
 import { TOOLS } from "@/lib/marketing/tools";
 import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
 import { SaleBanner, SalePrice } from "@/components/marketing/sale";
@@ -24,6 +24,7 @@ export function landingMetadata(l: Landing): Metadata {
     title: { absolute: l.title },
     description: l.description,
     alternates: { canonical: url },
+    ...(isListed(l) ? {} : { robots: { index: false, follow: true } }),
     openGraph: { title: l.title, description: l.description, url },
     twitter: { title: l.title, description: l.description },
   };
@@ -42,13 +43,13 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
     .map((slug) => GUIDES.find((g) => g.slug === slug))
     .filter((g): g is (typeof GUIDES)[number] => Boolean(g));
   const siblings = l.siblings
-    .map((slug) => [...LANDINGS, ...SEGMENTS].find((x) => x.slug === slug))
+    .map((slug) => [...LANDINGS, ...LISTED_SEGMENTS].find((x) => x.slug === slug))
     .filter((x): x is Landing => Boolean(x));
-  const children = SEGMENTS.filter((x) => x.parent?.href === `/${l.slug}`);
+  const children = LISTED_SEGMENTS.filter((x) => x.parent?.href === `/${l.slug}`);
   // The other category pages link to the city pages with their own term, so
   // "Eskişehir NFC kartvizit" and "Eskişehir akıllı kartvizit" have a path too.
   const cityLinks = ["nfc-kartvizit", "akilli-kartvizit"].includes(l.slug)
-    ? SEGMENTS.filter((x) => x.kind === "sehir")
+    ? LISTED_SEGMENTS.filter((x) => x.kind === "sehir")
     : [];
 
   const jsonLd = {

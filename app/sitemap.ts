@@ -4,7 +4,7 @@ import { MARKETING_ORIGIN } from "@/lib/hosts";
 import { CONTENT_UPDATED as CONTENT_UPDATED_ISO } from "@/lib/marketing/content-updated";
 import { GUIDES } from "@/lib/marketing/guides";
 import { LANDINGS } from "@/lib/marketing/landings";
-import { SEGMENTS } from "@/lib/marketing/segments";
+import { LISTED_SEGMENTS } from "@/lib/marketing/segments";
 import { TOOLS } from "@/lib/marketing/tools";
 import { FINISHES } from "@/lib/orders/finishes";
 
@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.9,
     })),
-    ...SEGMENTS.map((l) => ({
+    ...LISTED_SEGMENTS.map((l) => ({
       url: `${MARKETING_ORIGIN}/${l.slug}`,
       lastModified: CONTENT_UPDATED,
       changeFrequency: "monthly" as const,
