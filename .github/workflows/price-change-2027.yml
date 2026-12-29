@@ -1,0 +1,48 @@
+name: Price change 1 January 2027
+
+# One-off: at 00:05 Istanbul time on 1 January 2027 merges the prepared
+# `prices-2027` branch (new card prices, year-end sale off), deploys, then
+# applies the same prices on Shopier. Does nothing once the branch is merged.
+on:
+  schedule:
+    - cron: "5,35 21 31 12 *"
+    - cron: "5 0,3 1 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: price-change-2027
+  cancel-in-progress: false
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge, deploy, update Shopier
+        run: |
+          if [ "$(date -u +%s)" -lt "$(date -u -d '2026-12-31T21:00:00Z' +%s)" ]; then
+            echo "::notice::Too early, nothing changed"; exit 0
+          fi
+          if git merge-base --is-ancestor origin/prices-2027 HEAD; then
+            echo "::notice::Already merged"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit origin/prices-2027
+          git push origin HEAD:main
+          # Pushes made with the workflow token do not start other workflows.
+          gh workflow run deploy-cloudflare.yml --ref main -f target=production
+          sleep 20
+          id=$(gh run list -w deploy-cloudflare.yml -e workflow_dispatch -L 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$id" --exit-status --interval 15
+          gh workflow run shopier-setup.yml --ref main

@@ -23,6 +23,8 @@ export function SaleBanner({ className }: { className?: string }) {
       <span>{SALE.label}</span>
       <span aria-hidden="true">·</span>
       <span className="font-normal">Metal ve ahşap kartlarda %{max}&apos;e varan indirim</span>
+      <span aria-hidden="true">·</span>
+      <span>Son gün {SALE.lastDay}</span>
     </p>
   );
 }

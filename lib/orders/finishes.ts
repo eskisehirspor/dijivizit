@@ -108,9 +108,14 @@ export function analyticsItem(finish: Finish) {
 /**
  * Year-end sale banner and struck-through prices. The previous prices are the
  * ones actually charged before the 30 Nov 2026 price cut, so the discount is
- * real; PVC is not on sale. Set `active` to false to end it (planned mid-January).
+ * real; PVC is not on sale. Ends 31 Dec 2026: the `prices-2027` branch turns it off
+ * and sets the new prices (see .github/workflows/price-change-2027.yml).
  */
-export const SALE = { active: true, label: "Büyük Yıl Sonu İndirimi" } as const;
+export const SALE = {
+  active: true,
+  label: "Büyük Yıl Sonu İndirimi",
+  lastDay: "31 Aralık",
+} as const;
 
 const PREVIOUS_PRICE: Partial<Record<Finish["material"], number>> = { metal: 4000, wood: 2500 };
 
