@@ -56,7 +56,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Fiyatlar ne kadar?",
-        a: "Dijital profil ücretsizdir. NFC kartlar ahşap 1.399 TL, mat siyah PVC 1.600 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
+        a: "Dijital profil ücretsizdir. NFC kartlar ahşap 1.399 TL, mat siyah PVC 1.399 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
       },
     ],
     guides: [
@@ -531,7 +531,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Fiyatlar ne kadar?",
-        a: "Dijital profil ücretsizdir. Ahşap kart 1.399 TL, mat siyah PVC 1.600 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
+        a: "Dijital profil ücretsizdir. Ahşap kart 1.399 TL, mat siyah PVC 1.399 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
       },
     ],
     guides: ["kartvizit-nasil-verilir", "kartvizit-telefona-kaydetme", "nfc-kartvizit-okumuyor"],

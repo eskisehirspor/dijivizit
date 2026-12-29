@@ -470,7 +470,7 @@ const BASE_GUIDES: Guide[] = [
     faq: [
       {
         q: "Dijital kartvizit ücretsiz mi?",
-        a: "Dijital profilin ücretsiz planı süresizdir; NFC kartla 1 yıl Pro dahildir, Pro sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.600 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
+        a: "Dijital profilin ücretsiz planı süresizdir; NFC kartla 1 yıl Pro dahildir, Pro sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.399 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
       },
       {
         q: "Dijital kartvizitimi kaç kişiyle paylaşabilirim?",

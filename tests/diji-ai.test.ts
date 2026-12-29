@@ -10,7 +10,6 @@ describe("Diji AI", () => {
     const p = dijiAiSystemPrompt();
     expect(p).toContain("2.799 TL");
     expect(p).toContain("1.399 TL");
-    expect(p).toContain("1.600 TL");
     expect(p).toContain("718,80 TL");
     expect(p).toContain("25 kişiye kadar");
     expect(p).toContain("UYDURMA");
