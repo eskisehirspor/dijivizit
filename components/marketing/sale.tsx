@@ -16,13 +16,17 @@ export function SaleBanner({ className }: { className?: string }) {
   return (
     <p
       className={cn(
-        "inline-flex w-fit flex-wrap items-center gap-x-2 gap-y-1 rounded-full bg-red-600 px-4 py-1.5 text-sm font-semibold text-white",
+        "inline-flex w-fit flex-wrap items-center gap-x-2 gap-y-1 rounded-full bg-red-600 px-3.5 py-1.5 text-[13px] font-semibold text-white sm:px-4 sm:text-sm",
         className,
       )}
     >
       <span>{SALE.label}</span>
-      <span aria-hidden="true">·</span>
-      <span className="font-normal">Metal ve ahşap kartlarda %{max}&apos;e varan indirim</span>
+      <span aria-hidden="true" className="max-sm:hidden">
+        ·
+      </span>
+      <span className="font-normal max-sm:hidden">
+        Metal ve ahşap kartlarda %{max}&apos;e varan indirim
+      </span>
       <span aria-hidden="true">·</span>
       <span>Son gün {SALE.lastDay}</span>
     </p>
