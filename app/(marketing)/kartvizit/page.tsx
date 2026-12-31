@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { MARKETING_ORIGIN } from "@/lib/hosts";
-import { pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
+import { NO_SUBSCRIPTION, pricingTerms, productImage, productUrl } from "@/lib/marketing/products";
 import { AppScreens } from "@/components/marketing/app-screens";
 import { SaleBanner, SalePrice } from "@/components/marketing/sale";
 import { PromiseStrip, WhyDijivizit } from "@/components/marketing/why-dijivizit";
@@ -153,7 +153,7 @@ export default function ProductsPage() {
       <section className="mt-20 flex max-w-3xl flex-col gap-4 border-t border-border/60 pt-16">
         <h2 className="text-2xl font-semibold tracking-tight">NFC kartvizit fiyat tablosu</h2>
         <p className="leading-relaxed text-pretty text-foreground/85">
-          Fiyatlar kart başınadır; KDV, kargo ve 1 yıl Dijivizit Pro dahildir.{" "}
+          Fiyatlar kart başınadır; KDV ve kargo dahildir. {NO_SUBSCRIPTION}{" "}
           {PRICING.bulkMinQuantity} ve üzeri adette kart başına %{PRICING.bulkDiscountPercent}{" "}
           indirim uygulanır.
         </p>

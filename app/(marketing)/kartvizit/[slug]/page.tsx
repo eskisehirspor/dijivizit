@@ -198,6 +198,13 @@ export default async function ProductPage({ params }: Params) {
                   ? `Ödeme yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin alınır. Kart yok, kargo yok; hemen teslim: link ve QR kodunuz ${PROMISES.digitalDeliveryHours} saat içinde e-postanızda.`
                   : `Kargo ücretsiz, ${PROMISES.delivery}nde teslim. Kart okunmazsa ücretsiz değişim.`}
               </p>
+              <p>
+                <strong className="font-semibold">Tek seferlik ödeme, zorunlu abonelik yok.</strong>{" "}
+                <span className="text-muted-foreground">
+                  {PRICING.profileFreeYears} yıl Pro dahil; sonra kartın ücretsiz planda çalışmaya
+                  devam eder.
+                </span>
+              </p>
               {finish.material === "pvc" ? (
                 <p className="w-fit rounded-xl border border-border px-4 py-3 text-sm">
                   <strong className="font-semibold">{returnDays(finish)} gün para iade.</strong>{" "}

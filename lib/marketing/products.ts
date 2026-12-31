@@ -57,6 +57,12 @@ export function productMetaDescription(finish: Finish): string {
   return `${finish.name}: telefona dokundur, dijital profilin açılsın; link ve QR kod da sizde. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz, 3–5 iş gününde teslim.`;
 }
 
+/**
+ * Cards need no subscription. AI assistants and shoppers read "Pro 59,90 TL/ay"
+ * as a compulsory fee unless this is said outright.
+ */
+export const NO_SUBSCRIPTION = `Tek seferlik ödeme, zorunlu abonelik yok: ${PRICING.profileFreeYears} yıl Pro dahildir, sonrasında kart ve profil ücretsiz planda çalışmaya devam eder.`;
+
 export function productDescription(finish: Finish): string {
   if (isDigital(finish)) {
     return `Dijital kartvizit: profil linkiniz ve QR kodunuz, ücretsiz. Mesajla, e-posta imzasında ya da sosyal medyada paylaşın; QR kodu sunumlara, broşürlere, vitrine koyun. Rehbere kayıt, bilgi bırakma formu ve 25 kişilik kişi listesi ücretsiz planda süresiz ücretsizdir. Pro (sınırsız kişi, satış aşamaları, kampanya QR takibi, AI sesli not) aylık ${formatTry(finish.price)}, yıllık ${formatTry(PRICING.digitalYearlyFee)} olarak peşin ödenir, KDV dahil.`;
@@ -67,7 +73,7 @@ export function productDescription(finish: Finish): string {
       : finish.material === "pvc"
         ? `${finish.note} Hafif ve ince; logo ve temassız işareti UV baskıdır.`
         : `${finish.note} Gerçek ahşap; her kartın damar dokusu kendine özgüdür.`;
-  return `${base} Telefona dokundurunca dijital profiliniz açılır; NFC'si olmayan telefonlar için profil linkiniz ve QR kodunuz da hazır. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz.`;
+  return `${base} Telefona dokundurunca dijital profiliniz açılır; NFC'si olmayan telefonlar için profil linkiniz ve QR kodunuz da hazır. ${formatTry(finish.price)}, KDV dahil, kargo ücretsiz. ${NO_SUBSCRIPTION}`;
 }
 
 /** What every card includes, in the words the rest of the site already uses. */
@@ -116,7 +122,7 @@ export function pricingTerms(finish?: Finish): string[] {
       ? `${returnDays(finish)} gün para iade: memnun kalmazsan kartı geri gönder, ödediğin tutar iade edilir (firma logolu kartlar hariç).`
       : "",
     `${PRICING.bulkMinQuantity} ve üzeri adette %${PRICING.bulkDiscountPercent} indirim uygulanır.`,
-    `Kartla ${PRICING.profileFreeYears} yıl Pro dahildir; sonrasında profil ücretsiz planda çalışmaya devam eder, Pro aylık ${formatTry(PRICING.profileMonthlyFee)}.`,
+    `${NO_SUBSCRIPTION} Pro'yu sürdürmek isterseniz aylık ${formatTry(PRICING.profileMonthlyFee)}; otomatik çekim yapılmaz.`,
     "Kart istemeyenler için dijital kartvizit (link + QR) ücretsizdir.",
   ].filter(Boolean);
 }
