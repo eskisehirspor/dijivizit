@@ -89,7 +89,7 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "ucretsiz-dijital-kartvizit",
     label: "Ücretsiz dijital kartvizit",
-    title: "Ücretsiz Dijital Kartvizit (2026): Süresiz Ücretsiz Plan ve Sınırları",
+    title: "Ücretsiz Dijital Kartvizit (2027): Süresiz Ücretsiz Plan ve Sınırları",
     description:
       "Ücretsiz dijital kartvizit: Dijivizit'te profil, link, QR kod ve 25 kişilik kişi listesi süresiz ücretsiz. Neler dahil, sınırı ne, Pro ne zaman değer?",
     image: "/rehber/dijital-kartvizit-nasil-olusturulur.jpg",
@@ -1065,9 +1065,9 @@ export const NEW_GUIDES: Guide[] = [
   {
     slug: "kartvizit-fiyatlari",
     label: "Kartvizit fiyatları",
-    title: "Kartvizit Fiyatları Neye Göre Değişir? Kâğıt ve NFC (2026)",
+    title: "Kartvizit Fiyatları Neye Göre Değişir? Kâğıt ve NFC (2027)",
     description:
-      "Kartvizit fiyatları 2026: 1000 adet kâğıt kartvizit baskı maliyeti neye göre değişir, NFC kartvizit ne kadar ve hangisi uzun vadede daha ekonomik?",
+      "Kartvizit fiyatları 2027: 1000 adet kâğıt kartvizit baskı maliyeti neye göre değişir, NFC kartvizit ne kadar ve hangisi uzun vadede daha ekonomik?",
     image: "/rehber/nfc-kartvizit-mi-kagit-kartvizit-mi.jpg",
     imageAlt: "Toplantı masasında siyah NFC kartvizit karşıdaki kişiye uzatılıyor",
     published: "2026-11-05",

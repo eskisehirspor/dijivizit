@@ -29,7 +29,7 @@ const bulk = `${PRICING.bulkMinQuantity}+ adette %${PRICING.bulkDiscountPercent}
 const minCard = Math.min(...CARD_FINISHES.map((f) => f.price));
 const maxCard = Math.max(...CARD_FINISHES.map((f) => f.price));
 
-const TITLE = "Dijital Kartvizit Fiyatları 2026: NFC, Metal, Ahşap | Dijivizit";
+const TITLE = "Dijital Kartvizit Fiyatları 2027: NFC, Metal, Ahşap | Dijivizit";
 const DESCRIPTION = `Dijital kartvizit fiyatları: NFC kart ${formatTry(minCard)}–${formatTry(maxCard)}, ücretsiz plan süresiz, Pro aylık ${fee}. Kartla 1 yıl Pro dahil, KDV dahil, kargo ücretsiz, ${bulk}.`;
 
 export const metadata: Metadata = {
@@ -140,7 +140,7 @@ export default function PricesPage() {
 
       <header className="mb-16 flex max-w-3xl flex-col gap-6">
         <h1 className="text-5xl leading-[1.02] font-semibold tracking-tight text-balance sm:text-7xl">
-          Dijital Kartvizit Fiyatları 2026
+          Dijital Kartvizit Fiyatları 2027
         </h1>
         <p className="text-lg leading-relaxed text-pretty text-muted-foreground sm:text-xl">
           Dijivizit&apos;te NFC kartvizit {formatTry(PVC.price)} (mat siyah PVC),{" "}

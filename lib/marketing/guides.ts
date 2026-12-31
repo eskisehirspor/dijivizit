@@ -680,9 +680,9 @@ const BASE_GUIDES: Guide[] = [
   {
     slug: "telefonda-nfc-nasil-acilir",
     label: "Telefonda NFC nasıl açılır?",
-    title: "NFC Açma 2026: Oppo, Samsung, Poco, General Mobile, Omix",
+    title: "NFC Açma 2027: Oppo, Samsung, Poco, General Mobile, Omix",
     description:
-      "Telefonda NFC nasıl açılır? Oppo, Samsung, Poco, Xiaomi, General Mobile, Omix, Huawei ve iPhone'da NFC açma adımları 2026; NFC kart nereye tutulur?",
+      "Telefonda NFC nasıl açılır? Oppo, Samsung, Poco, Xiaomi, General Mobile, Omix, Huawei ve iPhone'da NFC açma adımları 2027; NFC kart nereye tutulur?",
     image: "/rehber/telefonda-nfc-nasil-acilir.jpg",
     imageAlt:
       "Siyah NFC kartvizit telefonun arkasına yaklaştırılmış, ekranda dijital kartvizit profili açık",
