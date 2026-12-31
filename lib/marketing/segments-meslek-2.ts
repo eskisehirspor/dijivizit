@@ -129,7 +129,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Hangi ürün, nasıl teslim?",
         paragraphs: [
           "Yalnızca tezgâha ve kapı camına koyacağınız bir QR kod istiyorsanız kartsız dijital kartvizit yeterlidir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
-          "Odadaki toplantılarda, kongrelerde ve depo görüşmelerinde kullanmak için NFC kart; mat siyah PVC 1.399 TL, metal kartlar 2.799 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Birden fazla eczacının çalıştığı eczanelerde her eczacıya ayrı kart verilebilir.",
+          "Odadaki toplantılarda, kongrelerde ve depo görüşmelerinde kullanmak için NFC kart; mat siyah PVC 1.399 TL, metal kartlar 2.999 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Birden fazla eczacının çalıştığı eczanelerde her eczacıya ayrı kart verilebilir.",
         ],
       },
     ],
@@ -530,7 +530,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Kartlı mı, kartsız mı?",
         paragraphs: [
           "İletişiminiz çoğunlukla çevrim içiyse kartsız dijital kartvizit yeterlidir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
-          "Etkinliklere sık katılıyorsanız NFC kart işinizi kolaylaştırır; kart bir aksesuar gibi de durur. Mat siyah PVC kart 1.399 TL, ahşap kartlar 1.399 TL, siyah, gümüş ve gold metal kartlar 2.799 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
+          "Etkinliklere sık katılıyorsanız NFC kart işinizi kolaylaştırır; kart bir aksesuar gibi de durur. Mat siyah PVC kart 1.399 TL, ahşap kartlar 1.599 TL, siyah, gümüş ve gold metal kartlar 2.999 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir.",
         ],
       },
     ],
@@ -998,7 +998,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Kartlı mı, kartsız mı?",
         paragraphs: [
           "İletişiminiz çoğunlukla çevrim içiyse kartsız dijital kartvizit yeterlidir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir. Daha sonra NFC karta geçtiğinizde link ve QR aynı kalır.",
-          "Etkinliklere sık katılıyorsanız NFC kart işinizi kolaylaştırır. Mat siyah PVC kart 1.399 TL, metal kartlar 2.799 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+          "Etkinliklere sık katılıyorsanız NFC kart işinizi kolaylaştırır. Mat siyah PVC kart 1.399 TL, metal kartlar 2.999 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
         ],
       },
     ],
@@ -1075,7 +1075,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Hangi ürün, ne kadar?",
         paragraphs: [
           "Bütçeniz sınırlıysa kartsız dijital kartvizit yeterli olabilir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur; posterinize, özgeçmişinize ve e-posta imzanıza eklersiniz. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
-          "NFC kartlarda mat siyah PVC 1.399 TL, ahşap kartlar 1.399 TL, metal kartlar 2.799 TL'dir; kartla birlikte 1 yıl Pro dahildir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Bölümler, araştırma grupları ve öğrenci kulüpleri 10 ve üzeri adette %20 indirimle toplu sipariş verebilir.",
+          "NFC kartlarda mat siyah PVC 1.399 TL, ahşap kartlar 1.599 TL, metal kartlar 2.999 TL'dir; kartla birlikte 1 yıl Pro dahildir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Bölümler, araştırma grupları ve öğrenci kulüpleri 10 ve üzeri adette %20 indirimle toplu sipariş verebilir.",
         ],
       },
     ],
@@ -1230,7 +1230,7 @@ export const MORE_MESLEK: Landing[] = [
         heading: "Kartlı mı, kartsız mı?",
         paragraphs: [
           "İşleriniz çoğunlukla e-postayla geliyorsa kartsız dijital kartvizit yeterlidir: ücretsiz hesap açınca link ve QR kodunuz hemen hazır olur; e-posta imzanıza ve tercüme platformlarındaki profilinize eklersiniz. Ücretsiz planla başlarsınız; sınırsız kişi ve satış takibi için Pro yıllık 718,80 TL'dir.",
-          "Sözlü ve refakat tercümesi yapıyorsanız NFC kart tanışmayı hızlandırır. Mat siyah PVC kart 1.399 TL, metal kartlar 2.799 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Tercüme büroları ekipteki tercümanların kartlarını ekip panelinden yönetebilir.",
+          "Sözlü ve refakat tercümesi yapıyorsanız NFC kart tanışmayı hızlandırır. Mat siyah PVC kart 1.399 TL, metal kartlar 2.999 TL'dir. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir. Tercüme büroları ekipteki tercümanların kartlarını ekip panelinden yönetebilir.",
         ],
       },
     ],
@@ -1387,7 +1387,7 @@ export const MORE_MESLEK: Landing[] = [
       {
         heading: "Kart seçimi ve servis ekipleri",
         paragraphs: [
-          "Metal kartlar alet çantasında, cepte ve iş kıyafetinde dayanıklıdır; logo UV baskıyla uygulanır. Mat siyah PVC kart hafiftir ve 1.399 TL'dir, metal kartlar 2.799 TL. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
+          "Metal kartlar alet çantasında, cepte ve iş kıyafetinde dayanıklıdır; logo UV baskıyla uygulanır. Mat siyah PVC kart hafiftir ve 1.399 TL'dir, metal kartlar 2.999 TL. Kartlar 3–5 iş günü içinde ücretsiz kargoyla teslim edilir; kart okunmazsa ücretsiz yenisiyle değiştirilir.",
           "Birden fazla teknisyeni olan servisler kartları ekip panelinden yönetir. Teknisyen ayrıldığında kart yeni kişiye atanır; servis kartlarından gelen müşteriler servisin listesinde kalır. 10 ve üzeri adette %20 indirim uygulanır ve servisinizin logosu karta işlenir.",
         ],
       },

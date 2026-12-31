@@ -161,7 +161,7 @@ export const LANDINGS: Landing[] = [
   {
     slug: "dijital-kartvizit",
     term: "Dijital kartvizit",
-    title: "Dijital Kartvizit: Ücretsiz Oluştur, NFC Kart ve QR (2026) | Dijivizit",
+    title: "Dijital Kartvizit: Ücretsiz Oluştur, NFC Kart ve QR (2027) | Dijivizit",
     description:
       "Dijital kartvizit nedir, nasıl oluşturulur, fiyatı ne kadar? Telefon, WhatsApp, sosyal medya ve IBAN tek sayfada; NFC kart, QR ya da linkle paylaşın; ücretsiz başlayın.",
     h1: "Dijital kartvizit",
@@ -317,7 +317,7 @@ export const LANDINGS: Landing[] = [
   {
     slug: "akilli-kartvizit",
     term: "Akıllı kartvizit",
-    title: "Akıllı Kartvizit Nedir? NFC Kart, QR ve Fiyatlar (2026) | Dijivizit",
+    title: "Akıllı Kartvizit Nedir? NFC Kart, QR ve Fiyatlar (2027) | Dijivizit",
     description:
       "Akıllı kartvizit: NFC çipli metal, ahşap ya da PVC kart, link, QR kod ve güncel dijital profil. Rehbere tek dokunuşla kayıt, analitik ve ekip yönetimi.",
     h1: "Akıllı kartvizit",

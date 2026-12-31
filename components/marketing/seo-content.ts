@@ -92,7 +92,7 @@ export const FAQ = [
   },
   {
     q: "Dijital kartvizit ücretsiz mi?",
-    a: "Evet. Dijivizit'te ücretsiz plan süresizdir: profil, link, QR kod, bilgi bırakma formu ve 25 kişiye kadar kişi listesi. Sınırsız kişi, satış aşamaları, kampanyalar ve AI sesli not Pro'dadır (yıllık 718,80 TL). NFC kartlar mat siyah PVC'de 1.399 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir ve 1 yıl Pro dahildir.",
+    a: "Evet. Dijivizit'te ücretsiz plan süresizdir: profil, link, QR kod, bilgi bırakma formu ve 25 kişiye kadar kişi listesi. Sınırsız kişi, satış aşamaları, kampanyalar ve AI sesli not Pro'dadır (yıllık 718,80 TL). NFC kartlar mat siyah PVC'de 1.399 TL, ahşapta 1.599 TL, metalde 2.999 TL'dir ve 1 yıl Pro dahildir.",
   },
   {
     q: "Dijivizit güvenilir mi?",
@@ -176,7 +176,7 @@ export const GUIDE_BLOCKS = [
   },
   {
     title: "Fiyatlar neye göre değişir?",
-    body: "Fark kartın malzemesindedir: mat siyah PVC 1.399 TL, ahşap 1.399 TL, metal 2.799 TL. Her karta 1 yıl Pro dahil; sonra ücretsiz planda devam edebilir ya da Pro'yu (aylık 59,90 TL) sürdürebilirsin.",
+    body: "Fark kartın malzemesindedir: mat siyah PVC 1.399 TL, ahşap 1.599 TL, metal 2.999 TL. Her karta 1 yıl Pro dahil; sonra ücretsiz planda devam edebilir ya da Pro'yu (aylık 59,90 TL) sürdürebilirsin.",
     href: "/dijital-kartvizit-fiyatlari",
   },
   {

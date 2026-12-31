@@ -1367,7 +1367,7 @@ const BASE_SEGMENTS: Landing[] = [
       },
       {
         q: "Öğrenciler için uygun bir seçenek var mı?",
-        a: "Kartsız dijital kartvizitin ücretsiz planı vardır, Pro yıllık 718,80 TL'dir; mat siyah PVC kart 1.399 TL, ahşap 1.399 TL, metal 2.799 TL'dir. Güncel fiyatlar Fiyatlar sayfasında yazar.",
+        a: "Kartsız dijital kartvizitin ücretsiz planı vardır, Pro yıllık 718,80 TL'dir; mat siyah PVC kart 1.399 TL, ahşap 1.599 TL, metal 2.999 TL'dir. Güncel fiyatlar Fiyatlar sayfasında yazar.",
       },
       {
         q: "Akademik özgeçmişimi ve yayın listemi ekleyebilir miyim?",

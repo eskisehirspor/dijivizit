@@ -56,7 +56,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Fiyatlar ne kadar?",
-        a: "Dijital profil ücretsizdir. NFC kartlar ahşap 1.399 TL, mat siyah PVC 1.399 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
+        a: "Dijital profil ücretsizdir. NFC kartlar ahşap 1.599 TL, mat siyah PVC 1.399 TL, metal 2.999 TL'dir; KDV dahil, kargo ücretsiz.",
       },
     ],
     guides: [
@@ -176,7 +176,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Öğrenciler ve yeni mezunlar için ücretsiz seçenek var mı?",
-        a: "Evet. Dijital profil, link ve QR kod ücretsiz planda süresiz ücretsizdir. NFC kart isterseniz ahşap kart 1.399 TL'dir.",
+        a: "Evet. Dijital profil, link ve QR kod ücretsiz planda süresiz ücretsizdir. NFC kart isterseniz ahşap kart 1.599 TL'dir.",
       },
     ],
     guides: ["dijital-kartvizit-ornekleri", "ucretsiz-dijital-kartvizit", "kartvizite-ne-yazilir"],
@@ -287,7 +287,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Ahşap kart çini ve el sanatları işletmesine uyar mı?",
-        a: "Ahşap kartlar koyu ve açık tonda gelir; el yapımı ürün satan işletmelerde sıcak bir görünüm verir. Ahşap kart 1.399 TL'dir, kargo ücretsiz.",
+        a: "Ahşap kartlar koyu ve açık tonda gelir; el yapımı ürün satan işletmelerde sıcak bir görünüm verir. Ahşap kart 1.599 TL'dir, kargo ücretsiz.",
       },
       {
         q: "Yurt dışındaki alıcıya da kullanabilir miyim?",
@@ -345,7 +345,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Metal kart mermer sektörüne uygun mu?",
-        a: "Siyah, gümüş ve gold metal kartlar sağlam ve ağırdır; alıcıyla görüşmede güçlü bir izlenim bırakır. Metal kart 2.799 TL'dir, kargo ücretsiz.",
+        a: "Siyah, gümüş ve gold metal kartlar sağlam ve ağırdır; alıcıyla görüşmede güçlü bir izlenim bırakır. Metal kart 2.999 TL'dir, kargo ücretsiz.",
       },
       {
         q: "Bayilerimize fiyat listesi gönderebilir miyim?",
@@ -531,7 +531,7 @@ export const THIRD_SEHIR: Landing[] = [
       },
       {
         q: "Fiyatlar ne kadar?",
-        a: "Dijital profil ücretsizdir. Ahşap kart 1.399 TL, mat siyah PVC 1.399 TL, metal 2.799 TL'dir; KDV dahil, kargo ücretsiz.",
+        a: "Dijital profil ücretsizdir. Ahşap kart 1.599 TL, mat siyah PVC 1.399 TL, metal 2.999 TL'dir; KDV dahil, kargo ücretsiz.",
       },
     ],
     guides: ["kartvizit-nasil-verilir", "kartvizit-telefona-kaydetme", "nfc-kartvizit-okumuyor"],

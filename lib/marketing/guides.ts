@@ -470,7 +470,7 @@ const BASE_GUIDES: Guide[] = [
     faq: [
       {
         q: "Dijital kartvizit ücretsiz mi?",
-        a: "Dijital profilin ücretsiz planı süresizdir; NFC kartla 1 yıl Pro dahildir, Pro sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.399 TL, ahşapta 1.399 TL, metalde 2.799 TL'dir (KDV dahil, kargo ücretsiz).",
+        a: "Dijital profilin ücretsiz planı süresizdir; NFC kartla 1 yıl Pro dahildir, Pro sonrasında aylık 59,90 TL'dir. Kartlar mat siyah PVC'de 1.399 TL, ahşapta 1.599 TL, metalde 2.999 TL'dir (KDV dahil, kargo ücretsiz).",
       },
       {
         q: "Dijital kartvizitimi kaç kişiyle paylaşabilirim?",
@@ -511,7 +511,7 @@ const BASE_GUIDES: Guide[] = [
       {
         heading: "Maliyet",
         paragraphs: [
-          "Kâğıt kartvizitin tanesi ucuzdur ama tükenir ve her değişiklikte yeniden basılır. NFC kartvizit bir kez alınır ve yıllarca kullanılır. 29 Aralık 2026'da baktığımız matbaalarda 1000 adet standart baskı 350 TL ile 1.205 TL arasındaydı (KDV hariç); Dijivizit NFC kartlar 1.399 TL ile 2.799 TL arasında, KDV ve kargo dahil. Hangisinin daha ekonomik olduğu, ne kadar sık kartvizit dağıttığınıza ve bilgilerinizin ne sıklıkla değiştiğine bağlıdır.",
+          "Kâğıt kartvizitin tanesi ucuzdur ama tükenir ve her değişiklikte yeniden basılır. NFC kartvizit bir kez alınır ve yıllarca kullanılır. 29 Aralık 2026'da baktığımız matbaalarda 1000 adet standart baskı 350 TL ile 1.205 TL arasındaydı (KDV hariç); Dijivizit NFC kartlar 1.399 TL ile 2.999 TL arasında, KDV ve kargo dahil. Hangisinin daha ekonomik olduğu, ne kadar sık kartvizit dağıttığınıza ve bilgilerinizin ne sıklıkla değiştiğine bağlıdır.",
         ],
       },
       {
@@ -680,9 +680,9 @@ const BASE_GUIDES: Guide[] = [
   {
     slug: "telefonda-nfc-nasil-acilir",
     label: "Telefonda NFC nasıl açılır?",
-    title: "NFC Açma 2026: Oppo, Samsung, Poco, General Mobile, Omix",
+    title: "NFC Açma 2027: Oppo, Samsung, Poco, General Mobile, Omix",
     description:
-      "Telefonda NFC nasıl açılır? Oppo, Samsung, Poco, Xiaomi, General Mobile, Omix, Huawei ve iPhone'da NFC açma adımları 2026; NFC kart nereye tutulur?",
+      "Telefonda NFC nasıl açılır? Oppo, Samsung, Poco, Xiaomi, General Mobile, Omix, Huawei ve iPhone'da NFC açma adımları 2027; NFC kart nereye tutulur?",
     image: "/rehber/telefonda-nfc-nasil-acilir.jpg",
     imageAlt:
       "Siyah NFC kartvizit telefonun arkasına yaklaştırılmış, ekranda dijital kartvizit profili açık",
